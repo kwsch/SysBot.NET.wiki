@@ -1,4 +1,4 @@
-Welcome to the SysBot.NET wiki!
+Welcome to the **SysBot.NET** wiki!
 Refer to the sidebar for a list of Wiki topics.
 
 This Wiki contains information specifically for running **Pokémon bots**.
