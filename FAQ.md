@@ -6,6 +6,10 @@ Q - _Do I need a hackable console to run this?_
 
 A - Yes.
 
+Q - _How do I know if my switch is hackable?_
+
+A - Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
+
 Q - _How do I install this?_
 
 A - Download the latest commit (follow the green checkmark on a commit to download the published artifact), then extract and run the executable. Currently, only 64bit platforms are supported.
