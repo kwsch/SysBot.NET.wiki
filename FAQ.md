@@ -2,11 +2,11 @@ Q - _Do I need custom firmware to run this?_
 
 A - Yes.
 
-Q - _Do I need a hackable console to run this?_
+Q - _Do I need a hackable Nintendo Switch to run this?_
 
 A - Yes.
 
-Q - _How do I know if my switch is hackable?_
+Q - _How do I know if my Nintendo Switch is hackable?_
 
 A - Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
 
