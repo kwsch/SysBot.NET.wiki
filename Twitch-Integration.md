@@ -10,7 +10,7 @@ Get a bot token from Twitch, fill out the twitch configuration fields, then star
 
 In the `Stream` settings, you will see the option to generate multiple files to be used as overlays:
 * Trade Code Blocking Image: Creates a `block_{ip}.png` to be used as an overlay.
-   * **Utilizing this image will allow for streaming with no delay!**
+   * Without using these generated assets, you should consider putting a delay on your stream so that trade codes are not sniped. We recommend that you use these so that your viewers do not have a delayed viewing experience.
    * Example: An IP address of `192.168.000.012` will be `block_192.168.0.12.png`, as leading zeroes are discarded.
    * The file is created when beginning to enter a trade code.
    * The file is deleted when the trade code is no longer visible on the screen (either as a menu or dialog).
