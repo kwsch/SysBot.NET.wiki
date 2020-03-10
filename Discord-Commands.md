@@ -10,7 +10,9 @@ The following commands are used by the bot if discord integration is enabled. Th
 - `$status`: Lists the status of the Hub. This includes the current bot state, the number of bots in the hub, the number of Pokemon active in the distribution pool as well as the next person in both the Trade and the Dudu queue.
 
 ### Info Module:
-- `$info`: Lists out the bot information including the owner, uptime, runtime and the versions of PKHeX.Core and Auto Legality Mod used in the bot. This information is very helpful to debug any issues with the bot. Info also states other metadata information such as number of Guilds the bot is a part of, as well as the number of channels and active users who are in the server.
+- `$info`: Lists out the bot information including the owner, uptime, runtime and the versions of `PKHeX.Core` and `Auto Legality Mod` used in the bot. 
+   * This information is very helpful to debug any issues with the bot, however, compiled single-file releases result in jibberish dates for any dependency checking for file timestamp. 
+   * Info also states other metadata information such as number of Guilds the bot is a part of, as well as the number of channels and active users who are in the server.
 
 ### Legality Check Module:
 - `$lc`: Checks the legality of the attached pk8 file.
