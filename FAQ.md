@@ -2,6 +2,10 @@ Q - _Do I need custom firmware to run this?_
 
 A - Yes.
 
+Q - _Do I need a hackable console to run this?_
+
+A - Yes.
+
 Q - _How do I install this?_
 
 A - Download the latest commit (follow the green checkmark on a commit to download the published artifact), then extract and run the executable. Currently, only 64bit platforms are supported.
