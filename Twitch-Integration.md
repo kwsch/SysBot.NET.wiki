@@ -9,15 +9,15 @@ Get a bot token from Twitch, fill out the twitch configuration fields, then star
 * Create a separate bot account, and generate your login token for that bot.
 
 In the `Stream` settings, you will see the option to generate multiple files to be used as overlays:
-
-* On Deck: Users next in line
-* On Deck 2: Users next in line (if you want two columns)
-* User List: Users in queue (for scrolling text) -- not useful when running multiple bots.
 * Trade Code Blocking Image: Creates a `block_{ip}.png` to be used as an overlay.
+   * **Utilizing this image will allow for streaming with no delay!**
    * Example: An IP address of `192.168.000.012` will be `block_192.168.0.12.png`, as leading zeroes are discarded.
    * The file is created when beginning to enter a trade code.
    * The file is deleted when the trade code is no longer visible on the screen (either as a menu or dialog).
    * You can provide a separate file to be copied (path), otherwise, the program will generate a black image for the overlay.
    * To set up your overlay for each bot, create a temporary `png` at the expected path (listed above), and size it appropriately in OBS.
+* On Deck: Users next in line
+* On Deck 2: Users next in line (if you want two columns)
+* User List: Users in queue (for scrolling text) -- not useful when running multiple bots.
 * Queue Count: Count of how many users in queue.
 * Bot Currently Handling text: Text to indicate which bot is handling which trainer.
