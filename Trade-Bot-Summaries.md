@@ -1,12 +1,12 @@
 ### Trade Bots
 1. **LinkCode**: The bot will carry out scheduled link trades to trade a PKM file.
    * Schedule trades via Discord/Twitch/Distribution folder.
-1. **Dudu**: The bot will carry out scheduled link trades to peek at an offered PKM, and will send details of the PKM's origin (raid seed).
+1. **Seed Check**: The bot will carry out scheduled link trades to peek at an offered PKM, and will send details of the PKM's origin (raid seed).
    * Schedule trades via Discord/Twitch/Distribution folder.
 1. **Clone**: The bot will carry out scheduled link trades to copy an offered PKM, and will send the same PKM via trade when the trade partner changes their offered PKM.
    * Schedule trades via Discord/Twitch/Distribution folder.
 1. **Dump**: The bot will carry out scheduled link trades to dump all offered PKM and message the user whatever was dumped along with legality checks.
-1. **Flex**: Flexible bot will process anything in the Dudu->Clone->LinkCode queues.
+1. **Flex**: Flexible bot will process anything in the SeedCheck->Clone->Dump->LinkCode queues.
    * Handles all queues rather than being assigned to only one queue.
    * Schedule trades via Discord/Twitch/Distribution folder.
 
