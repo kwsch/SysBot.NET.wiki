@@ -4,7 +4,9 @@ Get a bot token from Twitch, fill out the twitch configuration fields, then star
 1. Username: The username of the bot account that will be interacting with your channel.
 1. Token: The [login token](https://dev.twitch.tv/docs/irc) for the bot account.
 
-Note: Do not run the bot as your own username. Twitch will warn you and suspend your main account if you are found to be self-botting. Create a separate bot account, and generate your login token for that bot.
+**WARNING: Do not run the bot with credentials that are your own user (streaming) account.**
+* Twitch will warn you and suspend your main account if you are found to be self-botting. 
+* Create a separate bot account, and generate your login token for that bot.
 
 In the `Stream` settings, you will see the option to generate multiple files to be used as overlays:
 
