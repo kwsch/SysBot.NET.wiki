@@ -9,4 +9,4 @@
 * Ensure that SysBot.Pokemon.WinForms is selected as the Startup project.
 
 **Note:**
-Due to the dependencies required to run the Z3 solver logic (used to determine Raid Seeds for the Dudu bot), any project using the SysBot.Pokemon project must be built with the x64 build option. Do not use AnyCPU.
+Due to the dependencies required to run the Z3 solver logic (used to determine Raid Seeds for the Seed Check bot), any project using the SysBot.Pokemon project must be built with the x64 build option. Do not use AnyCPU.
