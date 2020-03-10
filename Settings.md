@@ -1,4 +1,4 @@
-`SysBot.Pokemon`'s settings are split into multiple classes, arranged by their general function.
+`SysBot.Pokemon`'s settings are split into multiple classes, arranged by their general function. When you click on a setting's row, the bottom pane will give you a description of what the setting controls.
 
 * Most settings can be changed while the program is running, allowing for small behavior tweaks without stopping the bots. Examples include:
    * Toggling the ability for users to join the queue
