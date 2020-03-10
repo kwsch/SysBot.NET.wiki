@@ -1,5 +1,7 @@
-This bot behaves similar to the Link Trade bot, repeatedly trading with a code.
+This bot behaves similar to the Link Trade bot, scheduling a trading session with the bot (via Link Code).
 
-The bot will wait until the trade partner shows something, then will inject the shown PKM and offer it for trade. It gives the trade partner a couple of seconds to change their trade offer, so that they receive the clone.
+* The bot will wait until the trade partner shows something.
+* The bot will wait until the trading partner changes what they're offering.
+* Once offered the second Pokémon, the bot will inject the first shown Pokémon and offer it for trade.
 
 Trade results will be posted in the Log tab as well as messaged to the user on Discord.
