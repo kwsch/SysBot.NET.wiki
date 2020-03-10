@@ -40,3 +40,5 @@ The following commands are used by the bot if discord integration is enabled. Th
 - `$tradetoggle`: A bot-admin restricted command to toggle the users ability to join a trade queue
 - `$trade`: Makes the bot trade you the provided PKM/ShowdownSet by adding it to the queue.
 - `$seedcheck`: Adds user to the dudubot queue so they can check their raid seed.
+
+Note: As SysBot.Pokemon grows and evolves, the above list may be out of date or incomplete. It is recommended to use the $help command to see the currently available commands, or to just view the source code to see what is available.
