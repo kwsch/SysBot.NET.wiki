@@ -11,3 +11,7 @@
 Settings are saved when you hit Start, and are also saved when you close the program. The values are saved in `config.json`. 
 * Deleting the config will cause the program to regenerate the default settings the next time it opens.
 * In general, config files are compatible for future updates. However, some settings may be forgotten/reset, so if you notice things misbehaving, double check your settings for that feature.
+
+Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [trainer data section](https://github.com/architdate/PKHeX-Plugins/wiki/Automatic-Legality#trainer-data). 
+* It should be noted that you need trainer data for EVERY version ID if you want to ensure that any generated Pokémon has the trainer details you provide.
+* The legality search will yield the first valid encounter. If you provided data for Ruby and not for Sapphire, a Sapphire encounter will create default data instead based off of the settings, rather than a provided trainer template.
