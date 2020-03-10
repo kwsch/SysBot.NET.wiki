@@ -26,6 +26,14 @@ Q - _How do I disable cheats?_
 
 A - To disable Atmosphere cheats temporarily for a specific title, hold L whilst launching.
 
+Q - _I'm getting bad eggs / values in my game. What is going wrong?_
+
+A - Double check your WiFi settings, and ensure your console is close to your router. Try `ping {ipaddress}` in command prompt to ensure that the ping is low, and that your bot is not dropping packets.
+
+Q - _The bot is sending the wrong inputs/trade code to the game?_
+
+A - Ensure text speed is on fast, and your ping PC<->Console is low.
+
 ## General Usage
 
 Q - _I cannot seem to get SysBot to work?_
