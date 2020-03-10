@@ -4,7 +4,7 @@ A - Yes.
 
 Q - _How do I install this?_
 
-A - Download the latest release (or compile it yourself), then extract and run the executable. Currently, only 64bit platforms are supported.
+A - Download the latest commit (follow the green checkmark on a commit to download the published artifact), then extract and run the executable. Currently, only 64bit platforms are supported.
 
 ***
 
@@ -38,4 +38,4 @@ A - You may not be in the right box, you must be in Box 1! Pokémon are injected
 
 Q - *I'm still having trouble getting the bot to run correctly.*
 
-A - **Turn off your console and revert to stock Atmosphere and only install sys-botbase. Dock your joycons, turn off wireless controllers, and ensure your PC is on the same local network as your console, without any VPN service running. Then, turn on your console and run the bot.**
+A - **Turn off your console and revert to stock Atmosphere and only install sys-botbase. Dock your joycons, turn off wireless controllers, and ensure your PC is on the same local network as your console, without any VPN/DNS service running. Then, turn on your console and run the bot.**
