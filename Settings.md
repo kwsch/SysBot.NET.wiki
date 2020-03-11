@@ -5,7 +5,7 @@
    * Changing when the queue automatically closes/opens
    * Folder of where to dump things
 * Some settings are only checked when the program first starts, generally for computationally intensive setup. Examples include:
-   * Fake trainer data used to generate new `PKM` files from a `ShowdownSet`.
+   * Fake trainer data used to generate new `PKM` files from a `ShowdownSet`. For fake TID/SID, we need the 16 bit values rather than the 6digit TID style of current games. Hover over the TID/SID in PKHeX to get the old-style representation (16bit).
    * Role/UserID permissions (to join a queue).
 
 Settings are saved when you hit Start, and are also saved when you close the program. The values are saved in `config.json`. 
