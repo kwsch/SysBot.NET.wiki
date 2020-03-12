@@ -1,3 +1,5 @@
+**Read the [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting) section if you are having trouble running the program!**
+
 Q - _Do I need custom firmware to run this?_
 
 A - Yes.
