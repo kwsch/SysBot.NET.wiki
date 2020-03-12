@@ -34,7 +34,8 @@ This is intentional because it allows previously nature-locked Pokemon to behave
 
 **"Legalize Active Pokemon" is not working.**  
 The plugin uses basic information that is available in a Showdown set.  Here is an example:
-```Charizard-Gmax  
+```
+Charizard-Gmax  
 Ability: Blaze  
 Level: 50  
 EVs: 1 HP  
