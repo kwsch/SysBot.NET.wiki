@@ -11,6 +11,7 @@
 1. [Other Bot Summaries](https://github.com/kwsch/SysBot.NET/wiki/Other-Bot-Summaries)
    * [Egg](https://github.com/kwsch/SysBot.NET/wiki/Egg-Finder)
    * [Fossil](https://github.com/kwsch/SysBot.NET/wiki/Fossil)
+   * [Raid](https://github.com/kwsch/SysBot.NET/wiki/Raid)
 1. [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings)
 1. Integrations
    * [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration)
