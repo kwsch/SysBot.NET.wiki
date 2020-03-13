@@ -14,10 +14,10 @@ Many issues people have are already fixed on more recent builds.
 - For SysBot.NET, follow the instructions in #sysbot-guide to download the latest build from GitHub.
 
 **I am getting bad eggs or I am getting set to box 11.**  
-Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3).  The latest release has a bug.
+Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3).  The latest release has a bug.  Ensure that your Wi-Fi connection is stable. You can try to ``ping (ip)`` in command prompt to check that the ping is low.
 
 **I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
-Your RAM is displaced.  Ensure that you have disabled all Atmosphere cheats and you have not opened any apps such as CaptureSight.  Reboot your Switch and try again.
+Your RAM is displaced.  Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight.  Reboot your Switch and try again.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
@@ -61,7 +61,7 @@ Hover over a Pokemon's TID from your save file.  Both of these should be 5 digit
 SID is changed to force the Pokemon to be shiny.  The visible TID is a function of SID.
 
 **Seed checking only returns an error about z3.**  
-Review the guide and ensure that you have installed z3 properly.  You should unblock the dlls.
+Review the guide and ensure that you have installed z3 properly.  You should unblock the dlls.  In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
 
 **I am using a hotspot/shitty hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection.  Windows 7 is known to have issues.
