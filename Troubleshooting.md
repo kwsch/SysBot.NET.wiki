@@ -13,7 +13,7 @@ Many issues people have are already fixed on more recent builds.
 - For PKHeX-Plugins, download the latest PKHeX-Plugins and PKHeX builds from #builds.
 - For SysBot.NET, follow the instructions in #sysbot-guide to download the latest build from GitHub.
 
-**I am getting bad eggs.**  
+**I am getting bad eggs or I am getting set to box 11.**  
 Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3).  The latest release has a bug.
 
 **I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
