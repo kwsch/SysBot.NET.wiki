@@ -10,10 +10,4 @@
    * Handles all queues rather than being assigned to only one queue.
    * Schedule trades via Discord/Twitch/Distribution folder.
 
-For Trading Bots, it is recommended to use the **Flex** bot as it will handle all types of Trade. 
-* If wish to disallow certain trade types, blacklist the commands/modules for those queue types.
-* You can adjust the weights of the queues to customize how users are prioritized:
-   * First come, first serve: Set the Count weights to zero, set the weight mode to Add, and set the Time weights to the same value.
-   * Biggest queue first: Set the Count weights to the same value, and set the time weights to zero.
-   * Mix and match the weights as you see fit. Default is 100 for count, and 1 for time.
-   * Note: Users with sudo permission are given highest weight, and will be processed first.
+For Trading Bots, it is recommended to use the **Flex** bot as it will handle all types of Trade. For information on how to configure Flex trading, refer to [the associated wiki topic](https://github.com/kwsch/SysBot.NET/wiki/Settings).
