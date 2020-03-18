@@ -20,7 +20,7 @@ Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz
 Your RAM is displaced.  Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight.  Reboot your Switch and try again.
 
 **Shiny Pokemon have different TIDs.**  
-The 5 digit SID is changed to force the Pokemon to be shiny.  The visible TID is a function of SID.
+What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits).  If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16.  Shiny Pokemon alter the second number, the SID16, to force the Pokemon to be shiny.  The visible G7TID is a function of the 5 digit TID16 and SID16.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
