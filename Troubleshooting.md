@@ -19,6 +19,9 @@ Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz
 **I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
 Your RAM is displaced.  Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight.  Reboot your Switch and try again.
 
+**Shiny Pokemon have different TIDs.**  
+The 5 digit SID is changed to force the Pokemon to be shiny.  The visible TID is a function of SID.
+
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
 - LiveHex can work in LAN mode.  To enter LAN mode, go to Options in game and use ``L + R + Left Stick (Press)``.
@@ -27,10 +30,6 @@ We have not heard of anyone being banned for using either of these tools. Howeve
 ## Common Issues for PKHeX-Plugins ##
 **PKHeX doesn't open after installing the plugins.**  
 Make sure that you have unblocked both dlls.  Go back to #plugins-guide if you do not know how to do this.
-
-**When I use ALM, the base nature of the Pokemon does not match the stat nature.**  
-This is intentional because it allows previously nature-locked Pokemon to behave as a different nature in gen 8.
-
 
 **"Legalize Active Pokemon" is not working.**  
 The plugin uses basic information that is available in a Showdown set.  Here is an example:
@@ -59,9 +58,6 @@ This should be in config.  Alternatively, you can create a directory with pkm fi
 
 **How do I get my TID16/SID16?**  
 Hover over a Pokemon's TID from your save file.  Both of these should be 5 digit numbers.
-
-**Shiny Pokemon have different TIDs.**  
-SID is changed to force the Pokemon to be shiny.  The visible TID is a function of SID.
 
 **Seed checking only returns an error about z3.**  
 Review the guide and ensure that you have installed z3 properly.  You should unblock the dlls.  In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
