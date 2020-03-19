@@ -13,6 +13,9 @@ Many issues people have are already fixed on more recent builds.
 - For PKHeX-Plugins, download the latest PKHeX-Plugins and PKHeX builds from #builds.
 - For SysBot.NET, follow the instructions in #sysbot-guide to download the latest build from GitHub.
 
+**Everything was working fine until the Sword/Shield v1.1.1 update.**  
+Reboot your Switch all the way to payload.  This seems to be fixing many people's problems.
+
 **I am getting bad eggs or I am getting set to box 11.**  
 Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3).  The latest release has a bug.  Ensure that your Wi-Fi connection is stable. You can try to ``ping (ip)`` in command prompt to check that the ping is low.
 
@@ -46,9 +49,6 @@ If you are editing the active Pokemon, ensure that this information is legal and
 ## Common Issues for SysBot.NET ##
 **I have changed (some setting) but it is not working.**  
 Close the bot and restart it.
-
-**Everything was working fine until the Sword/Shield v1.1.1 update.**  
-Reboot your Switch all the way to payload.  This seems to be fixing many people's problems.
 
 **I see trainer data when I connect, but the bot is not moving at all.**  
 Dock your joycons and disconnect any wireless controllers.  Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png).  If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
