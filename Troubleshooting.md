@@ -56,6 +56,9 @@ Dock your joycons and disconnect any wireless controllers.  Check the Controller
 **I see trainer data when I connect, and the bot starts, but it doesn't make it into PIN entry or trade.**  
 Ensure that you have a strong connection and your text speed is set to fast.
 
+**My bot stops working correctly mid-trade, and I have "spin" enabled.**  
+Spinning is still experimental.  Turn it off to see if it fixes your issue.
+
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
 You need to re-invite your bot with permission to manage messages.  The bot is attempting to clear trade requests and failing.
 
