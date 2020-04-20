@@ -1,5 +1,6 @@
 ### Trade Bots
-1. **LinkCode**: The bot will carry out scheduled link trades to trade a PKM file.
+1. **Surprise Trade**: The bot will surprise trade PKM files from the Distribution folder.
+1. **Link Code**: The bot will carry out scheduled link trades to trade a PKM file.
    * Schedule trades via Discord/Twitch/Distribution folder.
 1. **Seed Check**: The bot will carry out scheduled link trades to peek at an offered PKM, and will send details of the PKM's origin (raid seed).
    * Schedule trades via Discord/Twitch/Distribution folder.
