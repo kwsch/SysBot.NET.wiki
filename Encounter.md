@@ -10,7 +10,7 @@ This guide assumes you have followed the instructions under [Bot Startup Details
 
 ## In-Game Setup
 1. Optimally, your first Pokémon should not be shiny or have any announced abilities. It should also have enough Speed to run away from the opposing Pokémon if this is part of the routine. This makes encounters faster.
-1. Position your character like depending on the EncounteringType.
+1. Position your character depending on the EncounteringType below.
 
 ### VerticalLine (Optimized for Glimwood Tangle)
 Back yourself up against a wall at the bottom of your screen. Starting in this mode will force your character to walk down until it hits the wall. Ensure that you do not drift left or right during this process.
