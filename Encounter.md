@@ -7,6 +7,7 @@ This guide assumes you have followed the instructions under [Bot Startup Details
 * Set **DesiredNature** if you want to select for a specific nature. By default, it is set to "Random" and will stop on a shiny Pokémon or legendary of any nature.
 * The **DesiredIVs** setting allows you to specify IVs you want the bot to search for. The bot matches 0's and 31's, and otherwise considers any values a minimum value. When defining a spread, use "x" for unchecked IVs and "/" as a separator. By default, DesiredIVs is empty and the bot will not check any IVs. This setting is primarily for the Eternatus or LengendaryDogs mode as high IVs are impractical for overworld spawns.
   * Examples: specifying 31/0/25/25/25/25 will select for any Pokémon with 31 HP IV, 0 Att IV, and 25-31 of everything else. Specifying 31/0/x/x/x/x will select for any Pokémon with 31 HP IV, 0 Att IV, and any IV for the rest.
+* If you want the bot to capture a 30 second video clip when it find a shiny Pokémon, set CaptureVideoClip under FeatureToggle to "True." This does nothing for the legendary encounters since they are indistinguishable from video.
 
 ## In-Game Setup
 1. Optimally, your first Pokémon should not be shiny or have any announced abilities. It should also have enough Speed to run away from the opposing Pokémon if this is part of the routine. This makes encounters faster.
