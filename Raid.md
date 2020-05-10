@@ -2,4 +2,4 @@
 * Requires ldn-mitm to reset the game.
 * Set up the raid config.
 * Face the nest.
-* Using hacked ROMs or extra settings to create illegal raids will likely cause errors.
+* Using hacked ROMs or extra settings (such as sideloading content via layeredfs) to create illegal raids will likely cause errors.
