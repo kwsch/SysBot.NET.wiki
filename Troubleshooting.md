@@ -13,8 +13,8 @@ Many issues people have are already fixed on more recent builds.
 - For PKHeX-Plugins, download the latest PKHeX-Plugins and PKHeX builds from #builds.
 - For SysBot.NET, follow the instructions in #sysbot-guide to download the latest build from GitHub.
 
-**Everything was working fine until the Sword/Shield v1.1.1 update.**  
-Reboot your Switch all the way to payload.  This seems to be fixing many people's problems.
+**I am using sys-botbase version 1.4.**  
+Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues.
 
 **I am getting bad eggs or I am getting set to box 11.**  
 Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3).  The latest release has a bug.  Ensure that your Wi-Fi connection is stable. You can try to ``ping (ip)`` in command prompt to check that the ping is low.
