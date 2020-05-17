@@ -13,6 +13,9 @@ Many issues people have are already fixed on more recent builds.
 - For PKHeX-Plugins, download the latest PKHeX-Plugins and PKHeX builds from #builds.
 - For SysBot.NET, follow the instructions in #sysbot-guide to download the latest build from GitHub.
 
+**I am unable to trade or generate a Pokémon that is newly released.**  
+[Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core)
+
 **I am using sys-botbase version 1.4.**  
 Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues.
 
