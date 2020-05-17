@@ -16,9 +16,18 @@ Settings are saved when you hit Start, and are also saved when you close the pro
 
 ## Legality
 
-Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [trainer data section](https://github.com/architdate/PKHeX-Plugins/wiki/Automatic-Legality#trainer-data). 
+Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [trainer data section](https://github.com/architdate/PKHeX-Plugins/wiki/Automatic-Legality#trainer-data).
 * It should be noted that you need trainer data for EVERY version ID if you want to ensure that any generated Pokémon has the trainer details you provide.
+* You can specify your own TID/SID in the bot settings, but these should be the 5 digit numbers seen in PKHeX when hovering over the trainer information. These values may be changed if required for legality, such as for shiny Pokémon.
 * The legality search will yield the first valid encounter. If you provided data for Ruby and not for Sapphire, a Sapphire encounter will create default data instead based off of the settings, rather than a provided trainer template.
+* Other settings:
+   * SetAllLegalRibbons: attempts to add all legal ribbons according to PKHeX legality.
+   * SetMatchingBalls: applies a legal Pokéball that matches the color of the Pokémon.
+   * ForceSpecifiedBall: allows the user to attempt to specify a legal Pokéball by including it as a line in their set. This should be used as `Ball: Level Ball`.
+   * AllowBruteForce: tries to brute force an encounter if one is not found. This is very CPU-intensive and usually unsuccessful.
+   * UseXOROSHIRO: generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper-Trained afterwards.
+   * VerifyLegality: uses the PKHeX core to check legality of Pokémon before trading or cloning. This is the best way to avoid generating Pokémon that do not trade.
+   * ResetHOMETracker: zeroes out the HOME tracker for traded and cloned Pokémon.
 
 ## Queue Mode
 
