@@ -1,14 +1,14 @@
 ## Starting Up
 
 When starting up the bots, it is important to have your game in the expected state. 
-- Set Text Speed to **Fast**.
-- Don't have any in-game menu's open.
+- The bot will set your text speed to **Fast** if it is not already set.
+- The bot will set you to Box 1 if it is not the current box.
+- Don't have any in-game menus open.
 - Make sure your console and PC have a reliable internet connection (timing is important for these bots).
 - Make sure that you are connected to the Internet via Y-Comm. 
-  - If your switch is unable to connect to the internet, you may also use switch lan-play to do so. 
-  - We do not recommend switch lan-play unless you really are unable to connect online through Y-Comm.
-- Disable all custom firmware based RAM read/writing processes such as Edizon/CaptureSight
-- Make sure that your Box 1 is the default box
+  - If your switch is unable to connect to the internet, you may also use switch-lan-play to do so. 
+  - We do not recommend switch-lan-play unless you really are unable to connect online through Y-Comm.
+- Disable all CFW-based RAM read/writing processes such as Edizon cheats or CaptureSight.
 - Double check your Player Character starting position (read below).
 
 ## Example Locations
