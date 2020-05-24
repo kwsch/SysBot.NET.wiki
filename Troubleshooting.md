@@ -3,7 +3,7 @@ This is a basic guide for common issues that users have with PKHeX-Plugins and S
 
 ## Common Issues for both PKHeX-Plugins and SysBot.NET ##
 **I do not have CFW.**  
-You are out of luck unless you are able to hack your Switch and install CFW.  The rest of this guide will not be helpful to you until you solve this problem.
+You are out of luck unless you are able to hack your Switch and install CFW. The rest of this guide will not be helpful to you until you solve this problem.
 
 **I do not have Pokemon Sword/Shield, or I do not have the game open.**  
 Please ensure that you have the game and opened it.
@@ -20,25 +20,25 @@ Many issues people have are already fixed on more recent builds.
 Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues.
 
 **I am getting bad eggs or I am getting set to box 11.**  
-Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3).  The latest release has a bug.  Ensure that your Wi-Fi connection is stable. You can try to ``ping (ip)`` in command prompt to check that the ping is low.
+Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). The latest release has a bug. Ensure that your Wi-Fi connection is stable. You can try to ``ping (ip)`` in command prompt to check that the ping is low.
 
 **I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
-Your RAM is displaced.  Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight.  Reboot your Switch and try again.
+Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight. Reboot your Switch and try again.
 
 **Shiny Pokemon have different TIDs.**  
-What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits).  If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16.  Shiny Pokemon alter the second number, the SID16, to force the Pokemon to be shiny.  The visible G7TID is a function of the 5 digit TID16 and SID16.
+What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits). If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16. Shiny Pokemon alter the second number, the SID16, to force the Pokemon to be shiny. The visible G7TID is a function of the 5 digit TID16 and SID16.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
-- LiveHex can work in LAN mode.  To enter LAN mode, go to Options in game and use ``L + R + Left Stick (Press)``.
-- SysBot.NET's offline bots will work in LAN mode.  Obviously you need to go online if you want to use any of the trade bots.
+- LiveHex can work in LAN mode. To enter LAN mode, go to Options in game and use ``L + R + Left Stick (Press)``.
+- SysBot.NET's offline bots will work in LAN mode. Obviously you need to go online if you want to use any of the trade bots.
 
 ## Common Issues for PKHeX-Plugins ##
 **PKHeX doesn't open after installing the plugins.**  
-Make sure that you have unblocked both dlls.  Go back to #plugins-guide if you do not know how to do this.
+Make sure that you have unblocked both dlls. Go back to #plugins-guide if you do not know how to do this.
 
 **"Legalize Active Pokemon" is not working.**  
-The plugin uses basic information that is available in a Showdown set.  Here is an example:
+The plugin uses basic information that is available in a Showdown set. Here is an example:
 ```
 Charizard-Gmax  
 Ability: Blaze  
@@ -47,37 +47,40 @@ EVs: 1 HP
 IVs: 0 Atk  
 - Flamethrower
 ```  
-If you are editing the active Pokemon, ensure that this information is legal and the plugin will fill in the rest once you attempt to "Legalize Active Pokemon".  Alternatively, copy the Showdown set and import with CTRL+I.  You can go to [Pokemon Showdown](play.pokemonshowdown.com/) and build a Pokemon in Anything Goes, verify that it is legal, and export a Showdown set to import.
+If you are editing the active Pokemon, ensure that this information is legal and the plugin will fill in the rest once you attempt to "Legalize Active Pokemon". Alternatively, copy the Showdown set and import with CTRL+I. You can go to [Pokemon Showdown](play.pokemonshowdown.com/) and build a Pokemon in Anything Goes, verify that it is legal, and export a Showdown set to import.
 
 ## Common Issues for SysBot.NET ##
 **I have changed (some setting) but it is not working.**  
 Close the bot and restart it.
 
 **I see trainer data when I connect, but the bot is not moving at all.**  
-Dock your joycons and disconnect any wireless controllers.  Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png).  If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
+Dock your joycons and disconnect any wireless controllers. Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
+
+**I instantly get a crash every time I try to connect or start a bot.**  
+There is a problem with your connection. Ensure that you have installed sys-botbase correctly, that your PC is on the same network as your Switch, and that you have the IP and port correct.
 
 **I see trainer data when I connect, and the bot starts, but it doesn't make it into PIN entry or trade.**  
 Ensure that you have a strong connection and your text speed is set to fast.
 
 **My bot stops working correctly mid-trade, and I have "spin" enabled.**  
-Spinning is still experimental.  Turn it off to see if it fixes your issue.
+Spinning is still experimental. Turn it off to see if it fixes your issue.
 
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
-You need to re-invite your bot with permission to manage messages.  The bot is attempting to clear trade requests and failing.
+You need to re-invite your bot with permission to manage messages. The bot is attempting to clear trade requests and failing.
 
 **How do I set my custom OT/TID/SID for the Pokemon created by the bot?**  
-This should be in config.  Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
+This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
 
 **How do I get my TID16/SID16?**  
-Hover over a Pokemon's TID from your save file.  Both of these should be 5 digit numbers.
+Hover over a Pokemon's TID from your save file. Both of these should be 5 digit numbers.
 
 **Seed checking only returns an error about z3.**  
-Review the guide and ensure that you have installed z3 properly.  You should unblock the dlls.  In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
+Review the guide and ensure that you have installed z3 properly. You should unblock the dlls. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
 
 **I am using a hotspot/shitty hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
-Use a reliable connection.  Windows 7 is known to have issues.
+Use a reliable connection. Windows 7 is known to have issues.
 
 ## I have read all of this, but nothing is working. ##  
-Read the [PKHex-Plugins Wiki](https://github.com/architdate/PKHeX-Plugins/wiki) or the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki).  Make sure you have rebooted your Switch.  If these still don't resolve your issue, come to the ALM Discord linked on the repository.
+Read the [PKHex-Plugins Wiki](https://github.com/architdate/PKHeX-Plugins/wiki) or the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki). Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
 - Ask any PKHeX-Plugins questions in #plugins-discussion.
 - Ask any SysBot.NET questions in #sysbot-discussion.
