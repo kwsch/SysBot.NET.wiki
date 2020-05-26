@@ -13,9 +13,9 @@ This bot hosts raids and restarts the game once the raid is starting. It can be 
 * ExtraTimeEndRaid: Add extra time in milliseconds to wait before hitting HOME and closing the game. You may need to add extra time if your users are getting disconnected from the raid.
 * MinRaidCode / MaxRaidCode: The bot will pick a Link Code between these two numbers. Set them to the same number to use a fixed code or `-1` to use no Link Code.
 * FriendCode: If set, the bot will broadcast your Friend Code when it starts a raid if it is planning to add friends afterwards.
-* NumberFriendsToAdd / NumberFriendsToDelete: Self-explanatory.
+* NumberFriendsToAdd / NumberFriendsToDelete: Self-explanatory. Set these to ``0`` to disable adding or deleting friends.
 * InitialRaidsToHost: Sets the number of raids to host before adding or removing any friends. Setting this to ``0`` will cause the bot to try to delete and add friends before hosting any raids.
-* RaidsBetweenAddFriends / RaidsBetweenDeleteFriends: These can be individually configured to decide when to add or delete friends.
+* RaidsBetweenAddFriends / RaidsBetweenDeleteFriends: These can be individually configured to decide when to add or delete friends. Set these to ``0`` to disable them.
 * RowStartDeletingFriends / RowStartAddingFriends: If set to any number greater than ``1``, the bot will go down to that row and then to the far right before adding or deleting friends. This may be desirable if you have a long enough list that you want to add or delete older friends first.
 * ProfileNumber: If you have multiple profiles on your Switch, you can set this to tell the bot to modify friends from a different profile. The profiles are numbered from left to right starting at ``1``.
 
