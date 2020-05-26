@@ -1,12 +1,22 @@
 # Raid Bot
-This bot hosts raids and restarts the game once the raid is starting. Currently does not support adding/deleting friends due to need for more research.
+This bot hosts raids and restarts the game once the raid is starting. It can be configured to add and delete friends in between raids.
 
 ## Configuration
-* The recommended method to maintain bot connection to the Switch through restart is with ldn-mitm sysmodule.
-* Using hacked ROMs or extra settings (such as sideloading content via layeredfs) to create illegal raids will likely cause errors.
+* You must have ldn-mitm sysmodule installed to maintain bot connection to the Switch through restart.
+* Using hacked ROMs or extra settings (such as sideloading content via layeredfs) to create illegal raids frequently causes errors.
+* The friends list is not sorted by time added. To be fair, you may need to ensure that you are purging enough users to catch the oldest ones added. Adjust your add/remove settings appropriately.
+
+## Settings
 * MinTimeToWait: Set a minimum time to wait (0-180 seconds) before attempting to start a raid. If the lobby fills up before this time is reached, the bot will try to start regardless.
-* ExtraTimeEndRaid: Add extra time in milliseconds to wait before hitting HOME and closing the game. You may need to add extra time if your bot is not properly restarting the game or your users are getting disconnected from the raid.
+* ExtraTimeLoadRaid: Add extra time in milliseconds to wait right after "Invite Others". Use this if your game requires more time before you can lock into a Pokémon.
+* ExtraTimeOpenRaid: Add extra time in milliseconds to wait right after clicking the den, but before entering Link Code.
+* ExtraTimeEndRaid: Add extra time in milliseconds to wait before hitting HOME and closing the game. You may need to add extra time if your users are getting disconnected from the raid.
 * MinRaidCode / MaxRaidCode: The bot will pick a Link Code between these two numbers. Set them to the same number to use a fixed code or `-1` to use no Link Code.
+* FriendCode: If set, the bot will broadcast your Friend Code when it starts a raid if it is planning to add friends afterwards.
+* NumberFriendsToAdd / NumberFriendsToDelete: Self-explanatory.
+* InitialRaidsToHost: Sets the number of raids to host before adding or removing any friends. Set this to ``-1`` to disable it.
+* RaidsBetweenAddFriends / RaidsBetweenDeleteFriends: These can be individually configured to decide when to add or delete friends.
+* ProfileNumber: If you have multiple profiles on your Switch, you can set this to tell the bot to modify friends from a different profile. The profiles are numbered from left to right starting at ``1``.
 
 ## Positioning
 * Your raid should already be active. Face the nest so that you are able to interact with it.
