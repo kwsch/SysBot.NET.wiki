@@ -16,7 +16,7 @@ This bot hosts raids and restarts the game once the raid is starting. It can be 
 * NumberFriendsToAdd / NumberFriendsToDelete: Self-explanatory.
 * InitialRaidsToHost: Sets the number of raids to host before adding or removing any friends. Setting this to ``0`` will cause the bot to try to delete and add friends before hosting any raids.
 * RaidsBetweenAddFriends / RaidsBetweenDeleteFriends: These can be individually configured to decide when to add or delete friends.
-* RowStartDeletingFriends: If set to any number greater than ``1``, the bot will go down to that row and then to the far right before deleting friends.
+* RowStartDeletingFriends / RowStartAddingFriends: If set to any number greater than ``1``, the bot will go down to that row and then to the far right before adding or deleting friends. This may be desirable if you have a long enough list that you want to add or delete older friends first.
 * ProfileNumber: If you have multiple profiles on your Switch, you can set this to tell the bot to modify friends from a different profile. The profiles are numbered from left to right starting at ``1``.
 
 ## Positioning
