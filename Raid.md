@@ -14,10 +14,10 @@ This bot hosts raids and restarts the game once the raid is starting. It can be 
 * MinRaidCode / MaxRaidCode: The bot will pick a Link Code between these two numbers. Set them to the same number to use a fixed code or `-1` to use no Link Code.
 * FriendCode: If set, the bot will broadcast your Friend Code when it starts a raid if it is planning to add friends afterwards.
 * NumberFriendsToAdd / NumberFriendsToDelete: Self-explanatory.
-* InitialRaidsToHost: Sets the number of raids to host before adding or removing any friends.
+* InitialRaidsToHost: Sets the number of raids to host before adding or removing any friends. Setting this to ``0`` will cause the bot to try to delete and add friends before hosting any raids.
 * RaidsBetweenAddFriends / RaidsBetweenDeleteFriends: These can be individually configured to decide when to add or delete friends.
 * ProfileNumber: If you have multiple profiles on your Switch, you can set this to tell the bot to modify friends from a different profile. The profiles are numbered from left to right starting at ``1``.
 
 ## Positioning
-* Your raid should already be active. Face the nest so that you are able to interact with it.
+* Your raid should already be active. You should be in the Wild Area facing the nest so that you are able to interact with it.
 * Since your player will be leaving the raid and acting as an AI, we recommend setting your first party Pokémon as one that will be helpful even without your input.
