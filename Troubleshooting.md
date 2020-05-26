@@ -9,7 +9,7 @@ You are out of luck unless you are able to hack your Switch and install CFW. The
 Please ensure that you have the game and opened it.
 
 **I am not on the latest commit.**  
-Many issues people have are already fixed on more recent builds.
+Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
 - For PKHeX-Plugins, download the latest PKHeX-Plugins and PKHeX builds from #builds.
 - For SysBot.NET, follow the instructions in #sysbot-guide to download the latest build from GitHub.
 
