@@ -18,5 +18,4 @@
    * [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration)
    * [Discord Commands](https://github.com/kwsch/SysBot.NET/wiki/Discord-Commands)
    * [Twitch Integration](https://github.com/kwsch/SysBot.NET/wiki/Twitch-Integration)
-1. [FAQ - Getting Started](https://github.com/kwsch/SysBot.NET/wiki/FAQ)
 1. [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting)
