@@ -34,7 +34,7 @@ You will need to configure the bot's settings on your server separately. Restric
 - **UserBlacklist**: List of user IDs that cannot trade with the bot separated by commas. To get a user ID, you need to be in Developer Mode on Discord and right click a user's name to "Copy ID". Users can also be added with the ``$blacklist @user`` or ``$blacklistid #`` commands on Discord. They can be removed with the ``$unblacklist`` and ``$unblacklistid``.
 - **ReturnPK8s**: If enabled, the bot will send users a PK8 in PMs when they interact with the trade bot functions.
 
-## Channel Settings 
+### Channel Settings 
 - **ChannelWhitelist**: If any channels are added, these will be the only channels that the bot acknowledges commands. Channels can be added with ``$addchannel`` and removed with ``$removechannel``.
 - **LoggingChannels**: List of comma-separated channels where the bot posts its logs. If this is set to a public channel, users will be able to see link codes.
 - **TradeStartingChannels**: List of comma-separated channels where the bot announces trades by ticket number. Use this if you want to inform users of where they are in the queue so they do not have to constantly spam ``$qs``.
