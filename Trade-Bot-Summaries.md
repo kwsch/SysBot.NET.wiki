@@ -1,4 +1,8 @@
-### Trade Bots
+## Trade Bots
+The bot performs trades separated by queue. The Seed Check queue is separate from the Trade queue, and bots only process the queue they are assigned to. If the bot is assigned as FlexTrade, it will process all queues assigned by their weight.
+
+The bot will private message users when it is their turn to be processed.
+
 1. **Surprise Trade**: The bot will surprise trade PKM files from the Distribution folder.
 1. **Link Code**: The bot will carry out scheduled link trades to trade a PKM file.
    * Schedule trades via Discord/Twitch/Distribution folder.
@@ -11,4 +15,4 @@
    * Handles all queues rather than being assigned to only one queue.
    * Schedule trades via Discord/Twitch/Distribution folder.
 
-For Trading Bots, it is recommended to use the **Flex** bot as it will handle all types of Trade. For information on how to configure Flex trading, refer to [the associated wiki topic](https://github.com/kwsch/SysBot.NET/wiki/Settings).
+For Trading Bots, it is recommended to use the **Flex** bot as it will handle all types of Trade. For information on how to configure Flex trading, refer to [the associated wiki topic](https://github.com/kwsch/SysBot.NET/wiki/Settings#flex-trade-settings).
