@@ -11,13 +11,15 @@ This bot hosts raids and restarts the game once the raid is starting. It can be 
 #### Basic Settings
 * **MinTimeToWait**: Set a minimum time to wait (0-180 seconds) before attempting to start a raid. If the lobby fills up before this time is reached, the bot will try to start regardless.
 * **MinRaidCode** / **MaxRaidCode**: The bot will pick a Link Code between these two numbers. Set them to the same number to use a fixed code or `-1` to use no Link Code.
-* **RaidDescription**: Optional description of the raid that is announced by the bot when the lobby opens. This will be inserted in "Raid lobby for ``RaidDescription`` is open with code: ``code``."
+* **RaidDescription**: Optional description of the raid that is announced by the bot when the lobby opens. This will be inserted in "Raid lobby for ``RaidDescription`` is open with code: ``code``." If nothing is added, it will use automatic detection to announce the raid Pokémon species.
 * **FriendCode**: If set, the bot will broadcast your Friend Code when it starts a raid if it is planning to add friends afterwards.
 * **NumberFriendsToAdd** / **NumberFriendsToDelete**: Self-explanatory. Set these to ``0`` to disable adding or deleting friends.
 * **InitialRaidsToHost**: Sets the number of raids to host before adding or removing any friends. Setting this to ``0`` will cause the bot to try to delete and add friends before hosting any raids.
 * **RaidsBetweenAddFriends** / **RaidsBetweenDeleteFriends**: These can be individually configured to decide when to add or delete friends. Set these to ``0`` to disable them.
 * **RowStartDeletingFriends** / **RowStartAddingFriends**: If set to any number greater than ``1``, the bot will go down to that row and then to the far right before adding or deleting friends. This may be desirable if you have a long enough list that you want to add or delete older friends first.
 * **ProfileNumber**: If you have multiple profiles on your Switch, you can set this to tell the bot to modify friends from a different profile. The profiles are numbered from left to right starting at ``1``.
+* **EchoPartyReady**: Tells the bot to announce each party member and the Pokémon they lock into once they are ready.
+
 #### Timing-Related Settings
 These should be adjusted if your Switch takes more time than usual to click certain buttons.  Delays required for RaidBot are highly variable due to factors such as where the game is loaded from, the speed of the SD card, any extra apps, and strength of internet or Wi-Fi connection.
 * **ExtraTimeLoadGame**: Add extra time in milliseconds to wait after starting the game and before pressing A to exit the title screen. Add time if your game gets stuck in the title screen. You can further extend this if you want to increase the interval between raids.
