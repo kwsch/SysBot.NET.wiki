@@ -59,6 +59,9 @@ Dock your joycons and disconnect any wireless controllers. Check the Controller 
 **I instantly get a crash every time I try to connect or start a bot.**  
 There is a problem with your connection. Ensure that you have installed sys-botbase correctly, that your PC is on the same network as your Switch, and that you have the IP and port correct.
 
+**My Switch is docked and a particular bot repeatedly gets stuck in the same place.**  
+Some bots such as EggBot and FossilBot will malfunction while docked. Undock to see if it fixes your problem.
+
 **I see trainer data when I connect, and the bot starts, but it doesn't make it into PIN entry or trade.**  
 Ensure that you have a strong connection and your text speed is set to fast.
 
