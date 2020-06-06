@@ -10,6 +10,7 @@ To invite the Bot to your server, you must generate an OAuth2 URL with the corre
 - Send Messages
 - Read Message History
 - Attach Files (if ``convert`` is used to create a PKM file)
+- Embed Links (for the neat embeds such as in ``$stats``)
 
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
 
