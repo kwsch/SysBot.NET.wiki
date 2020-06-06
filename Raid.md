@@ -2,9 +2,9 @@
 This bot hosts raids and restarts the game once the raid is starting. It can be configured to add and delete friends in between raids.
 
 ## Configuration
-* You must have ldn_mitm sysmodule installed to maintain bot connection to the Switch through restart. The official release currently causes crashes after multiple restarts, so use the ``fix-memoryleak`` branch. This is available [here](https://github.com/spacemeowx2/ldn_mitm/tree/fix-memoryleak) or you can join our support server and get it from the pin in #sysbot-bugs.
-* Using hacked ROMs or extra settings (such as sideloading content via layeredfs) to create illegal raids frequently causes errors.
-* The friends list is not sorted by time added. To be fair, you may need to ensure that you are purging enough users to catch the oldest ones added. Adjust your add/remove settings appropriately.
+* You must have ldn_mitm sysmodule installed to maintain bot connection to the Switch through restart. The official release currently causes crashes after multiple restarts, so use the ``fix-memoryleak`` branch. This is available [here](https://github.com/spacemeowx2/ldn_mitm/tree/fix-memoryleak) or you can join our support server and get it from the pin in #sysbot-help.
+* Using hacked ROMs or extra settings (such as sideloading content via layeredfs) to create illegal raids frequently causes errors. This will not be supported by the program.
+* The friends list is not sorted by time added. To be fair, you may need to ensure that you are purging enough users to catch the oldest ones added. Adjust your add/remove settings appropriately. The bot cannot tell how many friends you have.
 * You need to use ``$echohere`` in your bot channel if you want it to announce Friend Code, Link Code, RaidDescription, and party members.
 
 ## Settings
