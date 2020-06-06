@@ -19,7 +19,7 @@ Once you have added your Discord bot to your server, paste your Bot Token into t
 
 When you Start your bots via the GUI, the Discord bot will be launched. 
 
-You will need to configure the bot's settings on your server separately. Restrict it to the channels you want it in. If you only want it in a few specific channels, remove all the permissions on the bot's role itself and add the role to specific channels only. Ensure that you do not have any other roles that are restricting the bot's permissions (including the "everyone" role).
+Configure the bot's settings on your server. Restrict it to the channels you want it in. If you only want it in a few specific channels, remove all the permissions on the bot's role itself and add the role to specific channels only. Ensure that you do not have any other roles that are restricting the bot's permissions (including the "everyone" role). Drag it up higher in the list of roles on the server if needed.
 
 **NOTE**: Restarting the program will not retain the users that have joined the queue.
 
