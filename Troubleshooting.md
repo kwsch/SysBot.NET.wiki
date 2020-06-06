@@ -69,7 +69,7 @@ Ensure that you have a strong connection and your text speed is set to fast.
 Spinning is still experimental. Turn it off to see if it fixes your issue.
 
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
-You need to re-invite your bot with permission to manage messages. The bot is attempting to clear trade requests and failing.
+You need to re-invite your bot with permission to manage messages. The bot is attempting to clear trade requests and failing. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
 
 **How do I set my custom OT/TID/SID for the Pokemon created by the bot?**  
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
