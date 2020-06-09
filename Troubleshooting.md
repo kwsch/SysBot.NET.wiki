@@ -77,7 +77,7 @@ Hover over a Pokemon's TID from your save file. Both of these should be 5 digit 
 **Seed checking only returns an error about z3.**  
 Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
 
-**I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch**
+**I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch.**  
 Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
 
 **I am using a hotspot/shitty hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
