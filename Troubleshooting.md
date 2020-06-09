@@ -17,10 +17,7 @@ Many issues people have are already fixed on more recent builds. The most recent
 [Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core)
 
 **I am using sys-botbase version 1.4.**  
-Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues.
-
-**I am getting bad eggs or I am getting set to box 11.**  
-Revert to the second-to-newest release of [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). The latest release has a bug. Ensure that your Wi-Fi connection is stable. You can try to ``ping (ip)`` in command prompt to check that the ping is low.
+Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc/
 
 **I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
 Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight. Reboot your Switch and try again.
@@ -71,14 +68,17 @@ Spinning is still experimental. Turn it off to see if it fixes your issue.
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
 You need to re-invite your bot with permission to manage messages. The bot is attempting to clear trade requests and failing. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
 
-**How do I set my custom OT/TID/SID for the Pokemon created by the bot?**  
+**I want to set my custom OT/TID/SID for the Pokemon created by the bot?**  
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
 
 **How do I get my TID16/SID16?**  
 Hover over a Pokemon's TID from your save file. Both of these should be 5 digit numbers.
 
 **Seed checking only returns an error about z3.**  
-Review the guide and ensure that you have installed z3 properly. You should unblock the dlls. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
+Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
+
+**I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch**
+Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
 
 **I am using a hotspot/shitty hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Windows 7 is known to have issues.
