@@ -54,7 +54,7 @@ Close the bot and restart it.
 Dock your joycons and disconnect any wireless controllers. Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
 
 **I instantly get a crash every time I try to connect or start a bot.**  
-There is a problem with your connection. Ensure that you have installed sys-botbase correctly, that your PC is on the same network as your Switch, and that you have the IP and port correct.
+There is a problem with your connection. Ensure that you have installed sys-botbase correctly, that your PC is on the same network as your Switch, and that you have the correct local IP with port 6000.
 
 **My Switch is docked and a particular bot repeatedly gets stuck in the same place.**  
 Some bots such as EggBot and FossilBot will malfunction while docked. Undock to see if it fixes your problem.
