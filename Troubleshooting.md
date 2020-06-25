@@ -22,6 +22,9 @@ Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/relea
 **I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
 Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight. Reboot your Switch and try again.
 
+**I am unable to connect (no trainer data on SysBot.NET, error in LiveHeX), or I instantly get a crash every time I try to connect or start a bot.**  
+There is a problem with your connection. Ensure that you have installed sys-botbase correctly, that your PC is on the same network as your Switch, and that you have the correct local IP with port 6000.
+
 **Shiny Pokemon have different TIDs.**  
 What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits). If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16. Shiny Pokemon alter the second number, the SID16, to force the Pokemon to be shiny. The visible G7TID is a function of the 5 digit TID16 and SID16.
 
@@ -52,9 +55,6 @@ Close the bot and restart it.
 
 **I see trainer data when I connect, but the bot is not moving at all.**  
 Dock your joycons and disconnect any wireless controllers. Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
-
-**I instantly get a crash every time I try to connect or start a bot.**  
-There is a problem with your connection. Ensure that you have installed sys-botbase correctly, that your PC is on the same network as your Switch, and that you have the correct local IP with port 6000.
 
 **My Switch is docked and a particular bot repeatedly gets stuck in the same place.**  
 Some bots such as EggBot and FossilBot will malfunction while docked. Undock to see if it fixes your problem.
