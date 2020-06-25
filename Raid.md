@@ -22,6 +22,8 @@ This bot hosts raids and restarts the game once the raid is starting. It can be 
 
 #### Timing-Related Settings
 These should be adjusted if your Switch takes more time than usual to click certain buttons.  Delays required for RaidBot are highly variable due to factors such as where the game is loaded from, the speed of the SD card, any extra apps, and strength of internet or Wi-Fi connection.
+* **ExtraTimeLoadProfile**: Add extra time in milliseconds to wait if clicking on a game requires more time for the profiles to load.
+* **ExtraTimeCheckDLC**: Add extra time in milliseconds if your game requires you to check if DLC is usable before starting.
 * **ExtraTimeLoadGame**: Add extra time in milliseconds to wait after starting the game and before pressing A to exit the title screen. Add time if your game gets stuck in the title screen. You can further extend this if you want to increase the interval between raids.
 * **ExtraTimeLoadRaid**: Add extra time in milliseconds to wait right after clicking the den, but before entering Link Code. Add time if your game requires more than 5 seconds to load the raid.
 * **ExtraTimeOpenRaid**: Add extra time in milliseconds to wait right after "Invite Others". Add time if your game requires more than 7 seconds before you can lock into a Pokémon.
