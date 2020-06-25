@@ -12,7 +12,7 @@ A: Try installing custom firmware -- follow an updated text guide from a trusted
 Q: _How do I install this?_    
 A: Download the latest commit (follow the green checkmark on a commit to download the published artifact), then extract and run the executable. Currently, only 64bit platforms are supported.
 
-![](https://cdn.discordapp.com/attachments/677045461709881344/684127997451698333/sysbotnet.gif)
+![](https://cdn.discordapp.com/attachments/679118802914508810/725609707464556634/DownloadSysBot.gif)
 
 ***
 
