@@ -26,7 +26,7 @@ Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [train
    * ForceSpecifiedBall: allows the user to attempt to specify a legal Pokéball by including it as a line in their set. This should be used as `Ball: Level Ball`.
    * AllowBruteForce: tries to brute force an encounter if one is not found. This is very CPU-intensive and usually unsuccessful.
    * UseXOROSHIRO: generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper-Trained afterwards.
-   * EnableEasterEggs: Tells the bot to replace illegal sets with Easter Egg joke Pokémon instead.
+   * EnableEasterEggs: Tells the bot to replace illegal sets with Easter Egg joke Pokémon instead. Brute Force needs to be off.
    * VerifyLegality: uses the PKHeX core to check legality of Pokémon before trading or cloning. This is the best way to avoid generating Pokémon that do not trade.
    * ResetHOMETracker: zeroes out the HOME tracker for traded and cloned Pokémon.
 
