@@ -9,6 +9,9 @@ A: Yes.
 Q: _How do I know if my Nintendo Switch is hackable?_    
 A: Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
 
+Q: _What is the current recommended version of Atmosphère and sys-botbase I need?_    
+A: SysBot.NET has been extensively tested on Atmosphère 0.12.0 and sys-botbase 1.3. If you upgrade to Atmosphère 0.13.0, beware that previous versions of ldn_mitm will crash instantly and you will need to download a hotfix.
+
 Q: _How do I install this?_    
 A: Download the latest commit (follow the green checkmark on a commit to download the published artifact), then extract and run the executable. Currently, only 64bit platforms are supported.
 
