@@ -63,14 +63,14 @@ Some bots such as EggBot and FossilBot will malfunction while docked. Undock to 
 **I see trainer data when I connect, and the bot starts, but it doesn't make it into PIN entry or trade.**  
 Ensure that you have a strong connection and your text speed is set to fast.
 
-**My bot stops working correctly mid-trade, and I have "spin" enabled.**  
-Spinning is still experimental. Turn it off to see if it fixes your issue.
-
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
 You need to re-invite your bot with permission to manage messages. The bot is attempting to clear trade requests and failing. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
 
 **I want to set my custom OT/TID/SID for the Pokemon created by the bot?**  
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
+
+**RaidBot keeps crashing whenever it opens the raid.**  
+This is often a symptom of sideloading files via layeredfs. Read the [Raid page](https://github.com/kwsch/SysBot.NET/wiki/Raid) carefully.
 
 **How do I get my TID16/SID16?**  
 Hover over a Pokemon's TID from your save file. Both of these should be 5 digit numbers.
@@ -81,7 +81,7 @@ Review the guide and ensure that you have installed z3 properly. Make sure you h
 **I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch.**  
 Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
 
-**I am using a hotspot/shitty hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
+**I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Windows 7 is known to have issues.
 
 ## I have read all of this, but nothing is working. ##  
