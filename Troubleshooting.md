@@ -5,13 +5,13 @@ This is a basic guide for common issues that users have with PKHeX-Plugins and S
 **I do not have CFW.**  
 You are out of luck unless you are able to hack your Switch and install CFW. The rest of this guide will not be helpful to you until you solve this problem.
 
-**I do not have Pokemon Sword/Shield, or I do not have the game open.**  
+**I do not have Pokémon Sword/Shield, or I do not have the game open.**  
 Please ensure that you have the game and opened it.
 
 **I am not on the latest commit.**  
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
 - For PKHeX-Plugins, download the latest PKHeX-Plugins from #builds in the server. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
-- For SysBot.NET, download the [latest build from Project Pokemon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
+- For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 [Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core)
@@ -26,8 +26,8 @@ Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (hold
 I instantly get a crash every time I try to connect or start a bot.**  
 There is a problem with your connection. Ensure that you have installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch), that your PC is on the same network as your Switch, and that you have the correct local IP with port 6000.
 
-**Shiny Pokemon have different TIDs.**  
-What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits). If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16. Shiny Pokemon alter the second number, the SID16, to force the Pokemon to be shiny. The visible G7TID is a function of the 5 digit TID16 and SID16.
+**Shiny Pokémon have different TIDs.**  
+What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits). If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16. Shiny Pokémon alter the second number, the SID16, to force the Pokémon to be shiny. The visible G7TID is a function of the 5 digit TID16 and SID16.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
@@ -38,7 +38,7 @@ We have not heard of anyone being banned for using either of these tools. Howeve
 **PKHeX doesn't open after installing the plugins.**  
 Make sure that you have unblocked both dlls. Go back to #plugins-guide if you do not know how to do this.
 
-**"Legalize Active Pokemon" is not working.**  
+**"Legalize Active Pokémon" is not working.**  
 The plugin uses basic information that is available in a Showdown set. Here is an example:
 ```
 Charizard-Gmax  
@@ -48,7 +48,7 @@ EVs: 1 HP
 IVs: 0 Atk  
 - Flamethrower
 ```  
-If you are editing the active Pokemon, ensure that this information is legal and the plugin will fill in the rest once you attempt to "Legalize Active Pokemon". Alternatively, copy the Showdown set and import with CTRL+I. You can go to [Pokemon Showdown](play.pokemonshowdown.com/) and build a Pokemon in Anything Goes, verify that it is legal, and export a Showdown set to import.
+If you are editing the active Pokémon, ensure that this information is legal and the plugin will fill in the rest once you attempt to "Legalize Active Pokémon". Alternatively, copy the Showdown set and import with CTRL+I. You can go to [Pokémon Showdown](play.pokemonshowdown.com/) and build a Pokémon in Anything Goes, verify that it is legal, and export a Showdown set to import.
 
 ## Common Issues for SysBot.NET ##
 **I have changed (some setting) but it is not working.**  
@@ -66,14 +66,14 @@ Ensure that you have a strong connection and your text speed is set to fast.
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
 You need to re-invite your bot with permission to manage messages. The bot is attempting to clear trade requests and failing. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
 
-**I want to set my custom OT/TID/SID for the Pokemon created by the bot?**  
+**I want to set my custom OT/TID/SID for the Pokémon created by the bot?**  
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
 
 **RaidBot keeps crashing whenever it opens the raid.**  
 This is often a symptom of sideloading files via layeredfs. Read the [Raid page](https://github.com/kwsch/SysBot.NET/wiki/Raid) carefully.
 
 **How do I get my TID16/SID16?**  
-Hover over a Pokemon's TID from your save file. Both of these should be 5 digit numbers.
+Hover over a Pokémon's TID from your save file. Both of these should be 5 digit numbers.
 
 **Seed checking only returns an error about z3.**  
 Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
