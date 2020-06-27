@@ -10,8 +10,8 @@ Please ensure that you have the game and opened it.
 
 **I am not on the latest commit.**  
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
-- For PKHeX-Plugins, download the latest PKHeX-Plugins and PKHeX builds from #builds.
-- For SysBot.NET, follow the instructions in #sysbot-guide to download the latest build from GitHub.
+- For PKHeX-Plugins, download the latest PKHeX-Plugins from #builds in the server. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
+- For SysBot.NET, download the [latest build from Project Pokemon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 [Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core)
