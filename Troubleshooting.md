@@ -16,8 +16,8 @@ Many issues people have are already fixed on more recent builds. The most recent
 **I am unable to trade or generate a Pokémon that is newly released.**  
 [Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core)
 
-**I am using sys-botbase version 1.4.**  
-Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Some users report success with version 1.5, but it may fail due to relying on an Atmosphere API call that isn't guaranteed to execute successfuly.
+**I am using sys-botbase version 1.4 or 1.5.**  
+Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Version 1.5 has also been reported to cause problems with bad eggs and box shifting.
 
 **I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
 Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight. Reboot your Switch and try again.
