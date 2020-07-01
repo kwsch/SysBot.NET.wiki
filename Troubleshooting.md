@@ -14,7 +14,7 @@ Many issues people have are already fixed on more recent builds. The most recent
 - For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
-[Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core)
+[Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core) If it is an event Pokémon, wait until a Wonder Card is released and put it in your MGDB folder under ``Operation > Legality``.
 
 **I am using sys-botbase version 1.4 or 1.5.**  
 Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Version 1.5 has also been reported to cause problems with bad eggs and box shifting.
