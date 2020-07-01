@@ -28,6 +28,7 @@ Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [train
    * EnableEasterEggs: Tells the bot to replace illegal sets with Easter Egg joke Pokémon instead.
    * VerifyLegality: uses the PKHeX core to check legality of Pokémon before trading or cloning. This is the best way to avoid generating Pokémon that do not trade.
    * ResetHOMETracker: zeroes out the HOME tracker for traded and cloned Pokémon.
+   * MGDBPath: directory for any additional Wonder Cards that should be loaded. Most Wonder Cards should be bundled with the PKHeX Core, but this can be used to load in any new Wonder Cards before an official release is published.
 
 ## Queue Mode
 
