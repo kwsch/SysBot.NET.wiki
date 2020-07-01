@@ -24,7 +24,7 @@ Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (hold
 
 **I am unable to connect (no trainer data on SysBot.NET, error in LiveHeX).  
 I instantly get a crash every time I try to connect or start a bot.**  
-There is a problem with your connection. Ensure that you have installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch), that your PC is on the same network as your Switch, and that you have the correct local IP with port 6000.
+There is a problem with your connection details. Ensure that you have installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch), that your IP is correct (check Homebrew Menu and press Y), that your port is 6000 (DO NOT CHANGE THIS), that your PC is on the same network as your Switch, and that you are either online in-game or running ldn_mitm.
 
 **Shiny Pokémon have different TIDs.**  
 What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits). If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16. Shiny Pokémon alter the second number, the SID16, to force the Pokémon to be shiny. The visible G7TID is a function of the 5 digit TID16 and SID16.
