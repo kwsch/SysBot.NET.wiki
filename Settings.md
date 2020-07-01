@@ -21,30 +21,37 @@ Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [train
 * You can specify your own TID/SID in the bot settings, but these should be the 5 digit numbers seen in PKHeX when hovering over the trainer information. These values may be changed if required for legality, such as for shiny Pokémon.
 * The legality search will yield the first valid encounter. If you provided data for Ruby and not for Sapphire, a Sapphire encounter will create default data instead based off of the settings, rather than a provided trainer template.
 * Other settings:
-   * SetAllLegalRibbons: attempts to add all legal ribbons according to PKHeX legality.
-   * SetMatchingBalls: applies a legal Pokéball that matches the color of the Pokémon.
-   * ForceSpecifiedBall: allows the user to attempt to specify a legal Pokéball by including it as a line in their set. This should be used as `Ball: Level Ball`.
-   * UseXOROSHIRO: generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper-Trained afterwards.
-   * EnableEasterEggs: Tells the bot to replace illegal sets with Easter Egg joke Pokémon instead.
-   * VerifyLegality: uses the PKHeX core to check legality of Pokémon before trading or cloning. This is the best way to avoid generating Pokémon that do not trade.
-   * ResetHOMETracker: zeroes out the HOME tracker for traded and cloned Pokémon.
-   * MGDBPath: directory for any additional Wonder Cards that should be loaded. Most Wonder Cards should be bundled with the PKHeX Core, but this can be used to load in any new Wonder Cards before an official release is published.
+   * **SetAllLegalRibbons**: attempts to add all legal ribbons according to PKHeX legality.
+   * **SetMatchingBalls**: applies a legal Pokéball that matches the color of the Pokémon.
+   * **ForceSpecifiedBall**: allows the user to attempt to specify a legal Pokéball by including it as a line in their set. This should be used as `Ball: Level Ball`.
+   * **UseXOROSHIRO**: generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper-Trained afterwards.
+   * **EnableEasterEggs**: Tells the bot to replace illegal sets with Easter Egg joke Pokémon instead.
+   * **VerifyLegality**: uses the PKHeX core to check legality of Pokémon before trading or cloning. This is the best way to avoid generating Pokémon that do not trade.
+   * **ResetHOMETracker**: zeroes out the HOME tracker for traded and cloned Pokémon.
+   * **MGDBPath**: directory for any additional Wonder Cards that should be loaded. Most Wonder Cards should be bundled with the PKHeX Core, but this can be used to load in any new Wonder Cards before an official release is published.
+
+## Feature Toggle
+These are various settings that can be configured.
+* **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings.
+* **ScreenDetection** / **ConsoleLanguage**: Allows switching between Original and ConsoleLanguageSpecific screen detection. ConsoleLanguageSpecific is currently more accurate for overworld detection. Ensure that you have set your ConsoleLanguage properly.
+* **CaptureVideoClip**: The bot will trigger recording a 30 second video clip when an encounter is found by Fossil Bot or Encounter Bot.
+* **ExtraTimeReconnectYComm**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
 
 ## Queue Mode
 
 The queue can be automatically closed by the program.
-1. Threshold: The queue will close when the amount of users in the queue hits the maximum threshold value. The queue will open once the amount of users in the queue decreases to the minimum threshold value.
-1. Interval: The queue will open for a specified amount of time, and will stay closed for another amount of time before re-opening.
-1. Manual: Sudo users can manually toggle the queue.
+1. **Threshold**: The queue will close when the amount of users in the queue hits the maximum threshold value. The queue will open once the amount of users in the queue decreases to the minimum threshold value.
+1. **Interval**: The queue will open for a specified amount of time and will stay closed for another amount of time before re-opening.
+1. **Manual**: Sudo users can manually toggle the queue.
 
 ## Flex Trade Settings
 You can adjust the weights of the queues to customize how users are prioritized:
-1. First come, first serve: 
+1. First come, first served: 
    * Set the Count weights to zero, set the weight mode to Add, and set the Time weights to the same value.
 1. Biggest queue first: Set the Count weights to the same value, and set the time weights to zero.
    * Mix and match the weights as you see fit. Default is 100 for count, and 1 for time.
 
-Note: Users with sudo permission are given highest weight, and will be processed first.
+Note: Users with sudo permission are given highest weight and will be processed first. Giving out sudo is not recommended except for testing since sudo users have power over your bot.
 
 ## Updating Auto Legality Mod and PKHeX Core
 SysBot does not automatically update legality checking for every new bug fix or new event. This means that if a new distribution raid is released, such as what happened with G-Max Pikachu raids, it will not be able to generate Pokémon from that raid or verify them as legal.
