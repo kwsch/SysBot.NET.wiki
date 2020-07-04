@@ -21,3 +21,5 @@ In the `Stream` settings, you will see the option to generate multiple files to 
 * User List: Users in queue (for scrolling text) -- not useful when running multiple bots.
 * Queue Count: Count of how many users in queue.
 * Bot Currently Handling text: Text to indicate which bot is handling which trainer.
+
+The Twitch bot maintains a list of users waiting for a code. If a user requests twice before sending a bot the code, they can receive previously-requested Pokémon.
