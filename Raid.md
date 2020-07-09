@@ -33,5 +33,5 @@ These should be adjusted if your Switch takes more time than usual to click cert
 
 
 ## Positioning
-* Your raid should already be active. You should be in the Wild Area facing the nest so that you are able to interact with it.
+* Your raid should already be active with Watts collected. Face the nest so that you are able to interact with it.
 * Since your player will be leaving the raid and acting as an AI, we recommend setting your first party Pokémon as one that will be helpful even without your input.
