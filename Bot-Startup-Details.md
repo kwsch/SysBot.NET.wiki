@@ -27,4 +27,4 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphere on y
 * Set your text speed to **Fast**. The bot should set your in-game PC to Box 1 if necessary. You should not have any in-game menus open when starting the bot.
 
 ## Bot Requirements  
-In addition to the hub configuration, you must ensure the game is set up correctly. Certain considerations are listed on the associated Bot wiki page. Double check your Player Character starting position for the bot you are trying to run.
+In addition to the hub configuration, you must ensure the game is set up correctly. Certain considerations are listed on the associated Bot wiki page. The [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings) page covers general configuration. Double check your Player Character starting position for the bot you are trying to run.
