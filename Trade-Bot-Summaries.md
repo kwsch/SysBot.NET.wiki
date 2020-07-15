@@ -13,7 +13,7 @@ The bot will private message users when it is their turn to be processed.
    - **MaxDumpTradeTime**: Max number of seconds the bot waits for Pokémon before disconnecting.
 1. **Flex**: Flexible bot will process anything in the SeedCheck->Clone->Dump->LinkCode queues. The priority for the queues can be adjusted with [Queue Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings#queue-settings).
    * Handles all queues rather than being assigned to only one queue.
-1. **Distribution**: Not a selectable bot. If **DistributeWhileIdle** is enabled, the bot will trade Pokémon from the Distribution folder based on the settings under **Distribution**.
+1. **Distribution**: Not a selectable bot. If **DistributeWhileIdle** is enabled, a trade bot will trade Pokémon from the Distribution folder based on the settings under **Distribution**.
 
 You can schedule trades via Discord/Twitch/YouTube.
 
