@@ -18,7 +18,7 @@ You can schedule trades via Discord/Twitch/YouTube. If **DistributeWhileIdle** i
 
 For trading bots, it is recommended to use the **Flex** bot as it will handle all types of trade. For information on how to configure Flex trading, refer to [the associated wiki topic](https://github.com/kwsch/SysBot.NET/wiki/Settings#flex-trade-settings).
 
-###Other Settings
+### Other Settings
 
 1. Trade
    - **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 45 seconds.
