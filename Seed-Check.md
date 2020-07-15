@@ -5,5 +5,9 @@ This bot behaves similar to the Link Trade bot, scheduling a trading session wit
 **REQUIRED**: In order to calculate seed results, you must put your platform specific (x64/x86) [`Microsoft.Z3.dll` & `libz3.dll`](https://github.com/Z3Prover/z3/releases) in the same folder as the executable. **Grab the x64 one**, unless you compiled the x86 build yourself.
 * This is the same requirement as the PKHeX Raid Plugin.
 * Make sure that both these plugins are unblocked so the program has access to them.
+* You may need the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) if you are still having problems.
 
-Trade results will be posted in the Log tab as well as messaged to the user on Discord.
+Seed check results will be sent to the user in private DMs.
+
+#### Settings:
+- **ShowAllZ3Results**: Return all seeds that match a Pokémon's EC, PID, and IV spread. In some cases, such as promoted 5 star raids, a Pokémon can match multiple seeds. The users will have to look up each one in an RNG calculator to figure out the correct one.
