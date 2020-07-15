@@ -18,16 +18,7 @@ You can schedule trades via Discord/Twitch/YouTube. If **DistributeWhileIdle** i
 
 For trading bots, it is recommended to use the **Flex** bot as it will handle all types of trade. For information on how to configure Flex trading, refer to [the associated wiki topic](https://github.com/kwsch/SysBot.NET/wiki/Settings#flex-trade-settings).
 
-### Other Settings
+#### Trade Bot Settings
 
-1. Trade
-   - **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 45 seconds.
-   - **MinTradeCode** / **MaxTradeCode**: The range of Link Codes the bot uses. Set them to the same value if you want to use the same Link Code every time.
-1. **Distribution**: Trades Pokémon from the Distribution folder while idle. If the Pokémon the other party shows matches a nickname from the folder, the bot will specifically inject that Pokémon to trade. Otherwise, it trades all the Pokémon in the folder in a specific order.
-   - **DistributeWhileIdle**: Toggles idle distribution on or off.
-   - **Shuffled**: The bot will trade all Pokémon in the Distribution folder and then shuffles the order when it starts over.
-   - **LedySpecies**: If set, the bot will require a matching species for a Ledy swap via nickname.
-   - **TradeCode** / **RandomCode**: If **RandomCode** is enabled, the bot will randomize Link Codes with **MinTradeCode** and **MaxTradeCode** under the Trade category. Otherwise, it uses the code specified in **TradeCode**.
-   - **SynchronizeBots**: If multiple distribution bots are active, this allows them to start trades at the same time. It is recommended to have all bots block each other to avoid matching.
-   - **SynchronizeDelayBarrier**: Amount of time in seconds to wait once all bots are prepared to start a trade.
-   - **SynchronizeTimeout**: Amount of time in seconds to wait before all bots are released, even if not all bots are ready.
+- **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 45 seconds.
+- **MinTradeCode** / **MaxTradeCode**: The range of Link Codes the bot uses. Set them to the same value if you want to use the same Link Code every time.
