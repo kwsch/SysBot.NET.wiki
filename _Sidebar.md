@@ -8,6 +8,7 @@
    * [Seed Check](https://github.com/kwsch/SysBot.NET/wiki/Seed-Check)
    * [Clone](https://github.com/kwsch/SysBot.NET/wiki/Clone)
    * [Dump](https://github.com/kwsch/SysBot.NET/wiki/Dump)
+   * [Distribution](https://github.com/kwsch/SysBot.NET/wiki/Distribution)
 1. [Other Bot Summaries](https://github.com/kwsch/SysBot.NET/wiki/Other-Bot-Summaries)
    * [Egg](https://github.com/kwsch/SysBot.NET/wiki/Egg-Finder)
    * [Fossil](https://github.com/kwsch/SysBot.NET/wiki/Fossil)
