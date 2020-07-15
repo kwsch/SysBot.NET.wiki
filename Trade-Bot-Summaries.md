@@ -23,7 +23,7 @@ For trading bots, it is recommended to use the **Flex** bot as it will handle al
 1. Trade
    - **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 45 seconds.
    - **MinTradeCode** / **MaxTradeCode**: The range of Link Codes the bot uses. Set them to the same value if you want to use the same Link Code every time.
-1. Distribution: Trades Pokémon from the Distribution folder while idle. If the Pokémon the other party shows matches a nickname from the folder, the bot will specifically inject that Pokémon to trade. Otherwise, it trades all the Pokémon in the folder in a specific order.
+1. **Distribution**: Trades Pokémon from the Distribution folder while idle. If the Pokémon the other party shows matches a nickname from the folder, the bot will specifically inject that Pokémon to trade. Otherwise, it trades all the Pokémon in the folder in a specific order.
    - **DistributeWhileIdle**: Toggles idle distribution on or off.
    - **Shuffled**: The bot will trade all Pokémon in the Distribution folder and then shuffles the order when it starts over.
    - **LedySpecies**: If set, the bot will require a matching species for a Ledy swap via nickname.
