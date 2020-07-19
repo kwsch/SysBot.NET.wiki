@@ -60,7 +60,7 @@ You can adjust the weights of the queues to customize how users are prioritized:
 Note: Users with sudo permission are given highest weight and will be processed first. Giving out sudo is not recommended except for testing since sudo users have power over your bot.
 
 ## Updating Auto Legality Mod and PKHeX Core
-SysBot does not automatically update legality checking for every new bug fix or new event. This means that if a new distribution raid is released, such as what happened with G-Max Pikachu raids, it will not be able to generate Pokémon from that raid or verify them as legal.
+SysBot does not automatically update legality checking for every new bug fix or new event. This means that if a new distribution raid is released, such as what happened with G-Max Pikachu raids, it will not be able to generate Pokémon from that raid or verify them as legal. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.**
 1. To update, you can join the Discord server and download the most recent PKHeX and PKHeX-Plugins from the #builds channel. You can also choose to build these yourself.
 1. Place `AutoModPlugins.dll` and `PKHeX.Core.dll` in the same folder as `SysBot.exe`.
 1. You may need to right click each of the dll files and unblock them.
