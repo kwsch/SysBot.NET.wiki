@@ -12,6 +12,7 @@ Please ensure that you have the game and opened it.
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
 - For PKHeX-Plugins, download the latest PKHeX-Plugins from #builds in the server. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 - For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
+There are often new commits to PKHeX Core and PKHeX-Plugins between updates to SysBot.NET. Refer to the Settings page for [how to update your DLLs](https://github.com/kwsch/SysBot.NET/wiki/Settings) to load up those updates. Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 [Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core) If it is an event Pokémon, wait until a Wonder Card is released and put it in your MGDB folder under ``Operation > Legality``.
