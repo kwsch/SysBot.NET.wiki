@@ -18,7 +18,7 @@ Settings are saved when you hit Start, and are also saved when you close the pro
 
 Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [trainer data section](https://github.com/architdate/PKHeX-Plugins/wiki/Automatic-Legality#trainer-data).
 * It should be noted that you need trainer data for EVERY version ID if you want to ensure that any generated Pokémon has the trainer details you provide.
-* You can specify your own TID/SID in the bot settings, but these should be the 5 digit numbers seen in PKHeX when hovering over the trainer information. These values may be changed if required for legality, such as for shiny Pokémon. If you do not provide trainer files for other games, ensure that your OT does not contain any characters that are illegal in any game.
+* You can specify your own TID/SID in the bot settings, but these should be the 5 digit numbers seen in PKHeX when hovering over the trainer information. These values may be changed by ALM if required for legality, such as for shiny Pokémon. If you do not provide trainer files for other games, ensure that your OT does not contain any characters that are illegal in any game.
 * The legality search will yield the first valid encounter. If you provided data for Ruby and not for Sapphire, a Sapphire encounter will create default data instead based off of the settings, rather than a provided trainer template.
 * Other settings:
    * **SetAllLegalRibbons**: attempts to add all legal ribbons according to PKHeX legality.
