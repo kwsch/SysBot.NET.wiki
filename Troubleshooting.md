@@ -76,6 +76,9 @@ This is often a symptom of sideloading files via layeredfs. Read the [Raid page]
 **How do I get my TID16/SID16?**  
 Hover over a Pokémon's TID from your save file. Both of these should be 5 digit numbers.
 
+**I put files in my Distribution directory but the bot can't find them.**  
+Check that 1) the files are not illegal, 2) they can be Surprise Traded if you're trying to Surprise Trade, 3) you are not putting the files in a location where the bot does not have access, such as OneDrive.
+
 **Seed checking only returns an error about z3.**  
 Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
 
