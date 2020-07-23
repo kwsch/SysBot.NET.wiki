@@ -58,8 +58,8 @@ Close the bot and restart it.
 **I see trainer data when I connect, but the bot is not moving at all.**  
 Dock your joycons and disconnect any wireless controllers. Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
 
-**My Switch is docked and a particular bot repeatedly gets stuck in the same place.**  
-Some bots such as EggBot and FossilBot will malfunction while docked. Undock to see if it fixes your problem.
+**The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
+You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST.
 
 **I see trainer data when I connect, and the bot starts, but it doesn't make it into PIN entry or trade.**  
 Ensure that you have a strong connection and your text speed is set to fast.
