@@ -65,13 +65,16 @@ You have a bad connection or you did not read the warning in the logs saying to 
 Ensure that you have a strong connection and your text speed is set to fast.
 
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
-You need to re-invite your bot with permission to manage messages. The bot is attempting to clear trade requests and failing. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
+Your bot doesn't have permission to manage messages. The bot is attempting to clear trade requests and failing. You need to either set its permissions or re-invite your bot with permission to manage messages. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
 
 **I want to set my custom OT/TID/SID for the Pokémon created by the bot?**  
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
 
 **RaidBot keeps crashing whenever it opens the raid.**  
 This is often a symptom of sideloading files via layeredfs. Read the [Raid page](https://github.com/kwsch/SysBot.NET/wiki/Raid) carefully.
+
+**The bot gets stuck on the overworld with "Unexpected behavior, recover position".**
+Try changing your ScreenDetection to the other mode. Original mode works fine for many people but can cause errors later down the line.
 
 **How do I get my TID16/SID16?**  
 Hover over a Pokémon's TID from your save file. Both of these should be 5 digit numbers.
