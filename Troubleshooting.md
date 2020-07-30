@@ -27,8 +27,6 @@ Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (hold
 I instantly get a crash every time I try to connect or start a bot.**  
 There is a problem with your connection details. Ensure that you have installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch), that your IP is correct (check Homebrew Menu and press Y), that your port is 6000 (DO NOT CHANGE THIS), that your PC is on the same network as your Switch, and that you are either online in-game or running ldn_mitm.
 
-**Shiny Pokémon have different TIDs.**  
-What you see in PKHeX is a gen 7 TID (6 digits) and SID (4 digits). If you hover, you'll see "ID:" followed by two 5 digit numbers, the TID16 and SID16. Shiny Pokémon alter the second number, the SID16, to force the Pokémon to be shiny. The visible G7TID is a function of the 5 digit TID16 and SID16.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
@@ -77,7 +75,7 @@ This is often a symptom of sideloading files via layeredfs. Read the [Raid page]
 Try changing your ScreenDetection to the other mode. Original mode works fine for many people but can cause errors later down the line.
 
 **How do I get my TID16/SID16?**  
-Hover over a Pokémon's TID from your save file. Both of these should be 5 digit numbers.
+Open the pk8 file in PKHeX and hover over its Pokémon's TID. Both of these should be 5 digit numbers.
 
 **I put files in my Distribution directory but the bot can't find them.**  
 Check that 1) the files are legal, 2) they can be Surprise Traded if you're trying to Surprise Trade, 3) you are putting the files in a location where the bot has access (NOT OneDrive).
