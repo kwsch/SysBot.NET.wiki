@@ -59,6 +59,17 @@ You can adjust the weights of the queues to customize how users are prioritized:
 
 Note: Users with sudo permission are given highest weight and will be processed first. Giving out sudo is not recommended except for testing since sudo users have power over your bot.
 
+## Stop Conditions
+These settings need be configured for Fossil Bot, Egg Bot, and Encounter Bot to tell the bot when it has found its target.
+* **StopOnSpecies**: Stop only on Pokémon of a particular species. By default, it is set to "None" and will not check species at all.
+* **TargetNature**: Stop only on Pokémon with a specific nature. By default, it is set to "Random" and will allow any nature.
+* **TargetIVs**: Allows you to specify IVs you want the bot to search for. The bot matches 0's and 31's, and otherwise considers any values a minimum value. When defining a spread, use "x" for unchecked IVs and "/" as a separator. By default, TargetIVs is empty and the bot will not check any IVs.
+  * Examples: specifying 31/0/25/25/25/25 will select for any Pokémon with 31 HP IV, 0 Att IV, and 25-31 of everything else. Specifying 31/0/x/x/x/x will select for any Pokémon with 31 HP IV, 0 Att IV, and any IV for the rest.
+* **ShinyTarget**: Allows you to specify the type of shiny to stop on. "DisableOption" ignores the shiny status.
+* **MarkOnly**: Only stops on Pokémon with a [Mark](https://bulbapedia.bulbagarden.net/wiki/Mark) if set to "true".
+* **CaptureVideoClip** / **ExtraTimeWaitCaptureVideo**: If enabled, the bot will hold Capture to record a 30 second video clip when it finds a target. Adjust the time in milliseconds if you want it to wait longer after a match. Beware that many encounters are detected before the Pokémon is visible on screen.
+
+
 ## Updating Auto Legality Mod and PKHeX Core
 SysBot does not automatically update legality checking for every new bug fix or new event. This means that if a new distribution raid is released, such as what happened with G-Max Pikachu raids, it will not be able to generate Pokémon from that raid or verify them as legal. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.**
 1. To update, you can join the Discord server and download the most recent PKHeX and PKHeX-Plugins from the #builds channel. You can also choose to build these yourself.
