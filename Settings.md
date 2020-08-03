@@ -60,7 +60,7 @@ You can adjust the weights of the queues to customize how users are prioritized:
 Note: Users with sudo permission are given highest weight and will be processed first. Giving out sudo is not recommended except for testing since sudo users have power over your bot.
 
 ## Stop Conditions
-These settings need be configured for Fossil Bot, Egg Bot, and Encounter Bot to tell the bot when it has found its target.
+These settings need be configured for Fossil Bot, Egg Bot, and Encounter Bot to tell the bot when it has found its target. It is your responsibility to ensure that these settings make sense for what you are hunting.
 * **StopOnSpecies**: Stop only on Pokémon of a particular species. By default, it is set to "None" and will not check species at all.
 * **TargetNature**: Stop only on Pokémon with a specific nature. By default, it is set to "Random" and will allow any nature.
 * **TargetIVs**: Allows you to specify IVs you want the bot to search for. The bot matches 0's and 31's, and otherwise considers any values a minimum value. When defining a spread, use "x" for unchecked IVs and "/" as a separator. By default, TargetIVs is empty and the bot will not check any IVs.
