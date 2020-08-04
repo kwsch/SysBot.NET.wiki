@@ -39,7 +39,7 @@ These are various settings that can be configured.
 ## Queue Settings  
 ### Flex Mode  
 1. **Weighted** mode allows you to assign customized weight to each type of queue. This allows you to specify how much you want the number of people in the queue and how long those people have waited to matter when the bot decides the next queue to process.
-**LessCheatyFirst** mode goes in the order SeedCheck, Clone, Dump, and Link Trade. The idea is less-popular and faster modes should be processed first.
+2. **LessCheatyFirst** mode goes in the order SeedCheck, Clone, Dump, and Link Trade. The idea is less-popular and faster modes should be processed first.
 
 ### Queue Toggle Mode
 The queue can be automatically opened and closed by the program.
