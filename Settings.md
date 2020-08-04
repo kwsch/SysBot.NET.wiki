@@ -34,7 +34,6 @@ Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [train
 These are various settings that can be configured.
 * **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings.
 * **ScreenDetection** / **ConsoleLanguage**: Allows switching between Original and ConsoleLanguageSpecific screen detection. ConsoleLanguageSpecific is currently more accurate for overworld detection. Ensure that you have set your ConsoleLanguage properly.
-* **CaptureVideoClip**: The bot will trigger recording a 30 second video clip when an encounter is found by Fossil Bot or Encounter Bot.
 * **ExtraTimeReconnectYComm**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
 
 ## Queue Settings  
