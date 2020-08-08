@@ -14,6 +14,11 @@ Many issues people have are already fixed on more recent builds. The most recent
 - For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 There are often new commits to PKHeX Core and PKHeX-Plugins between updates to SysBot.NET. Refer to the Settings page for [how to update your DLLs](https://github.com/kwsch/SysBot.NET/wiki/Settings) to load up those updates. Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.
 
+**I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to import a set or trade.**  
+Read the issue above. You are not on the latest updates, or you have mismatched the program dlls.
+- For PKHeX + PKHeX-Plugins, you must match stable release of PKHeX with stable release of PKHeX-Plugins, or use newest commit of both.
+- For SysBot.NET, you must delete or update old PKHeX.Core.dll and old PKHeX.Core.AutoMod.dll when you update SysBot.exe. SysBot.exe already contains these dlls, and if you keep old dlls in the same directory, they will override and it is the same as not updating them at all.
+
 **I am unable to trade or generate a Pokémon that is newly released.**  
 [Update your PKHeX Core and Auto Legality Mod.](https://github.com/kwsch/SysBot.NET/wiki/Settings#updating-auto-legality-mod-and-pkhex-core) If it is an event Pokémon, wait until a Wonder Card is released and put it in your MGDB folder under ``Operation > Legality``.
 
