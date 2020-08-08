@@ -1,7 +1,7 @@
 [Home](https://github.com/kwsch/SysBot.NET/wiki)
 1. [SysBot.Pokémon](https://github.com/kwsch/SysBot.NET/wiki/SysBot.Pok%C3%A9mon-GUI-Usage)
-   * [Building the .sln](https://github.com/kwsch/SysBot.NET/wiki/Building-the-.sln)
 1. [Bot Startup Details](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details)
+   * [Building the .sln](https://github.com/kwsch/SysBot.NET/wiki/Building-the-.sln)
 1. [Trade Bot Summaries](https://github.com/kwsch/SysBot.NET/wiki/Trade-Bot-Summaries)
    * [Surprise Trade](https://github.com/kwsch/SysBot.NET/wiki/Surprise-Trade)
    * [Link Code](https://github.com/kwsch/SysBot.NET/wiki/Link-Code)
