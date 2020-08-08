@@ -70,7 +70,8 @@ These settings need be configured for Fossil Bot, Egg Bot, and Encounter Bot to 
 
 
 ## Updating Auto Legality Mod and PKHeX Core
-SysBot does not automatically update legality checking for every new bug fix or new event. This means that if a new distribution raid is released, such as what happened with G-Max Pikachu raids, it will not be able to generate Pokémon from that raid or verify them as legal. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.**
+SysBot does not automatically update legality checking for every new bug fix or new event. This means that if a new distribution raid is released, such as what happened with G-Max Pikachu raids, it will not be able to generate Pokémon from that raid or verify them as legal. 
 1. To update, you can join the Discord server and download the most recent PKHeX and PKHeX-Plugins from the #builds channel. You can also choose to build these yourself.
 1. Place `AutoModPlugins.dll` and `PKHeX.Core.dll` in the same folder as `SysBot.exe`.
 1. You may need to right click each of the dll files and unblock them.
+1. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.** Either delete old DLLs and use the one bundled into SysBot.exe, or download brand new ones to replace the ones you have.
