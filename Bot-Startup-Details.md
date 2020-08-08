@@ -28,4 +28,22 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphere on y
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive.
 
 ## Bot Requirements  
-In addition to the hub configuration, you must ensure the game is set up correctly. Certain considerations are listed on the associated Bot wiki page. The [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings) page covers general configuration. Double check your Player Character starting position for the bot you are trying to run.
+In addition to the hub configuration, you must ensure the game is set up correctly. Ensure the game is in a quiet area. Certain considerations are listed on the associated Bot wiki page. The [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings) page covers general configuration. Double check your Player Character starting position for the bot you are trying to run.
+
+## GUI Usage
+1. Launch the executable (.exe). You will see a program pop up:  
+
+   ![Main Screen](https://user-images.githubusercontent.com/30205550/85934014-00c03d00-b8a3-11ea-98a1-62b4d8d16aaf.png)
+
+1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always repoint to a different folder; these are just defaults.
+1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure.  
+
+   ![Config](https://user-images.githubusercontent.com/30205550/89702816-c4084c80-d90a-11ea-887c-8aa0568ece6a.png)
+
+1. Add the IP/Port of the console to the list of bots. The default port for sys-botbase is always **6000**.
+1. Click **Start** when ready.
+1. Bots will run until **Stop** is pressed. **Idle** can be used to tell a trade bot to complete the current trade and then do nothing.
+1. Close the program. The settings will be saved between sessions.
+1. Note: Some settings can be changed during runtime, while others are only used during startup (high initialization cost). 
+
+**Note**: For clean stopping (finish current task) rather than an abrupt stopping, hold control or shift when clicking the Stop button. The bot will finish its current task, and go to the idle state. When wanting to restart, do a regular Stop, then Start.
