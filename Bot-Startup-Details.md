@@ -12,6 +12,12 @@ A: Try installing custom firmware -- follow an updated text guide from a trusted
 Q: _What is the current recommended version of Atmosphère and sys-botbase I need?_    
 A: SysBot.NET has been extensively tested on Atmosphère 0.12.0 and sys-botbase 1.3. If you upgrade to Atmosphère 0.13.0, beware that previous versions of ldn_mitm will crash instantly and you will need to download a hotfix.
 
+Q: _Can I use this on SXOS?_    
+A: No, SXOS does not have the ability to load up the necessary sysmodules.
+
+Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_    
+A: No, this only works for Pokémon Sword and Pokémon Shield.
+
 Q: _How do I install this?_    
 A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64bit platforms are supported.
 
