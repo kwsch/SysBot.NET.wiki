@@ -13,7 +13,7 @@
    * [Fossil](https://github.com/kwsch/SysBot.NET/wiki/Fossil)
    * [Raid](https://github.com/kwsch/SysBot.NET/wiki/Raid)
    * [Encounter](https://github.com/kwsch/SysBot.NET/wiki/Encounter)
-1. [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings)
+1. [Settings / Updates](https://github.com/kwsch/SysBot.NET/wiki/Settings)
 1. Integrations
    * [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration)
    * [Discord Commands](https://github.com/kwsch/SysBot.NET/wiki/Discord-Commands)
