@@ -13,7 +13,7 @@ Q: _What is the current recommended version of Atmosphère and sys-botbase I nee
 A: SysBot.NET has been extensively tested on Atmosphère 0.12.0 and sys-botbase 1.3. If you upgrade to Atmosphère 0.13.0, beware that previous versions of ldn_mitm will crash instantly and you will need to download a hotfix.
 
 Q: _Can I use this on SXOS?_    
-A: No, SXOS does not have the ability to load up the necessary sysmodules.
+A: You might be able to make it to work yourself, but we do not provide any technical support for SXOS.
 
 Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_    
 A: No, this only works for Pokémon Sword and Pokémon Shield.
