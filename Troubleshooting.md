@@ -12,7 +12,7 @@ Please ensure that you have the game and opened it.
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
 - For PKHeX-Plugins, download the latest PKHeX-Plugins from #builds in the server. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 - For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
-There are often new commits to PKHeX Core and PKHeX-Plugins between updates to SysBot.NET. Refer to the Settings page for [how to update your DLLs](https://github.com/kwsch/SysBot.NET/wiki/Settings) to load up those updates. Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.
+There are often new commits to PKHeX Core and PKHeX-Plugins between updates to SysBot.NET. Refer to the Settings page for [how to update your DLLs](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates) to load up those updates. Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.
 
 **I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to import a set or trade.**  
 Read the issue above. You are not on the latest updates, or you have mismatched the program dlls.
