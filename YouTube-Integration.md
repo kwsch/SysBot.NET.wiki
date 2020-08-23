@@ -1,18 +1,18 @@
 # YouTube Integration
 
-**NOTE: YouTube Integration as of this moment only supports distributions and not trades. Please continue to follow this guide only if you are interested in setting up YouTube Integration for distributions. Also YouTube bots get rate-limited extremely fast and so cannot be used for long periods of time. Support for this Integration is experimental**
+**NOTE: **YouTube Integration only supports Distribution trades, not custom requests.** This is because YouTube bots get rate-limited extremely quickly and cannot be used for long periods of time, even as Distribution-only bots. Support for this integration is experimental at best.**
 
 ## Setup
-Create a new YouTube Bot Application on Google's Developer Portal. You can create authorization credentials (OAuth 2.0) for your bot by following the guide [here](https://developers.google.com/youtube/registering_an_application). Please create OAuth 2.0 Credentials only. This is necessary for Hub Settings. Note down the `Client ID` and the `Client Secret` that you get after you create an application. 
+Create a new YouTube Bot Application on Google's Developer Portal. You can create authorization credentials (OAuth 2.0) for your bot by following the guide [here](https://developers.google.com/youtube/registering_an_application). Create OAuth 2.0 Credentials only. This is necessary for Hub Settings. Note down the `Client ID` and the `Client Secret` that you get after you create an application. 
 
 ## Before Starting
 Paste your Bot's `Client ID` and `Client Secret` in the Hub Settings for YouTube.
 
 Enter your own `Channel ID` in the Hub Settings. To find the Channel ID for your own channel, follow the instructions listed [here](https://support.google.com/youtube/answer/3250431?hl=en)
 
-When you Start your bots via the GUI, the YouTube bot will be launched. 
+Follow the [instructions for setting up a Distribution bot](https://github.com/kwsch/SysBot.NET/wiki/Distribution).
 
-**NOTE**: Restarting the program will not retain the users that have joined the queue.
+When you Start your bots via the GUI, the YouTube bot will be launched. 
 
 ## Settings
 ### Startup Settings (Mandatory):
@@ -22,15 +22,14 @@ When you Start your bots via the GUI, the YouTube bot will be launched.
 - **CommandPrefix**: Prefix for the bot commands. The default is `$`.
 
 ### Operation Settings (Optional):
-- **MessageStart**: Message that gets sent after the countdown to trade.
+- **MessageStart**: Message that is sent after the countdown to trade.
 - **SudoList**: List of usernames that have admin powers over the bot in the YouTube chat.
 - **UserBlacklist**: List of usernames that cannot trade with the bot separated by commas.
 
 ## Commands
 ### Sudo Commands:
 Following commands assume the prefix is `$`
-- `$pr`: Reloads the distribution pool. To be used by sudo members after changing Pokemon in the distribution folder.
-- `$pc`: Returns the number of Pokemon in the distribution pool.
+- `$pr`: Reloads the distribution pool after changing Pokémon in the distribution folder. Sudo users only.
+- `$pc`: Returns the number of Pokémon in the distribution pool.
 
-
-When setting things up (prior to hitting Start for the first time), it is recommended that you close the program afterwards so that your settings are saved -- don't kill the process (if running under a debugger like Visual Studio).
+We recommend that you close the program (prior to running the bot for the first time) after inputting your settings so they are saved. Don't kill the process if running under a debugger like Visual Studio.
