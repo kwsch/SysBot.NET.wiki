@@ -1,6 +1,6 @@
 # YouTube Integration
 
-**NOTE: **YouTube Integration only supports Distribution trades, not custom requests.** This is because 1) YouTube bots get rate-limited extremely quickly and cannot be used for long periods of time, even as Distribution-only bots, and 2) whispers do not exist, so all trade codes are public and easy for others to snipe. Support for this integration is experimental at best.**
+**NOTE**: **YouTube Integration only supports Distribution trades, not custom requests.** This is because 1) YouTube bots get rate-limited extremely quickly and cannot be used for long periods of time, even as Distribution-only bots, and 2) whispers do not exist, so all trade codes are public and easy for others to snipe. Support for this integration is experimental at best.
 
 ## Setup
 Create a new YouTube Bot Application on Google's Developer Portal. You can create authorization credentials (OAuth 2.0) for your bot by following the guide [here](https://developers.google.com/youtube/registering_an_application). Create OAuth 2.0 Credentials only. This is necessary for Hub Settings. Note down the `Client ID` and the `Client Secret` that you get after you create an application. 
