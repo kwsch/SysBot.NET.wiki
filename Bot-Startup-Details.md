@@ -34,7 +34,7 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphere on y
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive.
 
 ## Bot Requirements  
-In addition to the hub configuration, you must ensure the game is set up correctly. Ensure the game is in a quiet area. Certain considerations are listed on the associated Bot wiki page. The [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings) page covers general configuration. Double check your Player Character starting position for the bot you are trying to run.
+In addition to the hub configuration, you must ensure the game is set up correctly. Ensure the game is in a quiet area. Certain considerations are listed on the associated Bot wiki page. The [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates) page covers general configuration. Double check your Player Character starting position for the bot you are trying to run.
 
 ## GUI Usage
 1. Launch the executable (.exe). You will see a program pop up:  
