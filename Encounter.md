@@ -3,7 +3,7 @@ This guide assumes you have followed the instructions under [Bot Startup Details
 
 ## Configuration
 * Under the Hub tab, set the **EncounteringType** you want to run.
-* Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Settings#stop-conditions) to tell the bot what kind of Pokémon to target.
+* Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates#stop-conditions) to tell the bot what kind of Pokémon to target.
 
 ## In-Game Setup
 1. Optimally, your first Pokémon should not be shiny or have any announced abilities. It should also have enough Speed to run away from the opposing Pokémon if this is part of the routine. This makes encounters faster.
