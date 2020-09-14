@@ -9,6 +9,7 @@
 * Some settings are only checked when the program first starts, generally for computationally intensive setup. Examples include:
    * Fake trainer data used to generate new `PKM` files from a `ShowdownSet`. For fake TID/SID, we need the 16 bit values rather than the 6digit TID style of current games. Hover over the TID/SID in PKHeX to get the old-style representation (16bit).
    * Role/UserID permissions (to join a queue).
+   * Stop conditions (for loading in IVs).
 
 Settings are saved when you hit Start, and are also saved when you close the program. The values are saved in `config.json`. 
 * Deleting the config will cause the program to regenerate the default settings the next time it opens.
