@@ -1,7 +1,7 @@
 `SysBot.Pokemon`'s settings are split into multiple classes, arranged by their general function. When you click on a setting's row, the bottom pane will give you a description of what the setting controls.
 
 ## General
-
+If you cannot get a setting to "stick", restart the program or remove/readd the bot.
 * Most settings can be changed while the program is running, allowing for small behavior tweaks without stopping the bots. Examples include:
    * Toggling the ability for users to join the queue
    * Changing when the queue automatically closes/opens
@@ -11,7 +11,7 @@
    * Role/UserID permissions (to join a queue).
    * Stop conditions (for loading in IVs).
 
-Settings are saved when you hit Start, and are also saved when you close the program. The values are saved in `config.json`. 
+Settings are saved when you hit Start, and are also saved when you close the program. The values are saved in `config.json`.
 * Deleting the config will cause the program to regenerate the default settings the next time it opens.
 * In general, config files are compatible for future updates. However, some settings may be forgotten/reset, so if you notice things misbehaving, double check your settings for that feature.
 
