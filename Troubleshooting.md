@@ -29,8 +29,15 @@ Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/relea
 Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight. Reboot your Switch and try again.
 
 **I am unable to connect (no trainer data on SysBot.NET, error in LiveHeX).  
-I instantly get a crash every time I try to connect or start a bot.**  
-There is a problem with your connection details. Ensure that you have installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch), that your IP is correct (check Homebrew Menu and press Y), that your port is 6000 (DO NOT CHANGE THIS), that your PC is on the same network as your Switch, and that you are either online in-game or running ldn_mitm.
+I instantly get a crash every time I try to connect or start a bot.  
+I get an error about ``SysBot.Base.SwitchConnectionAsync.Read(Byte[] buffer)``.**  
+There is a problem with your connection setup. Ensure that you have:
+1. Properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
+2. Your IP is correct (check Homebrew Menu and press Y).
+3. Your port is 6000 (DO NOT CHANGE THIS).
+4. Your PC is on the same network as your Switch.
+5. You are either online in-game or running ldn_mitm.
+6. Your Switch is close enough to your router to reduce Wi-Fi errors.
 
 
 **I am scared of getting banned if I go online.**  
