@@ -25,7 +25,7 @@ A: Download the latest commit ([link to download page](https://projectpokemon.or
 
 ## General Usage
 For best use of SysBot.NET, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
-* Dock your joycons and disable all wireless controllers.
+* Dock your joycons and disable all extra controllers.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. Make sure your console and PC have a reliable internet connection as timing is important for these bots.
 * You will need [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases) for the bot to connect to your Switch on port 6000.
 * Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are also known to cause issues.
