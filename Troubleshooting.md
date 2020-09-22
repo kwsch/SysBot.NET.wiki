@@ -66,7 +66,7 @@ If you are editing the active Pokémon, ensure that this information is legal an
 Close the bot and restart it.
 
 **I see trainer data when I connect, but the bot is not moving at all.**  
-Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
+Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
 
 **The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
 You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST.
