@@ -10,13 +10,13 @@ Please ensure that you have the game and opened it.
 
 **I am not on the latest commit.**  
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
-- For PKHeX-Plugins, download the latest PKHeX-Plugins from #builds in the server. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
+- **Development build of PKHeX-Plugins is not recommended unless you are testing something and willing to accept errors. Revert and use stable if you have problems.** For PKHeX-Plugins, download the latest PKHeX-Plugins from #builds in the server. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 - For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 There are often new commits to PKHeX Core and PKHeX-Plugins between updates to SysBot.NET. Refer to the Settings page for [how to update your DLLs](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates) to load up those updates. Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.
 
 **I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to import a set or trade.**  
 Read the issue above. You are not on the latest updates, or you have mismatched the program dlls.
-- For PKHeX + PKHeX-Plugins, you must match stable release of PKHeX with stable release of PKHeX-Plugins, or use newest commit of both.
+- For PKHeX + PKHeX-Plugins, you must match stable release of PKHeX with stable release of PKHeX-Plugins, or use newest commit of both. **Stable builds are recommended.**
 - For SysBot.NET, you must delete or update old PKHeX.Core.dll and old PKHeX.Core.AutoMod.dll when you update SysBot.exe. SysBot.exe already contains these DLLs, and if you keep old DLLs in the same directory, they will override and it is the same as not updating them at all.
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
@@ -66,7 +66,7 @@ If you are editing the active Pokémon, ensure that this information is legal an
 Close the bot and restart it.
 
 **I see trainer data when I connect, but the bot is not moving at all.**  
-Dock your joycons and disconnect any wireless controllers. Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
+Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see both a [controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," restart your Switch and re-install sys-botbase.
 
 **The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
 You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST.
