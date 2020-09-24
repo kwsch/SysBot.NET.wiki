@@ -9,8 +9,8 @@ A: Yes.
 Q: _How do I know if my Nintendo Switch is hackable?_    
 A: Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
 
-Q: _What is the current recommended version of Atmosphère and sys-botbase I need?_    
-A: SysBot.NET has been extensively tested on sys-botbase 1.3; all other versions have been reported to cause problems. Atmosphère 0.12.0, 0.13.0,and 0.14.0 all work, but ldn_mitm does not work properly for 0.14.0 currently and crashes after many resets.  Be sure you are using the correct version of ldn_mitm if you choose to run this sysmodule. We have built ldn_mitm for each Atmosphère version pinned in the Discord server in the #sysbot-pkmn-help channel.
+Q: _What are the current recommended versions of Atmosphère, sys-botbase, and ldn_mitm I need?_  
+A: SysBot.NET has been extensively tested on sys-botbase 1.3; all other versions have been reported to cause problems. Latest version of [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere/releases) and [Hekate](https://github.com/CTCaer/hekate/releases) are recommended. The latest version of [ldn_mitm 1.6.0](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.6.0) is verified to work correctly.
 
 Q: _Can I use this on SXOS?_    
 A: You might be able to make it to work yourself, but we do not provide any technical support for SXOS.
@@ -18,7 +18,7 @@ A: You might be able to make it to work yourself, but we do not provide any tech
 Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_    
 A: No, this only works for Pokémon Sword and Pokémon Shield.
 
-Q: _How do I install this?_    
+Q: _How do I install this?_  
 A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64bit platforms are supported.
 
 ***
