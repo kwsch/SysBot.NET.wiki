@@ -68,6 +68,7 @@ These settings need be configured for Fossil Bot, Egg Bot, and Encounter Bot to 
 * **ShinyTarget**: Allows you to specify the type of shiny to stop on. "DisableOption" ignores the shiny status.
 * **MarkOnly**: Only stops on Pokémon with a [Mark](https://bulbapedia.bulbagarden.net/wiki/Mark) if set to "true".
 * **CaptureVideoClip** / **ExtraTimeWaitCaptureVideo**: If enabled, the bot will hold Capture to record a 30 second video clip when it finds a target. Adjust the time in milliseconds if you want it to wait longer after a match. Beware that many encounters are detected before the Pokémon is visible on screen.
+* **MatchShinyAndIV**: If set to "true", the bot will only stop if the encounter matches the TargetIvs and ShinyTarget. Otherwise, it will stop if either of them match. This is useful if you are okay with specific IVs or any shiny with any IVs, but do not necessarily want both on the same Pokémon.
 
 
 ## Updating Auto Legality Mod and PKHeX Core
