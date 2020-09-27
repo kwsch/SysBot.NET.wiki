@@ -75,4 +75,4 @@ SysBot already contains stable releases of Auto Legality Mod and PKHeX Core. How
 1. To update, download or build the most recent commit for PKHeX and PKHeX-Plugins.
 1. Place `AutoModPlugins.dll` and `PKHeX.Core.dll` in the same folder as `SysBot.exe`.
 1. You may need to right click each of the DLL files and unblock them if you downloaded from online.
-1. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.** Either delete old DLLs and use the one bundled into SysBot.exe, or download brand new ones to replace the ones you have.
+1. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.** Either delete old DLLs and use the one bundled into SysBot.exe, or download/build brand new ones to replace the ones you have.
