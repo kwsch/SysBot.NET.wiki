@@ -31,7 +31,7 @@ Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (hold
 **I am unable to connect (no trainer data on SysBot.NET, error in LiveHeX).  
 I instantly get a crash every time I try to connect or start a bot.  
 I get an error about ``SysBot.Base.SwitchConnectionAsync.Read(Byte[] buffer)``.**  
-There is a problem with your connection setup. Ensure that:
+There is a problem with your connection setup, or your connection has ended and crashed the bot. Ensure that:
 1. You have properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
 2. Your IP is correct (check Homebrew Menu and press Y).
 3. Your port is 6000 (DO NOT CHANGE THIS).
