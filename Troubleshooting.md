@@ -10,7 +10,7 @@ Please ensure that you have the game and opened it.
 
 **I am not on the latest commit.**  
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
-- **Development build of PKHeX-Plugins is not recommended unless you are testing something and willing to accept errors. Revert and use stable if you have problems.** For PKHeX-Plugins, download the latest PKHeX-Plugins from #builds in the server. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
+- **Development build of PKHeX-Plugins is not recommended unless you are testing something and willing to accept errors. Revert and use stable if you have problems.** For PKHeX-Plugins, you will have to build it yourself. You will also need the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 - For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 There are often new commits to PKHeX Core and PKHeX-Plugins between updates to SysBot.NET. Refer to the Settings page for [how to update your DLLs](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates) to load up those updates. Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.
 
