@@ -28,6 +28,7 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphere on y
 * Dock your joycons and disable all extra controllers.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. Make sure your console and PC have a reliable internet connection as timing is important for these bots.
 * You will need [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases) for the bot to connect to your Switch on port 6000.
+  - Download ``sys-botbase.zip`` version 1.3 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
 * Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are also known to cause issues.
 * Installing ldn_mitm allows the bot to interact with your Switch even when you are not online. One bonus is that if your trade bot is disconnected or you get softbanned, it can reconnect to Y-Comm. This is required for Raid Bot if you want it to close and restart your game between raids.
 * Set your text speed to **Fast**. The bot should set your in-game PC to Box 1 if necessary. You should not have any in-game menus open when starting the bot.
