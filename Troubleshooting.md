@@ -1,7 +1,7 @@
 ## Information ##
 This is a basic guide for common issues that users have with PKHeX-Plugins and SysBot.NET.
 
-## Common Issues for both PKHeX-Plugins and SysBot.NET ##
+## Common Issues for SysBot.NET ##
 **I do not have CFW.**  
 You are out of luck unless you are able to hack your Switch and install CFW. The rest of this guide will not be helpful to you until you solve this problem.
 
@@ -9,14 +9,10 @@ You are out of luck unless you are able to hack your Switch and install CFW. The
 Please ensure that you have the game and opened it.
 
 **I am not on the latest commit.**  
-Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download them from the support server:
-- For SysBot.NET, download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
-- **Development builds of PKHeX-Plugins and PKHeX Core are not recommended unless you are testing something and willing to accept errors. Revert and use stable if you have problems.** For PKHeX-Plugins, you will have to build it yourself. This should be paired with the [latest development build of PKHeX](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/). There are often new commits to PKHeX Core and PKHeX-Plugins between updates to SysBot.NET. Refer to the Settings page for [how to update your DLLs](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates#updating-auto-legality-mod-and-pkhex-core) to UNSTABLE builds.
+Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 
-**I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to import a set or trade.**  
-Read the issue above. You are not on the latest updates, or you have mismatched the program dlls.
-- For PKHeX + PKHeX-Plugins, you must match stable release of PKHeX with stable release of PKHeX-Plugins, or use newest commit of both. **Stable builds are recommended.**
-- For SysBot.NET, you must delete or update old PKHeX.Core.dll and old PKHeX.Core.AutoMod.dll when you update SysBot.exe. SysBot.exe already contains these DLLs, and if you keep old DLLs in the same directory, they will override and it is the same as not updating them at all.
+**I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to trade.**  
+Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.dll`` or ```PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory. SysBot.exe already contains stable versions of these DLLs. If you are getting these errors on UNSTABLE builds, revert to stable.
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 Ensure that you are on the latest commit of SysBot.NET. If it is an event Pokémon, wait until a Wonder Card is released on [Project Pokemon](https://projectpokemon.org/home/files/category/2-event-gallery/) and put it in your MGDB folder under ``Operation > Legality``. If the latest commit of SysBot.NET does not work, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates#updating-auto-legality-mod-and-pkhex-core), but do not do this unless you understand what you are doing.
@@ -24,10 +20,10 @@ Ensure that you are on the latest commit of SysBot.NET. If it is an event Pokém
 **I am using sys-botbase version 1.4 or 1.5.**  
 Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Version 1.5 has also been reported to cause problems with bad eggs and box shifting.
 
-**I am seeing red boxes when I connect to LiveHex or garbage trainer data when I connect to SysBot.NET.**  
-Your RAM is displaced. Ensure that you have disabled all Atmosphere cheats (holding L while booting up the game works temporarily) and you have not opened any apps such as CaptureSight. Reboot your Switch and try again.
+**I am seeing garbage trainer data when I connect to SysBot.NET.**  
+On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
 
-**I am unable to connect (no trainer data on SysBot.NET, error in LiveHeX).  
+**I am unable to connect (no trainer data on SysBot.NET).  
 I instantly get a crash every time I try to connect or start a bot.  
 I get an error about ``SysBot.Base.SwitchConnectionAsync.Read(Byte[] buffer)``.**  
 There is a problem with your connection setup, or your connection has ended and crashed the bot. Ensure that:
@@ -38,29 +34,9 @@ There is a problem with your connection setup, or your connection has ended and 
 5. You are either online in-game or running ldn_mitm.
 6. Your Switch is close enough to your router to reduce Wi-Fi errors.
 
-
 **I am scared of getting banned if I go online.**  
-We have not heard of anyone being banned for using either of these tools. However, use these tools at your own risk, and remember to not pirate, install NSPs, etc while online.
-- LiveHex can work in LAN mode. To enter LAN mode, go to Options in game and use ``L + R + Left Stick (Press)``.
-- SysBot.NET's offline bots will work in LAN mode. Obviously you need to go online if you want to use any of the trade bots.
+We have not heard of anyone being banned for using SysBot.NET. However, use these tools at your own risk, and do not pirate, install NSPs, etc while online. SysBot.NET's offline bots will work in LAN mode. Obviously you need to go online if you want to use any of the trade bots online.
 
-## Common Issues for PKHeX-Plugins ##
-**PKHeX doesn't open after installing the plugins.**  
-Make sure that you have unblocked both dlls. Go back to #plugins-guide if you do not know how to do this.
-
-**"Legalize Active Pokémon" is not working.**  
-The plugin uses basic information that is available in a Showdown set. Here is an example:
-```
-Charizard-Gmax  
-Ability: Blaze  
-Level: 50  
-EVs: 1 HP  
-IVs: 0 Atk  
-- Flamethrower
-```  
-If you are editing the active Pokémon, ensure that this information is legal and the plugin will fill in the rest once you attempt to "Legalize Active Pokémon". Alternatively, copy the Showdown set and import with CTRL+I. You can go to [Pokémon Showdown](play.pokemonshowdown.com/) and build a Pokémon in Anything Goes, verify that it is legal, and export a Showdown set to import.
-
-## Common Issues for SysBot.NET ##
 **I have changed (some setting) but it is not working.**  
 Close the bot and restart it.
 
