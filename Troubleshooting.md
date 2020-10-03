@@ -1,5 +1,5 @@
 ## Information ##
-This is a basic guide for common issues that users have with PKHeX-Plugins and SysBot.NET.
+This is a basic guide for common issues that users have with SysBot.NET.
 
 ## Common Issues for SysBot.NET ##
 **I do not have CFW.**  
