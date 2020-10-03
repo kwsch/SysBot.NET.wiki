@@ -77,6 +77,5 @@ Your bot was slow to connect to Twitch when it tried to send an Echo. This can h
 Use a reliable connection. Windows 7 is known to have issues.
 
 ## I have read all of this, but nothing is working. ##  
-Read the [PKHex-Plugins Wiki](https://github.com/architdate/PKHeX-Plugins/wiki) or the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki). Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
-- Ask any PKHeX-Plugins questions in #plugins-help.
-- Ask any SysBot.NET questions in #sysbot-help.
+Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
+- Ask any SysBot.NET questions in #sysbot-pkm-help.
