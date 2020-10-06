@@ -15,19 +15,19 @@ Follow the [instructions for setting up a Distribution bot](https://github.com/k
 When you Start your bots via the GUI, the YouTube bot will be launched. 
 
 ## Settings
-### Startup Settings (Mandatory):
+### Startup Settings (Mandatory)
 - **ClientID**: Client ID from the OAuth 2.0 Application Credentials.
 - **ClientSecret**: Client Secret from the OAuth 2.0 Application Credentials.
 - **ChannelID**: Your own Channel ID for the bot to send messages to.
 - **CommandPrefix**: Prefix for the bot commands. The default is `$`.
 
-### Operation Settings (Optional):
+### Operation Settings (Optional)
 - **MessageStart**: Message that is sent after the countdown to trade.
 - **SudoList**: List of usernames that have admin powers over the bot in the YouTube chat.
 - **UserBlacklist**: List of usernames that cannot trade with the bot separated by commas.
 
 ## Commands
-### Sudo Commands:
+### Sudo Commands
 Following commands assume the prefix is `$`
 - `$pr`: Reloads the distribution pool after changing Pokémon in the distribution folder. Sudo users only.
 - `$pc`: Returns the number of Pokémon in the distribution pool.
