@@ -9,8 +9,11 @@ A: Yes.
 Q: _How do I know if my Nintendo Switch is hackable?_    
 A: Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
 
-Q: _What are the current recommended versions of Atmosphère, sys-botbase, and ldn_mitm I need?_  
-A: SysBot.NET has been extensively tested on sys-botbase 1.3; all other versions have been reported to cause problems. Latest version of [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere/releases) and [Hekate](https://github.com/CTCaer/hekate/releases) are recommended. The latest version of [ldn_mitm 1.6.0](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.6.0) is verified to work correctly.
+Q: _What are the current requirements for Atmosphère, sys-botbase, and ldn_mitm?_  
+- **sys-botbase** is required for LiveHeX to communicate with the Switch.
+  - Download ``sys-botbase.zip`` version 1.3 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+- Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
+- **ldn_mitm** 1.6.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.6.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract disconnects in tradebots, and optional otherwise.
 
 Q: _Can I use this on SXOS?_    
 A: You might be able to make it to work yourself, but we do not provide any technical support for SXOS.
