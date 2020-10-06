@@ -1,5 +1,3 @@
-# Discord Integration
-
 Discord integration requires configuration in the Hub for it to be functional in a server.
 
 ## Setup
