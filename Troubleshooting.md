@@ -12,7 +12,7 @@ Please ensure that you have the game and opened it.
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 
 **I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to trade.**  
-Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.dll`` or ```PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory. SysBot.exe already contains stable versions of these DLLs. If you are getting these errors on UNSTABLE builds, revert to stable.
+Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.dll`` or ``PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory. SysBot.exe already contains stable versions of these DLLs. If you are getting these errors on UNSTABLE builds, revert to stable.
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 **I do not know how to make new event Pokémon legal in SysBot.**  
