@@ -1,6 +1,6 @@
 ### Idle Distribution Trades
 - When trade bots (LinkTrade, Seedcheck, Clone, Dump, FlexTrade) do not have any trades to make, they will be left idle.
-- If you wish to keep the bots busy, set the `DistributeWhileIdle` field to be set to `True`. This will trade Pokémon from the Distribution folder while idle.
+- If you wish to keep the bots busy, set the `DistributeWhileIdle` field to be set to `True`. This will continuously try to trade Pokémon from the Distribution folder while idle.
 - This feature would typically be used for trade bot streams to distribute a specific Pokémon/random Pokémon from a pool to the viewers.
 
 ### Ledy Functions
@@ -12,7 +12,8 @@ With SysBot, we can perform similar functions to allow your randomly matched tra
 - Name your files in the distribution folder with unique names. Make sure they aren't bad words (wordfilter).
 - In the SysBot settings, double check the Species the trade partner must offer in to unlock this function (default Wooloo). 
   - To disable this restriction and allow any species (only check nicknames), set the Species to `None`.
-- If your matched trade partner shows a Pokémon with a nickname matching one of your magic filenames, the bot will trade that Pokémon instead!
+- For each cycle, the bot will pick a Pokémon from the pool and attempt to trade it on the provided link codes.
+- If the trade partner shows a Pokémon with a nickname matching one of your magic filenames, the bot will swap and trade that Pokémon instead!
 
 ### Settings
 - **DistributeWhileIdle**: Toggles idle distribution on or off.
