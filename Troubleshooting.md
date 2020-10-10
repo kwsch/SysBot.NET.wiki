@@ -25,7 +25,7 @@ Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.
 - If the latest commit of SysBot.NET does not work, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates#updating-auto-legality-mod-and-pkhex-core), but do not do this unless you understand what you are doing.
 
 **I am using sys-botbase version 1.4 or 1.5.**  
-Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Version 1.5 has also been reported to cause problems with bad eggs and box shifting.
+Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Version 1.5 has also been reported to cause problems with bad eggs and box shifting. Remember to restart your Switch after changing a sysmodule.
 
 **I am seeing garbage trainer data when I connect to SysBot.NET.**  
 On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
@@ -45,7 +45,7 @@ There is a problem with your connection setup, or your connection has ended and 
 We have not heard of anyone being banned for using SysBot.NET. However, use these tools at your own risk, and do not pirate, install NSPs, etc while online. SysBot.NET's offline bots will work in LAN mode. Obviously you need to go online if you want to use any of the trade bots online.
 
 **I have changed (some setting) but it is not working.**  
-Close the bot and restart it.
+Close the program and restart it.
 
 **I see trainer data when I connect, but the bot is not moving at all.**  
 Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see something like "No other controllers are connected," re-install sys-botbase and restart your Switch.
