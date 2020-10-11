@@ -18,7 +18,7 @@ Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.
 **I do not know how to make new event Pokémon legal in SysBot.**  
 - Ensure that you are on the latest commit of SysBot.NET.
 - For new event Pokémon:
-  - Wait until a Wonder Card is released on [Project Pokémon](https://projectpokemon.org/home/files/category/2-event-gallery/).
+  - Wait until the Wonder Card is released on the Project Pokémon [Event Gallery website](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Event Database Github repository](https://github.com/projectpokemon/EventsGallery).
   - Download the missing wc8 and put it in an MGDB folder. A Wonder Card is NOT a pk8 file.
   - The folder path needs to be added to ``Operation > Legality > MGDBPath`` under [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates#legality). 
   - Restart the program afterwards.
