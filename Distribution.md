@@ -1,9 +1,9 @@
-### Idle Distribution Trades
+## Idle Distribution Trades
 - When trade bots (LinkTrade, Seedcheck, Clone, Dump, FlexTrade) do not have any trades to make, they will be left idle.
 - If you wish to keep the bots busy, set the `DistributeWhileIdle` field to be set to `True`. This will continuously try to trade Pokémon from the Distribution folder while idle.
 - This feature would typically be used for trade bot streams to distribute a specific Pokémon/random Pokémon from a pool to the viewers.
 
-### Ledy Functions
+## Ledy Functions
 In prior generations, trade bots were able to perform automated trades across the GTS.
 - Users would upload a Ledyba with a specific nickname. 
 - When the bot sees their Ledyba with a specific nickname, it fulfills the trade with something matching their specific request.
@@ -15,7 +15,7 @@ With SysBot, we can perform similar functions to allow your randomly matched tra
 - For each cycle, the bot will pick a Pokémon from the pool and attempt to trade it on the provided link codes.
 - If the trade partner shows a Pokémon with a nickname matching one of your magic filenames, the bot will swap and trade that Pokémon instead!
 
-### Settings
+## Settings
 - **DistributeWhileIdle**: Toggles idle distribution on or off.
 - **Shuffled**: The bot will trade all Pokémon in the Distribution folder and then shuffles the order when it starts over.
 - **LedySpecies**: If set, the bot will require a matching species for a Ledy swap via nickname.
