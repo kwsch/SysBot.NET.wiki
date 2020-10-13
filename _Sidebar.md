@@ -10,7 +10,7 @@
    * [Distribution](https://github.com/kwsch/SysBot.NET/wiki/Distribution)
 1. [Other Bot Summaries](https://github.com/kwsch/SysBot.NET/wiki/Other-Bot-Summaries)
    * [Egg](https://github.com/kwsch/SysBot.NET/wiki/Egg-Finder)
-   * [Fossil](https://github.com/kwsch/SysBot.NET/wiki/Fossil)
+   * [Fossil](https://github.com/kwsch/SysBot.NET/wiki/Fossil-Bot)
    * [Raid](https://github.com/kwsch/SysBot.NET/wiki/Raid)
    * [Encounter](https://github.com/kwsch/SysBot.NET/wiki/Encounter)
 1. [Settings / Updates](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates)
