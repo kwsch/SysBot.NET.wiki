@@ -6,10 +6,9 @@ This bot hosts raids and restarts the game once the raid is starting. It can be 
 * Using hacked ROMs or extra settings (such as sideloading content via layeredfs) to create illegal raids frequently causes errors. This will not be supported by the program.
 * The friends list is not sorted by time added. To be fair, you may need to ensure that you are purging enough users to catch the oldest ones added. Adjust your add/remove settings appropriately. The bot cannot tell how many friends you have.
 * You need to use ``$echohere`` in your bot channel if you want it to announce Friend Code, Link Code, RaidDescription, and party members.
-* If your Raid Bot gets stuck on a particular screen, you should add extra time under ``Operation > Timings``. Refer to the [Settings](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates#extra-time-settings) page for more details.
+* If your Raid Bot gets stuck on a particular screen, you should add extra time under ``Operation > Timings``. Refer to the [Settings](https://github.com/kwsch/SysBot.NET/wiki/Extra-Time-Settings) page for more details.
 
 ## Settings
-#### Basic Settings
 * **MinTimeToWait**: Set a minimum time to wait (0-180 seconds) before attempting to start a raid. If the lobby fills up before this time is reached, the bot will try to start regardless.
 * **MinRaidCode** / **MaxRaidCode**: The bot will pick a Link Code between these two numbers. Set them to the same number to use a fixed code or `-1` to use no Link Code.
 * **RaidDescription**: Optional description of the raid that is announced by the bot when the lobby opens. This will be inserted in "Raid lobby for ``RaidDescription`` is open with code: ``code``." If nothing is added, it will use automatic detection to announce the raid Pokémon species.
