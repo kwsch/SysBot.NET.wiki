@@ -30,6 +30,7 @@ Note: For custom trainer data, refer to Auto Legality Mod's PKHeX-Plugins [train
    * **EnableEasterEggs**: Tells the bot to replace illegal sets with Easter Egg joke Pokémon instead.
    * **VerifyLegality**: uses the PKHeX core to check legality of Pokémon before trading or cloning. This is the best way to avoid generating Pokémon that do not trade.
    * **AllowTrainerDataOverride**: Allows usage of the `OT:`, `TID:`, `SID:`, and `OTGender` fields.
+   * **AllowBatchCommands**: Enables use of Batch Editor commands for further customization.
    * **ResetHOMETracker**: zeroes out the HOME tracker for traded and cloned Pokémon.
 
 ## Feature Toggle
