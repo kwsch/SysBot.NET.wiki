@@ -15,7 +15,10 @@
    * [Encounter](https://github.com/kwsch/SysBot.NET/wiki/Encounter)
 1. [Settings / Updates](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates)
    * [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality)
+   * [Queue Settings](https://github.com/kwsch/SysBot.NET/wiki/Queue-Settings)
    * [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Stop-Conditions)
+   * [Timings](https://github.com/kwsch/SysBot.NET/wiki/Extra-Time-Settings)
+   * [Updating PKHeX Core and ALM](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM)
 1. Integrations
    * [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration)
    * [Discord Commands](https://github.com/kwsch/SysBot.NET/wiki/Discord-Commands)
