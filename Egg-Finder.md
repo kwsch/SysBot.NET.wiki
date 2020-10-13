@@ -1,4 +1,4 @@
-### Egg Bot
+## Egg Bot
 - Set ``Send to Boxes`` in the Settings to automatic.
 - The bot will receive eggs in the first slot of your first box. **HAVE A FULL PARTY.** If this slot is occupied, the bot will dump the Pokémon in the "save" folder.
 - Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Settings-and-Updates#stop-conditions) to tell the bot what kind of Pokémon to target.
