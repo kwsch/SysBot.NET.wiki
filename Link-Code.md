@@ -13,4 +13,4 @@ For further information on how to generate sets compatible with ALM to use with 
 - [ALM Showdown Sets](https://github.com/architdate/PKHeX-Plugins/wiki/ALM-Showdown-Sets) for additional customizations.
     - SysBot.NET currently supports `Ball:`, `Shiny:`, and `Language:` freely.
     - For custom Trainer Data, `Operation > Legality > AllowTrainerDataOverride` must be toggled. This allows use of `OT:`, `TID:`, `SID:`, and `OTGender:`.
-    - Batch editor is not yet supported.
+    - Batch editor commands may be used if enabled under `Operation > Legality > AllowBatchCommands`. We won't cover the Batch Editor in further detail and recommend you read the [Batch Editor Guide](https://projectpokemon.org/tutorials/save-editing/using-pkhex/how-to-use-the-batch-editor-in-pkhex-r77/) to learn how to use it.
