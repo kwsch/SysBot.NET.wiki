@@ -1,4 +1,3 @@
-# Raid Bot
 This bot hosts raids and restarts the game once the raid is starting. It can be configured to add and delete friends in between raids.
 
 ## Configuration
