@@ -63,7 +63,7 @@ Your bot doesn't have permission to manage messages. The bot is attempting to cl
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub.
 
 **RaidBot keeps crashing whenever it opens the raid.**  
-This is often a symptom of sideloading files via layeredfs. Read the [Raid page](https://github.com/kwsch/SysBot.NET/wiki/Raid) carefully.
+This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
 
 **The bot gets stuck on the overworld with "Unexpected behavior, recover position".**
 Try changing your ScreenDetection to the other mode. Original mode works fine for many people but can cause errors later down the line.
