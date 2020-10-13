@@ -7,6 +7,6 @@ This bot behaves similar to the Link Trade bot, scheduling a trading session wit
 
 Dumped PK8 files and legality results will be sent to the user in private DMs.
 
-#### Settings:
+## Settings
 - **MaxDumpsPerTrade**: Max number of Pokémon the bot scans before disconnecting.
 - **MaxDumpTradeTime**: Max number of seconds the bot waits for Pokémon before disconnecting.
