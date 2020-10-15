@@ -3,7 +3,7 @@
    * [Building the .sln](https://github.com/kwsch/SysBot.NET/wiki/Building-the-.sln)
 1. [Trade Bot Summaries](https://github.com/kwsch/SysBot.NET/wiki/Trade-Bot-Summaries)
    * [Surprise Trade](https://github.com/kwsch/SysBot.NET/wiki/Surprise-Trade)
-   * [Link Code](https://github.com/kwsch/SysBot.NET/wiki/Link-Code)
+   * [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade)
    * [Seed Check](https://github.com/kwsch/SysBot.NET/wiki/Seed-Check)
    * [Clone](https://github.com/kwsch/SysBot.NET/wiki/Clone)
    * [Dump](https://github.com/kwsch/SysBot.NET/wiki/Dump)
