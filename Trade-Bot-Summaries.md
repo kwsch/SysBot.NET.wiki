@@ -4,7 +4,7 @@ The bot performs trades separated by queue. The Seed Check queue is separate fro
 The bot will private message users when it is their turn to be processed.
 
 1. **Surprise Trade**: The bot Surprise Trades PKM files from the Distribution folder.
-1. **Link Code**: The bot link trades Pokémon from either a Showdown set or a file.
+1. **Link Trade**: The bot link trades Pokémon from either a Showdown set or a file.
 1. **Seed Check**: The bot link trades to peek at an offered Pokémon and then calculates the raid seed for Max Raid Den RNG abuse.
 1. **Clone**: The bot link trades to copy an offered Pokémon and then trades the clone back when the trade partner changes their offered Pokémon.
 1. **Dump**: The bot link trades to dump all offered Pokémon and their legality checks into the DMs of the the user who requested the trade.
