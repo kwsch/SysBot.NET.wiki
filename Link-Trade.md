@@ -1,4 +1,4 @@
-## Link Code Bot
+## Link Trade Bot
 - The bot will trade from your first box & first slot. Be sure that is the box that opens when you view your box data.
 - New Pokémon will be injected to this slot, so be sure you aren't storing anything here you don't mind losing.
 
