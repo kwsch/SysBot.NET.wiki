@@ -14,8 +14,8 @@ Many issues people have are already fixed on more recent builds. The most recent
 **Nothing happens when I try to open SysBot.exe.**  
 This is usually a problem with mismatched DLLs or a bad config.json. Remove your extra `PKHeX.Core.dll` and `PKHeX.Core.Automod.dll` files; you should only be using these if you are willing to risk problems with development builds. You may have to delete config.json and redo your settings if your problem is not with DLLs.
 
-**I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to trade.**  
-Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.dll`` or ``PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory. SysBot.exe already contains stable versions of these DLLs. If you are getting these errors on UNSTABLE builds, revert to stable.
+**I am having an error about "Field not found" or "Method not found" every time I try to trade.**  
+Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory; these are should only be added if you want to risk unstable development builds. SysBot.exe already contains stable versions of these DLLs.
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 **I do not know how to make new event Pokémon legal in SysBot.**  
