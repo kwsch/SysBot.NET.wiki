@@ -11,6 +11,9 @@ Please ensure that you have the game and opened it.
 **I am not on the latest commit.**  
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
 
+**Nothing happens when I try to open SysBot.exe.**  
+This is usually a problem with mismatched DLLs or a bad config.json. Remove your extra `PKHeX.Core.dll` and `PKHeX.Core.Automod.dll` files; you should only be using these if you are willing to risk problems with development builds. You may have to delete config.json and redo your settings if your problem is not with DLLs.
+
 **I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" or "Method not found: 'Void PKHeX.Core.PKM.set_HT_Memory(Int32)'" every time I try to trade.**  
 Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.dll`` or ``PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory. SysBot.exe already contains stable versions of these DLLs. If you are getting these errors on UNSTABLE builds, revert to stable.
 
@@ -25,7 +28,7 @@ Ensure that you have the latest commit and you do not have any old ``PKHeX.Core.
 - If the latest commit of SysBot.NET does not work, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing.
 
 **I am using sys-botbase version 1.4 or 1.5.**  
-Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Version 1.5 has also been reported to cause problems with bad eggs and box shifting. Remember to restart your Switch after changing a sysmodule.
+If you are having problems, revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues, such as bad eggs, box 11, failure to start trades, multiple Y-Comm opens, etc. Version 1.5 has also been reported to cause problems with bad eggs and box shifting. Remember to restart your Switch after changing a sysmodule.
 
 **I am seeing garbage trainer data when I connect to SysBot.NET.**  
 On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
