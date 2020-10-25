@@ -68,7 +68,7 @@ This should be in config. Alternatively, you can create a directory with pkm fil
 **RaidBot keeps crashing whenever it opens the raid.**  
 This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
 
-**The bot gets stuck on the overworld with "Unexpected behavior, recover position".**
+**The bot gets stuck on the overworld with "Unexpected behavior, recover position".**  
 Try changing your ScreenDetection to the other mode. Original mode works fine for many people but can cause errors later down the line.
 
 **How do I get my TID16/SID16?**  
