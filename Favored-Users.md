@@ -1,4 +1,4 @@
-Twitch and Discord integrations allow particular users to be favored and gain earlier positions in the queue. Twitch checks for subscribers, while Discord checks for particular roles.  Minimum values for favoritism are enforced by the program in order to still allow unfavored users access to services.
+Twitch and Discord integrations allow particular users to be favored and gain earlier positions in the queue. Twitch checks for subscribers, while Discord checks for particular roles.  Minimum values for favoritism are enforced by the program to ensure that un-favored users are still processed.
 
 **It is recommended to use the default settings with Exponential mode selected. Modifying these values without modeling the formulas first may lead to undesirable results!**
 
