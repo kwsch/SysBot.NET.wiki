@@ -16,7 +16,7 @@ You can schedule trades via Discord/Twitch/YouTube.
 
 For trading bots, it is recommended to use the **Flex** bot as it will handle all types of trade. For information on how to configure Flex trading, refer to [the associated wiki topic](https://github.com/kwsch/SysBot.NET/wiki/Queue-Settings).
 
-## Softban  
+## Softban Recovery  
 If a trade is disconnected at just the wrong time, a softban can be placed on both traders. This is usually a 30 minute wait before either user can trade again. SysBot.NET is able to detect and remove softbans automatically.  
 - You must install [**ldn_mitm**](https://github.com/spacemeowx2/ldn_mitm/releases) to allow the bot to control your Switch once the game is offline.
 - If you are having trouble getting back into the game (e.g. getting stuck in DLC menu or title screen), make sure you adjust your [Extra Time Settings](https://github.com/kwsch/SysBot.NET/wiki/Extra-Time-Settings).
