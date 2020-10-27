@@ -1,4 +1,4 @@
-These should be adjusted if your Switch takes more time than usual to click certain buttons. Delays required are highly variable due to factors such as where the game is loaded from, the speed of the SD card, any extra apps, and strength of internet or Wi-Fi connection.
+These should be adjusted if your Switch takes more time than usual to click certain buttons. Delays required are highly variable due to factors such as where the game is loaded from, the speed of the SD card, any extra apps, and strength of internet or Wi-Fi connection. Reset game settings can be verified using Raid Bot.
 
 ### General Extra Time Settings
 * **ExtraTimeLoadProfile**: Add extra time in milliseconds to wait if clicking on a game requires more time for the profiles to load.
