@@ -7,4 +7,4 @@ Twitch and Discord integrations allow particular users to be favored and gain ea
 * **Exponent**: Favored users are inserted after (unfavored users)^(exponent) unfavored users.
 * **Multiply**: Favored users are inserted after (unfavored  users)*(Multiply) non-favored users.
 * **MinimumFreeAhead**: Number of unfavored users to not skip over.
-* **Integration > Discord > RoleFavored**: List of roles favored by the bot. Separate roles with commas. Roles are case-sensitive and must be entered exactly.
+* **Integration > Discord > RoleFavored**: List of Discord roles favored by the bot. Separate roles with commas. Roles are case-sensitive and must be entered exactly.
