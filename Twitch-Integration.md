@@ -25,5 +25,5 @@ These settings creates a custom image to be used as an overlay to keep viewers f
    * TradeBlockFormat: When a blocking image (either the black rectangle or your custom image) is generated, it is copied into the SysBot.exe directory and renamed. This field is for the name format for that copied image.
        * For example, setting this to `block_{0}.png` for a Switch IP of 192.168.1.20 will create a block image named `block_192.168.1.20.png` every time the Link Code is being entered. Multiple bots can be configured this way since each will use the unique IP address as the name.
    * To set up your overlay for each bot in OBS, create a temporary `png` at the expected path with the expected name. Add an Image Source and select this `png`. Size it appropriately.
-       * For example, if your SysBot.NET directory is `C:\SysBot` and the block image for a bot is expected to be `block_192.168.1.20`, the copied block image will be located at `C:\SysBot\block_192.168.1.20.png`. You should create a dummy `png` at this location and use it to configure OBS.`
+       * For example, if your SysBot.NET directory is `C:\SysBot` and the block image for a bot is expected to be `block_192.168.1.20`, the copied block image will be located at `C:\SysBot\block_192.168.1.20.png`. You should create a dummy `png` at this location and use it to configure OBS.
 
