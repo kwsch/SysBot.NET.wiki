@@ -19,12 +19,11 @@ In the `Stream` settings, you will see the option to generate multiple files to 
 * Queue Count: Count of how many users in queue.
 
 ### Trade Code Blocking  
-These settings creates a custom image to be used as an overlay to keep viewers from sniping trade codes. Without this generated asset, you should consider putting a delay on your stream so that trade codes are not sniped.
+These settings creates a custom image to be used as an overlay to keep viewers from sniping trade codes. Without this generated asset, you should consider putting a delay on your stream so that trade codes are not sniped. The blocking image is created when entering a trade code and deleted when the trade code is no longer visible on the screen (either as a menu or dialog).
    * CopyImageFile: Set this to `True` if you want to use a custom image. Otherwise, the program will generate a black rectangle.
    * TradeBlockFile: If you want to have a custom image, this should be a path to where the image is located. The image can have any name. A path will look something like `C:\Users\Anubis\Desktop\image.png`.
    * TradeBlockFormat: When a blocking image (either the black rectangle or your custom image) is generated, it is copied into the SysBot.exe directory and renamed. This field is for the name format for that copied image.
        * For example, setting this to `block_{0}.png` for a Switch IP of 192.168.1.20 will create a block image named `block_192.168.1.20.png` every time the Link Code is being entered. Multiple bots can be configured this way since each will use the unique IP address as the name.
-   * The blocking image is created when entering a trade code and deleted when the trade code is no longer visible on the screen (either as a menu or dialog).
    * To set up your overlay for each bot in OBS, create a temporary `png` at the expected path with the expected name. Add an Image Source and select this `png`. Size it appropriately.
        * For example, if your SysBot.NET directory is `C:\SysBot` and the block image for a bot is expected to be `block_192.168.1.20`, the copied block image will be located at `C:\SysBot\block_192.168.1.20.png`. You should create a dummy `png` at this location and use it to configure OBS.`
 
