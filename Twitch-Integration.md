@@ -6,20 +6,25 @@ Get a bot token from Twitch, fill out the twitch configuration fields, then star
 
 **WARNING: Do not run the bot with credentials that are your own user (streaming) account.**
 * Twitch will warn you and suspend your main account if you are found to be self-botting. 
-* Create a separate bot account, and generate your login token for that bot.
+* Create a separate bot account and generate your login token for that bot.
 
+The Twitch bot maintains a list of users waiting for a code. If they do not whisper a code fast enough, they will be removed from the list.
+
+## Stream Overlays
 In the `Stream` settings, you will see the option to generate multiple files to be used as overlays:
-* Trade Code Blocking Image: Creates a `block_{ip}.png` to be used as an overlay.
-   * Without using these generated assets, you should consider putting a delay on your stream so that trade codes are not sniped. We recommend that you use these so that your viewers do not have a delayed viewing experience.
-   * Example: An IP address of `192.168.000.012` will be `block_192.168.0.12.png`, as leading zeroes are discarded.
-   * The file is created when beginning to enter a trade code.
-   * The file is deleted when the trade code is no longer visible on the screen (either as a menu or dialog).
-   * You can provide a separate file to be copied (path), otherwise, the program will generate a black image for the overlay.
-   * To set up your overlay for each bot, create a temporary `png` at the expected path (listed above), and size it appropriately in OBS.
+* CreateAssets: Turn this on if you want the bot to generate assets.
 * On Deck: Users next in line
 * On Deck 2: Users next in line (if you want two columns)
 * User List: Users in queue (for scrolling text) -- not useful when running multiple bots.
 * Queue Count: Count of how many users in queue.
-* Bot Currently Handling text: Text to indicate which bot is handling which trainer.
 
-The Twitch bot maintains a list of users waiting for a code. If they do not whisper a code fast enough, they will be removed from the list.
+### Trade Code Blocking  
+These settings creates a custom image to be used as an overlay to keep viewers from sniping trade codes. Without this generated asset, you should consider putting a delay on your stream so that trade codes are not sniped.
+   * CopyImageFile: Set this to `True` if you want to use a custom image. Otherwise, the program will generate a black rectangle.
+   * TradeBlockFile: If you want to have a custom image, this should be a path to where the image is located. The image can have any name. A path will look something like `C:\Users\Anubis\Desktop\image.png`.
+   * TradeBlockFormat: When a blocking image (either the black rectangle or your custom image) is generated, it is copied into the SysBot.exe directory. This field is for the name format for that copied image.
+       * For example, setting this to `block_{0}.png` for a Switch IP of 192.168.1.20 will create a block image named `block_192.168.1.20.png` every time the Link Code is being entered. Multiple bots can be configured this way since each will use the unique IP address as the name.
+   * The blocking image is created when entering a trade code and deleted when the trade code is no longer visible on the screen (either as a menu or dialog).
+   * To set up your overlay for each bot in OBS, create a temporary `png` at the expected path with the expected name. Add an Image Source and select this `png`. Size it appropriately.
+       * For example, if your SysBot.NET directory is `C:\SysBot` and the block image for a bot is expected to be `block_192.168.1.20`, the copied block image will be located at `C:\SysBot\block_192.168.1.20.png`. You should create a dummy `png` at this location and use it to configure OBS.`
+
