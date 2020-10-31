@@ -16,7 +16,7 @@ Q: _What are the current requirements for Atmosphère, sys-botbase, and ldn_mitm
 - **ldn_mitm** 1.6.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.6.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract disconnects in tradebots, and optional otherwise.
 
 Q: _Can I use this on SXOS?_    
-A: You might be able to make it to work yourself, but we do not provide any technical support for SXOS.
+A: Some people have figured out how to get it to run sys-modules. We don't provide any technical support for SXOS so you have to figure it out yourself.
 
 Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_    
 A: No, this only works for Pokémon Sword and Pokémon Shield.
