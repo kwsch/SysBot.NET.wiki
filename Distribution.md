@@ -13,9 +13,9 @@ With SysBot, we can perform similar functions to allow your randomly matched tra
 1. Create a distribution folder and fill it with pk8 files. Name your files in the distribution folder with unique names if you want to use Ledy Functions. Make sure they aren't bad words (wordfilter).
 1. Set the path to the Distribution folder under `Operation > Folder > DistributeFolder` to specify where your files are stored.
 1. In the Distribution settings, set the `LedySpecies` the trade partner must offer in to unlock this function (default Wooloo). 
-  - To disable this restriction and allow any species (only check nicknames), set the `LedySpecies` to `None`.
+    - To disable this restriction and allow any species (only check nicknames), set the `LedySpecies` to `None`.
 1. For each cycle, the bot will pick a Pokémon from the pool and attempt to trade it on the provided link codes. It will go in order the first round, then after every Pokémon has been attempted once, it will shuffle the order if the `Shuffled` setting is toggled.
-  - If the trade partner shows a Pokémon with a nickname matching one of your magic filenames, the bot will swap and trade that Pokémon instead!
+    - If the trade partner shows a Pokémon with a nickname matching one of your magic filenames, the bot will swap and trade that Pokémon instead!
 
 ## Settings
 - **DistributeWhileIdle**: Toggles idle distribution on or off.
