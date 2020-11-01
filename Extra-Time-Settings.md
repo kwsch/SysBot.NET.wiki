@@ -13,3 +13,6 @@ These should be adjusted if your Switch takes more time than usual to click cert
 * **ExtraTimeOpenRaid**: Add extra time in milliseconds to wait right after "Invite Others". Add time if your game requires more than 7 seconds before you can lock into a Pokémon.
 * **ExtraTimeEndRaid**: Add extra time in milliseconds to wait before hitting HOME and closing the game. You may need to add extra time if your users are getting disconnected from the raid.
 * **ExtraTimeAddFriend** / **ExtraTimeDeleteFriend**: Add extra time in milliseconds to confirm adding or deleting a friend if the bot does not manage to add as many friends as you designated.
+
+### Miscellaneous Time Settings
+* **KeypressTime**: Sets the time in milliseconds per keypress in Switch Menus such as when entering Link Codes and navigating the Friends menu.
