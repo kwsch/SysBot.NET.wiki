@@ -11,7 +11,7 @@ A: Try installing custom firmware -- follow an updated text guide from a trusted
 
 Q: _What are the current requirements for Atmosphère, sys-botbase, and ldn_mitm?_  
 - **sys-botbase** is required for LiveHeX to communicate with the Switch.
-  - Download ``sys-botbase.zip`` version 1.3 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+  - Download ``sys-botbase.zip`` version 1.6 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
 - Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
 - **ldn_mitm** 1.6.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.6.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract disconnects in tradebots, and optional otherwise.
 
