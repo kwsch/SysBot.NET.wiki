@@ -28,7 +28,7 @@ Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX
 - If the latest commit of SysBot.NET does not work, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing.
 
 **I am using sys-botbase version 1.3, 1.4, or 1.5, and I am having connection errors or bad eggs.**  
-The currently recommended versiono f sys-botbase is [version 1.6](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6). Previous versions contain a bug that is known to cause many issues, such as bad eggs, shifting to box 11, failure to start trades, multiple Y-Comm opens, etc. Remember to restart your Switch after installing a sysmodule.
+The currently recommended version of sys-botbase is [version 1.6](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6). Previous versions contain a bug that is known to cause many issues, such as bad eggs, shifting to box 11, failure to start trades, multiple Y-Comm opens, etc. Remember to restart your Switch after installing a sysmodule.
 
 **I am seeing garbage trainer data when I connect to SysBot.NET.**  
 On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
