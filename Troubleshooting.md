@@ -51,7 +51,7 @@ We have not heard of anyone being banned for using SysBot.NET. However, use thes
 Close the program and restart it.
 
 **I see trainer data when I connect, but the bot is not moving at all.**  
-Dock your joycons and disconnect any extra controllers. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png). If you see "No other controllers are connected" after starting the bot, re-install sys-botbase and restart your Switch.
+Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase and restart your Switch.
 
 **The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
 You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST.
