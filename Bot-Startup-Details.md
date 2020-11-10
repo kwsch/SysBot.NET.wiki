@@ -28,7 +28,7 @@ A: Download the latest commit ([link to download page](https://projectpokemon.or
 
 ## General Usage
 For best use of SysBot.NET, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
-* Dock your joycons and disable all extra controllers.
+* Dock your joycons and disable all extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. Make sure your console and PC have a reliable internet connection as timing is important for these bots.
 * You will need sys-botbase for the bot to connect to your Switch on port 6000.
   - Download ``sys-botbase.zip`` version 1.6 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
