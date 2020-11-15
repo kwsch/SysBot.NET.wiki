@@ -1,6 +1,6 @@
 ## Idle Distribution Trades
 - When trade bots (LinkTrade, Seedcheck, Clone, Dump, FlexTrade) do not have any trades to make, they will be left idle. Normally, they will sit doing nothing until another user enters the queue.
-- If you wish to keep the bots busy, set the `DistributeWhileIdle` field to be set to `True`. This will tell the bot to continuously try to trade Pokémon from the distribution folder while idle.
+- If you wish to keep the bots busy, set the `DistributeWhileIdle` field to be set to `True`. This will tell the bot to continuously try to trade Pokémon from the distribution folder if nobody is queued.
 - This feature can be used for trade bot streams or public giveaways to distribute a specific Pokémon/random Pokémon from a pool to the viewers on a specific link code.
 
 ## Ledy Functions
@@ -10,7 +10,8 @@ In prior generations, trade bots were able to perform automated trades across th
 
 ## Setup  
 With SysBot, we can perform similar functions to allow your randomly matched trade partners some control in what is traded to them. To set up Distribution trades:
-1. Create a distribution folder and fill it with pk8 files. Name your files in the distribution folder with unique names if you want to use Ledy Functions. Make sure they aren't bad words (wordfilter).
+1. Create a distribution folder and fill it with legal pk8 files. Pokémon will be skipped by anti-spam checks if they contain URLs or nicknames.
+    - Name your files in the distribution folder with unique names if you want to use Ledy Functions. Make sure they aren't bad words (wordfilter).
 1. Set the path to the Distribution folder under `Operation > Folder > DistributeFolder` to specify where your files are stored.
 1. In the Distribution settings, set the `LedySpecies` the trade partner must offer in to unlock this function (default Wooloo). 
     - To disable this restriction and allow any species (only check nicknames), set the `LedySpecies` to `None`.
