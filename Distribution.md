@@ -20,7 +20,7 @@ With SysBot, we can perform similar functions to allow your randomly matched tra
 
 ## Settings
 - **DistributeWhileIdle**: Toggles idle distribution on or off.
-- **Shuffled**: The bot will trade all Pokémon in the Distribution folder and then shuffles the order when it starts over.
+- **Shuffled**: The bot will trade all Pokémon in the Distribution folder in order the first pass and then shuffle the order when it starts over each time.
 - **LedySpecies**: If set, the bot will require a matching species for a Ledy swap via nickname.
 - **TradeCode** / **RandomCode**: If **RandomCode** is enabled, the bot will randomize Link Codes with **MinTradeCode** and **MaxTradeCode** under the Trade category. Otherwise, it uses the code specified in **TradeCode**.
 - **SynchronizeBots**: If multiple distribution bots are active, this allows them to start trades at the same time. It is recommended to have all bots block each other to avoid matching.
