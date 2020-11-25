@@ -20,11 +20,7 @@ Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX
 **I am unable to trade or generate a Pokémon that is newly released.**  
 **I do not know how to make new event Pokémon legal in SysBot.**  
 - Ensure that you are on the latest commit of SysBot.NET.
-- For new event Pokémon:
-  - Wait until the Wonder Card is released on the Project Pokémon [Event Gallery](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Github repository](https://github.com/projectpokemon/EventsGallery).
-  - Download the missing wc8 and put it in an `mgdb` folder in the same folder as PKHeX.exe. A Wonder Card is NOT a pk8 file; putting pk8 files into this directory will not work.
-  - The folder path needs to be added to ``Operation > Legality > MGDBPath`` under [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality).
-  - Restart the program afterwards.
+- For new event Pokémon, follow the instructions for setting up ``MGDBPath`` on [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#other-settings).
 - If the latest commit of SysBot.NET does not work, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing.
 
 **I am using sys-botbase version 1.3, 1.4, or 1.5, and I am having connection errors or bad eggs.**  
