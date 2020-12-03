@@ -5,9 +5,9 @@ When trade bots do not have any trades to make, they will do nothing until anoth
 In prior generations, trade bots were able to perform automated trades across the GTS.
 - Users would upload a Ledyba with a specific nickname. 
 - When the bot sees their Ledyba with a specific nickname, it fulfills the trade with something matching their specific request.
+- With SysBot, we can optionally perform similar functions to allow your randomly matched trade partners some control in what is traded to them. 
 
 ## Setup  
-With SysBot, we can perform similar functions to allow your randomly matched trade partners some control in what is traded to them. To set up Distribution trades:
 1. Your bot must be configured as one of the trade bot types: LinkTrade, Seedcheck, Clone, Dump, or FlexTrade. Do not set your bot to "Idle" if you want it to do Distribution trades.
 1. Set the `Distribution > DistributeWhileIdle` field to `True`.
 1. Create a distribution folder and fill it with legal pk8 files. Pokémon will be skipped by anti-spam checks if they contain URLs or nicknames.
