@@ -1,4 +1,3 @@
-## Distribution Trades
 When trade bots do not have any trades to make, they will do nothing until another user enters the queue. If you prefer to keep the bots busy, you can use distribution trades to distribute Pokémon from a pool on a specific link code. Distribution trades only occur when nobody is in the queue.
 
 ## Ledy Functions
