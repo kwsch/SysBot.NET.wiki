@@ -1,7 +1,8 @@
 ## Idle Distribution Trades
-- When trade bots (LinkTrade, Seedcheck, Clone, Dump, FlexTrade) do not have any trades to make, they will be left idle. Normally, they will sit doing nothing until another user enters the queue.
-- If you wish to keep the bots busy, set the `DistributeWhileIdle` field to be set to `True`. This will tell the bot to continuously try to trade Pokémon from the distribution folder if nobody is queued.
-- This feature can be used for trade bot streams or public giveaways to distribute a specific Pokémon/random Pokémon from a pool to the viewers on a specific link code.
+- When trade bots do not have any trades to make, they will do nothing until another user enters the queue.
+- Distribution trades only occur when nobody is in the queue. They can be used to distribute Pokémon from a pool to the viewers on a specific link code.
+- If you wish to keep the bots busy, set the `DistributeWhileIdle` field to `True`. This will tell the bot to continuously try to trade Pokémon from the distribution folder if nobody is queued.
+- Your bot must be configured as one of the trade bot types: LinkTrade, Seedcheck, Clone, Dump, or FlexTrade. Do not set your bot to "Idle" if you want it to do Distribution trades.
 
 ## Ledy Functions
 In prior generations, trade bots were able to perform automated trades across the GTS.
