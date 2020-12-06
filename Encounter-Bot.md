@@ -16,6 +16,7 @@ Back yourself up against a wall to the left left of your screen.  Starting in th
 ![Route 9](https://i.imgur.com/j26KAAv.png)
 
 ### Eternatus
+Note: This bot requires ldn_mitm, which is currently not working on Atmosphère 0.16.0.  
 1. Bring only one or two Pokémon.
 1. Start the fight against Eternatus, then faint the two Legendary Dogs and then Hop's Pokémon.
 1. Do not defeat Eternatus. Instead, allow it to knock out all of your Pokémon, sending you to the Pokémon Center.
