@@ -26,3 +26,4 @@ Note: This bot requires ldn_mitm, which is currently not working on Atmosphère 
 
 ### LegendaryDogs
 * Stand right in front of the Legendary Dog where you are able to talk to it.
+* This mode will also work for Calyrex, but it can only check the details of Calyrex, not the horse it rides.
