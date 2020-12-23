@@ -37,7 +37,7 @@ There is a problem with your connection setup, or your connection has ended and 
 2. Your IP is correct (check Homebrew Menu and press Y).
 3. Your port is 6000 (DO NOT CHANGE THIS).
 4. Your PC is on the same network as your Switch.
-5. You are either online in-game or running ldn_mitm. (Note: ldn_mitm is currently not working on Atmosphère 0.16.0.)
+5. You are either online in-game or running ldn_mitm.
 6. Your Switch is close enough to your router to reduce Wi-Fi errors.
 
 **I am scared of getting banned if I go online.**  
