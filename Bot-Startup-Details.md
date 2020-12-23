@@ -13,7 +13,7 @@ Q: _What are the current requirements for Atmosphère, sys-botbase, and ldn_mitm
 - **sys-botbase** is required for LiveHeX to communicate with the Switch.
   - Download ``sys-botbase.zip`` version 1.6 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
 - Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
-- ~~**ldn_mitm** 1.7.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.7.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract disconnects in tradebots, and optional otherwise.
+- **ldn_mitm** 1.7.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.7.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract disconnects in tradebots, and optional otherwise.
 
 Q: _Can I use this on SXOS?_    
 A: Some people have figured out how to get it to run sys-modules. We don't provide any technical support for SXOS so you have to figure it out yourself.
