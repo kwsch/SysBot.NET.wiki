@@ -1,6 +1,6 @@
 Get a bot token from Twitch, fill out the twitch configuration fields, then start. You will need to define:
 
-1. Channel: The channel you will be streaming on; this is to tell your bot which channel to join & interact with.
+1. Channel: The username that owns the channel you will be streaming on; this is to tell your bot which channel to join and interact with.
 1. Username: The username of the bot account that will be interacting with your channel.
 1. Token: The [login token](https://dev.twitch.tv/docs/irc) for the bot account.
 
