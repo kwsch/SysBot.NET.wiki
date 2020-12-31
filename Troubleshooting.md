@@ -26,13 +26,13 @@ Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX
 **I am using sys-botbase version 1.3, 1.4, or 1.5, and I am having connection errors or bad eggs.**  
 The currently recommended version of sys-botbase is [version 1.6](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6). Previous versions contain a bug that is known to cause many issues, such as bad eggs, shifting to box 11, failure to start trades, multiple Y-Comm opens, etc. Remember to restart your Switch after installing a sysmodule.
 
-**I am seeing garbage trainer data when I connect to SysBot.NET.**  
+**I am seeing empty or garbage trainer data when I connect to SysBot.NET.**  
 On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
 
 **I am unable to connect (no trainer data on SysBot.NET).  
 I instantly get a crash every time I try to connect or start a bot.  
 I get an error about ``SysBot.Base.SwitchConnectionAsync.Read(Byte[] buffer)``.**  
-There is a problem with your connection setup, or your connection has ended and crashed the bot. Ensure that:
+Open Command Prompt and try to ``ping`` your IP. If this fails, you have a problem with your connection setup. These errors can happen if your connection has ended and crashed the bot. Ensure that:
 1. You have properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
 2. Your IP is correct (check Homebrew Menu and press Y).
 3. Your port is 6000 (DO NOT CHANGE THIS).
