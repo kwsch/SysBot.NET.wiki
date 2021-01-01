@@ -52,7 +52,10 @@ In addition to the hub configuration, you must ensure the game is set up correct
    ![Config](https://user-images.githubusercontent.com/30205550/89702816-c4084c80-d90a-11ea-887c-8aa0568ece6a.png)
 
 1. Add the IP/Port of the console to the list of bots. The default port for sys-botbase is always **6000**.
-1. Click **Start** when ready.
+1. Click **Start** when ready. You should see trainer data appear and the lamp should turn green.
+
+   ![Running](https://user-images.githubusercontent.com/30205550/103441612-cf8b4580-4c14-11eb-80bc-f88c2c8d913f.png)
+
 1. Bots will run until **Stop** is pressed. **Idle** can be used to tell a trade bot to complete the current trade and then do nothing.
 1. Close the program. The settings will be saved between sessions.
 1. Note: Some settings can be changed during runtime, while others are only used during startup (high initialization cost). 
