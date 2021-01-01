@@ -60,4 +60,6 @@ In addition to the hub configuration, you must ensure the game is set up correct
 1. Close the program. The settings will be saved between sessions.
 1. Note: Some settings can be changed during runtime, while others are only used during startup (high initialization cost). 
 
-**Note**: For clean stopping (finish current task) rather than an abrupt stopping, hold control or shift when clicking the Stop button. The bot will finish its current task, and go to the idle state. When wanting to restart, do a regular Stop, then Start.
+**Note**: For clean stopping (finish current task) rather than an abrupt stopping, hold control or shift when clicking the Stop button. The bot will finish its current task, and go to the idle state. You can also right click a specific bot and choose "Idle". If you want to restart, do a regular Stop, then Start.
+
+If anything here is not behaving as expected, refer to [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting).
