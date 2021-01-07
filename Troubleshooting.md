@@ -6,7 +6,7 @@ This is a basic guide for common issues that users have with SysBot.NET.
 You are out of luck unless you are able to hack your Switch and install CFW. The rest of this guide will not be helpful to you until you solve this problem.
 
 **I do not have Pokémon Sword/Shield, or I do not have the game open.**  
-Please ensure that you have the game and opened it.
+Please ensure that you have the game and opened it. In particular, the bot will not detect trainer data properly if you start it before the game has loaded.
 
 **I am not on the latest commit.**  
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
