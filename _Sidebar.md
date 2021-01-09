@@ -13,6 +13,7 @@
    * [Fossil](https://github.com/kwsch/SysBot.NET/wiki/Fossil-Bot)
    * [Raid](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot)
    * [Encounter](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot)
+   * [Remote Control](https://github.com/kwsch/SysBot.NET/wiki/Remote-Control)
 1. [General Settings](https://github.com/kwsch/SysBot.NET/wiki/General-Settings)
    * [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality)
    * [Queue Settings](https://github.com/kwsch/SysBot.NET/wiki/Queue-Settings)
