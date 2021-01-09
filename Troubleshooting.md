@@ -59,7 +59,7 @@ Ensure that you have a strong connection and your text speed is set to fast.
 Your bot doesn't have permission to manage messages. The bot is attempting to clear trade requests and failing. You need to either set its permissions or re-invite your bot with permission to manage messages. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
 
 **I want to set my custom OT/TID/SID for the Pokémon created by the bot?**  
-This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub. See the [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade#auto-legality-mod-alm) bot page for more information on ALM configuration.
+This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub. See the [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade#auto-legality-mod-alm) bot page and [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) pages for more information on ALM configuration.
 
 **RaidBot keeps crashing whenever it opens the raid.**  
 This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
