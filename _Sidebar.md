@@ -22,8 +22,8 @@
    * [Updating PKHeX Core and ALM](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM)
 1. Integrations
    * [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration)
-   * [Discord Commands](https://github.com/kwsch/SysBot.NET/wiki/Discord-Commands)
    * [Twitch Integration](https://github.com/kwsch/SysBot.NET/wiki/Twitch-Integration)
+   * [Discord and Twitch Commands](https://github.com/kwsch/SysBot.NET/wiki/Discord-and-Twitch-Commands)
    * [YouTube Integration](https://github.com/kwsch/SysBot.NET/wiki/YouTube-Integration)
    * [Favored Users](https://github.com/kwsch/SysBot.NET/wiki/Favored-Users)
 1. [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting)
