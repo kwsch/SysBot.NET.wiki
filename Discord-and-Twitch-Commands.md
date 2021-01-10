@@ -82,7 +82,7 @@ The following commands are used by the bot if integration is enabled. The comman
 - `$poolcount`: Displays the count of Pokémon files in the random pool.
 
 ### Trade Module
-- `$trade`: Makes the bot trade you the provided PKM/ShowdownSet by adding it to the queue.
+- `$trade`: Makes the bot trade you the provided PKM file or Showdown Set by adding it to the queue. This can convert older generation files to generation 8.
 - `$tradelist`: A bot admin command to check the current trade queue users.
 - `$tradeuser`: A bot admin command to trade a provided PK8 to another user.
 
