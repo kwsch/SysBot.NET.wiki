@@ -16,7 +16,7 @@ Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_
 A: No, this only works for Pokémon Sword and Pokémon Shield.
 
 Q: _How do I install this?_  
-A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64bit platforms are supported.
+A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64-bit platforms are supported.
 
 ***
 
@@ -39,19 +39,19 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphere on y
 In addition to the hub configuration, you must ensure the game is set up correctly. Ensure the game is in a quiet area. Certain considerations are listed on the associated Bot Wiki page. Ensure that the settings necessary for your bot have been configured properly. Double check your Player Character starting position for the bot you are trying to run.
 
 ## GUI Usage
-1. Launch the executable (.exe). You will see a program pop up:  
+1. Launch the executable (.exe). You will see a program pop up. This example has already had some bots added but not started:  
 
-   ![Main Screen](https://user-images.githubusercontent.com/30205550/85934014-00c03d00-b8a3-11ea-98a1-62b4d8d16aaf.png)
+   ![Main Screen](https://user-images.githubusercontent.com/30205550/104850962-aecf1b00-58b7-11eb-9266-feff3e5ab220.png)
 
-1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always repoint to a different folder; these are just defaults.
+1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always change the settings to different folders from default.
 1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure.  
 
    ![Config](https://user-images.githubusercontent.com/30205550/89702816-c4084c80-d90a-11ea-887c-8aa0568ece6a.png)
 
-1. Add the IP/Port of the console to the list of bots. The default port for sys-botbase is always **6000**.
+1. Add the IP/Port of the console for each bot. The port should always be **6000** for sys-botbase and varies for USB-botbase.
 1. Click **Start** when ready. You should see trainer data appear and the lamp should turn green.
 
-   ![Running](https://user-images.githubusercontent.com/30205550/103441612-cf8b4580-4c14-11eb-80bc-f88c2c8d913f.png)
+   ![Running](https://user-images.githubusercontent.com/30205550/104851133-b7742100-58b8-11eb-8843-8b8200ad5df8.png)
 
 1. Bots will run until **Stop** is pressed. **Idle** can be used to tell a trade bot to complete the current trade and then do nothing.
 1. Close the program. The settings will be saved between sessions.
