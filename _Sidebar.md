@@ -27,3 +27,4 @@
    * [YouTube Integration](https://github.com/kwsch/SysBot.NET/wiki/YouTube-Integration)
    * [Favored Users](https://github.com/kwsch/SysBot.NET/wiki/Favored-Users)
 1. [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting)
+1. [USB-Botbase instead of sys-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection)
