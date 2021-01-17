@@ -9,13 +9,6 @@ A: Yes.
 Q: _How do I know if my Nintendo Switch is hackable?_    
 A: Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
 
-Q: _What are the current requirements for Atmosphère, sys-botbase, and ldn_mitm?_  
-- **sys-botbase** is required for LiveHeX to communicate with the Switch.
-  - Download ``sys-botbase.zip`` version 1.6 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
-  - If you are unable to maintain a stable Wi-Fi connection, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
-- Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
-- **ldn_mitm** 1.7.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.7.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract disconnects in tradebots, and optional otherwise. It is unnecessary if you choose to run USB-Botbase.
-
 Q: _Can I use this on SXOS?_    
 A: Some people have figured out how to get it to run sys-modules. We don't provide any technical support for SXOS so you have to figure it out yourself.
 
@@ -31,10 +24,13 @@ A: Download the latest commit ([link to download page](https://projectpokemon.or
 For best use of SysBot.NET, we recommend a clean installation of Atmosphere on your SD card with as few extras as needed.
 * Dock your joycons and disable all extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. Make sure your console and PC have a reliable internet connection as timing is important for these bots.
-* You will need sys-botbase for the bot to connect to your Switch on port 6000.
-  - Download ``sys-botbase.zip`` version 1.6 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+* Current requirements for Atmosphère, sys-botbase, and ldn_mitm:
+    - **sys-botbase** or **USB-Botbase** is required for SysBot.NET to communicate with the Switch.
+       - **sys-botbase**: Download ``sys-botbase.zip`` version 1.6 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6) and extract the contents to the root of your SD card. This connects on port 6000. Reboot your Switch afterwards.
+       - **USB-Botbase**: If you are unable to maintain a stable Wi-Fi connection, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
+    - Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
+    - **ldn_mitm** 1.7.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.7.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract softbans and disconnects in tradebots, and optional otherwise. It is unnecessary if you choose to run USB-Botbase.
 * Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are also known to cause issues.
-* Installing ldn_mitm allows the bot to interact with your Switch even when you are not online. One bonus is that if your trade bot is disconnected or you get softbanned, it can reconnect to Y-Comm. This is required for Raid Bot if you want it to close and restart your game between raids.
 * Set your text speed to **Fast**. The bot should set your in-game PC to Box 1 if necessary. You should not have any in-game menus open when starting the bot.
 * Disable casual controls from the in-game Settings.
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive.
