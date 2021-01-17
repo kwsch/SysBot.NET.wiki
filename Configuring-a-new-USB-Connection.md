@@ -1,3 +1,6 @@
+USB-Botbase can be used instead of sys-botbase if you are having trouble maintaining a stable Wi-Fi connection. Keep in mind that Wi-Fi can be unstable even if your internet speed is excellent.
+
+## Setup  
 To use USB-Botbase:
 
 1. [Download USB-Botbase](https://github.com/fishguy6564/USB-Botbase).
@@ -9,4 +12,4 @@ To use USB-Botbase:
 1. Select "Nintendo Switch", choose libusbK, click "Replace/Reinstall". Your driver should now be libusbK instead of WinUSB.
 1. Open the libusb filter wizard, click "Install a device filter", select your Nintendo Switch.
 
-Note: If running in USB mode, you do not need to use the ldn_mitm sysmodule. If you are only using USB-Botbase instead of sys-botbase, it is recommended to remove ldn_mitm.
+Note: If you are only using USB-Botbase instead of sys-botbase, it is recommended to remove ldn_mitm. This sys-module is unnecessary since it is for Wi-Fi communications.
