@@ -7,6 +7,7 @@ These should be adjusted if your Switch takes more time than usual to click cert
 * **ExtraTimeReturnHome**: Add extra time in milliseconds to wait after pressing HOME to minimize the game.
 * **ExtraTimeCloseGame**: Add extra time in milliseconds to wait after hitting A to close the game. Add extra time if your Switch takes longer than 5 seconds to close the game.
 * **ExtraTimeReconnectYComm**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
+* **ExtraTimeOpenCodeEntry**: Add extra time in milliseconds to wait for the code entry keypad to open during Link Trades. Add time here if you need more time for your stream's blocking image to appear as well.
 
 ### Raid Bot Extra Time Settings
 * **ExtraTimeLoadRaid**: Add extra time in milliseconds to wait right after clicking the den, but before entering Link Code. Add time if your game requires more than 5 seconds to load the raid.
