@@ -71,6 +71,10 @@ The following commands are used by the bot if integration is enabled. The comman
 - `$queuemode`: A bot admin command that changes how queuing is controlled (manual/threshold/interval).
 - `$queuelist`: A bot admin command to list all users in queues.
 
+### Batch Module
+- `$batchinfo`: Displays the type of data for a specific field. For example, `$batchinfo OT_Name` will show that this is a String.
+- `$batchvalidate`: Validates a batch command. For example, `$batchvalidate =Gen7=True` will tell you this is a valid batch line.
+
 ### Ping Module
 - `$ping`: Makes the bot respond with `Pong!` to show that it is running.
 
