@@ -1,7 +1,7 @@
 This bot hosts raids and restarts the game once the raid is starting. It can be configured to add and delete friends in between raids.
 
 ## Configuration
-* You must have ldn_mitm sysmodule installed to maintain bot connection to the Switch through restart. Download ``sys-botbase.zip`` version 1.7.0 from [Releases](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.7.0) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+* You must have ldn_mitm sysmodule installed to maintain bot connection to the Switch through restart. Download ``ldn_mitm_v1.7.0.zip`` version 1.7.0 from [Releases](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.7.0) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
 * Using hacked ROMs or extra settings (such as sideloading content via layeredfs) to create illegal raids frequently causes errors. This will not be supported by the program.
 * The friends list is not sorted by time added. To be fair, you may need to ensure that you are purging enough users to catch the oldest ones added. Adjust your add/remove settings appropriately. The bot cannot tell how many friends you have.
 * You need to use ``$echohere`` in your bot channel if you want it to announce Friend Code, Link Code, RaidDescription, and party members.
