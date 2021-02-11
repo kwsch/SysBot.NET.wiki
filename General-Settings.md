@@ -19,3 +19,6 @@ Settings are saved when you hit Start, and are also saved when you close the pro
 These are various settings that can be configured.
 * **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings.
 * **ScreenDetection** / **ConsoleLanguage**: Allows switching between Original and ConsoleLanguageSpecific screen detection. ConsoleLanguageSpecific is currently safer for overworld detection. Ensure that you have set your ConsoleLanguage properly.
+
+## Debug
+* **SkipConsoleBotCreation**: Bots will not be started if enabled. This can be used to test integration with Twitch, Discord, etc.
