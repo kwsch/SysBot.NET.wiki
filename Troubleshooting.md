@@ -35,6 +35,7 @@ Open Command Prompt and try to ``ping`` your IP. If this fails, you have a probl
 4. Your PC is on the same network as your Switch.
 5. You are either online in-game or running ldn_mitm.
 6. Your Switch is close enough to your router to reduce Wi-Fi errors.  
+7. Your router is not dual-band (and if so, it may need a special configuration).
 
 If you still have problems with Wi-Fi connection dropping, consider switching to [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 
