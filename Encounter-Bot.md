@@ -9,14 +9,13 @@
 ### VerticalLine (Optimized for Glimwood Tangle)
 Back yourself up against a wall at the bottom of your screen. Starting in this mode will force your character to walk down until it hits the wall. Ensure that you do not drift left or right during this process.
 ![Glimwood Tangle](https://i.imgur.com/hl42cDl.png)
-![Wild Area](https://i.imgur.com/KUOrZgI.png)
 
 ### HorizontalLine
 Back yourself up against a wall to the left left of your screen.  Starting in this mode will force your character to walk left until it hits the wall. Ensure that you do not drift up or down during this process. This mode will not work in the Wild Area because of the camera. Instead, rotate the camera so that the wall is behind you and use VerticalLine.
 ![Route 9](https://i.imgur.com/j26KAAv.png)
 
 ### Eternatus
-Note: This bot requires ldn_mitm, which is currently not working on Atmosphère 0.16.0.  
+Note: This bot requires ldn_mitm.
 1. Bring only one or two Pokémon.
 1. Start the fight against Eternatus, then faint the two Legendary Dogs and then Hop's Pokémon.
 1. Do not defeat Eternatus. Instead, allow it to knock out all of your Pokémon, sending you to the Pokémon Center.
