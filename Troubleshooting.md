@@ -1,7 +1,7 @@
-## Information ##
+## Information  
 This is a basic guide for common issues that users have with SysBot.NET.
 
-## Common Issues for SysBot.NET ##
+## Common Issues for SysBot.NET  
 **I do not have CFW.**  
 You are out of luck unless you are able to hack your Switch and install CFW. The rest of this guide will not be helpful to you until you solve this problem.
 
@@ -9,7 +9,7 @@ You are out of luck unless you are able to hack your Switch and install CFW. The
 Please ensure that you have the game and opened it. In particular, the bot will not detect trainer data properly if you start it before the game has loaded.
 
 **I am not on the latest commit.**  
-Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/).
+Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/). Please do not report issues unless you are on the latest commit. If you are using a fork, direct questions to the owner of the fork.
 
 **Nothing happens when I try to open SysBot.exe.**  
 This is usually a problem with mismatched DLLs or a bad config.json. Remove your extra `PKHeX.Core.dll` and `PKHeX.Core.Automod.dll` files; you should only be using these if you are willing to risk problems with development builds. You may have to delete config.json and redo your settings if your problem is not with DLLs.
