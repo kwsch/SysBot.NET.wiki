@@ -27,7 +27,8 @@ Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX
 When you first connect, the bot should display your trainer name and 6-digit trainer ID. If you do not see this, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again. If you still cannot fix the problem after removing the known offenders, you may need to delete everything except the Nintendo folder and reinstall CFW.
 
 **I instantly get a crash every time I try to connect or start a bot.  
-I get an error about ``SysBot.Base.SwitchConnectionAsync.Read(Byte[] buffer)``.**  
+I get an error about something like ``SysBot.Base.SwitchSocketAsync.Read(Byte[] buffer)``.  
+I get an error about something like ``System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)``.**  
 Open Command Prompt and try to ``ping`` your IP. If this fails, you have a problem with your connection setup. These errors can happen if your connection has ended and crashed the bot. Ensure that:
 1. You have properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
 2. Your IP is correct (check Homebrew Menu and press Y).
@@ -35,7 +36,7 @@ Open Command Prompt and try to ``ping`` your IP. If this fails, you have a probl
 4. Your PC is on the same network as your Switch.
 5. You are either online in-game or running ldn_mitm.
 6. Your Switch is close enough to your router to reduce Wi-Fi errors.  
-7. Your router is not dual-band (and if so, it may need a special configuration).
+7. Your router is not dual-band (and if so, it may need a special configuration), and you have tried resetting your router.
 
 If you still have problems with Wi-Fi connection dropping, consider switching to [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 
