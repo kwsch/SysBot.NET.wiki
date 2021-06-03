@@ -122,6 +122,5 @@ Most of these commands are similar or more limited versions of Discord commands.
 - `$pc`: Same as `$poolcount`.
 - `$tt`: Same as `$queuetoggle`.
 - `$tcu`: Same as `$queueclearuser`.
-- `$tca`: Same as `$queueclearall`.
 
 Note: As SysBot.Pokemon grows and evolves, the above list may be out of date or incomplete. It is recommended to use the `$help` command to see the currently available commands, or to just view the source code to see what is available.
