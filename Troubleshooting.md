@@ -29,16 +29,7 @@ When you first connect, the bot should display your trainer name and 6-digit tra
 **I instantly get a crash every time I try to connect or start a bot.  
 I get an error about something like ``SysBot.Base.SwitchSocketAsync.Read(Byte[] buffer)``.  
 I get an error about something like ``System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)``.**  
-Open Command Prompt and try to ``ping`` your IP. If this fails, you have a problem with your connection setup. These errors can happen if your connection has ended and crashed the bot. Ensure that:
-1. You have properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
-2. Your IP is correct (check Homebrew Menu and press Y).
-3. Your port is 6000 (DO NOT CHANGE THIS).
-4. Your PC is on the same network as your Switch.
-5. You are either online in-game or running ldn_mitm.
-6. Your Switch is close enough to your router to reduce Wi-Fi errors.  
-7. Your router is not dual-band (and if so, it may need a special configuration), and you have tried resetting your router.
-
-If you still have problems with Wi-Fi connection dropping, consider switching to [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
+Please carefully review the [Troubleshooting Connection Errors](https://github.com/kwsch/SysBot.NET/wiki/Troubeshooting-Connection-Errors) page.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using SysBot.NET. However, use these tools at your own risk, and do not pirate, install NSPs, etc while online. SysBot.NET's offline bots will work in LAN mode. Obviously you need to go online if you want to use any of the trade bots online.
