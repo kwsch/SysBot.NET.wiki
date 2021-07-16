@@ -18,9 +18,9 @@ The vast majority of connection issues are one of these problems. Please read th
 
 ### 1. **Ping your Switch's IP.**  
 This is a quick way to check if your computer is able to communicate with your Switch.  
-    - Open Command Prompt. You can press `Ctrl + R` and then and enter "cmd", or right-click the Start Menu and select "Command Prompt."  
+    Open Command Prompt. You can press `Ctrl + R` and then and enter "cmd", or right-click the Start Menu and select "Command Prompt."  
         ![image](https://user-images.githubusercontent.com/30205550/125878640-41b24665-911b-468a-8e82-aafa364be83e.png)  
-    - If the ping succeeds, you will see a reply with times. If the ping fails, you will see "Destination host unreachable."  
+    If the ping succeeds, you will see a reply with times. If the ping fails, you will see "Destination host unreachable."  
     ![image](https://user-images.githubusercontent.com/30205550/125879141-7f9a68bf-8580-48fa-ade5-031f290cc9c4.png)  
     A failure can mean any of the following problems is present. If you succeed but still cannot connect, this may be a problem with a dual-band router or you are connecting to some other device on your network that is not your Switch.
 
