@@ -1,5 +1,5 @@
 # Connection Errors  
-This page is specifically for troubleshooting the connection problems with **sys-botbase** and SysBot.NET / LiveHeX. USB-botbase errors should refer to [this page](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
+This page is specifically for troubleshooting connection problems with **sys-botbase** and SysBot.NET / LiveHeX. USB-botbase errors should refer to [this page](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
 
 ### SysBot.NET  
 - I instantly get a crash every time I try to connect or start a bot.  
