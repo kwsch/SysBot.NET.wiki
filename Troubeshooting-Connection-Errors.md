@@ -1,0 +1,54 @@
+# Connection Errors  
+This page is specifically for troubleshooting the connection problems with **sys-botbase** and SysBot.NET / LiveHeX. USB-botbase errors should refer to [this page](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
+
+### SysBot.NET  
+- I instantly get a crash every time I try to connect or start a bot.  
+- I get an error about ``SysBot.Base.SwitchSocketAsync.Read(Byte[] buffer)``.  
+- I get an error about ``System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)``.**  
+- A bot's lamp turns green and immediately disconnects with one of the above problems.
+
+### LiveHeX  
+- Clicking "Connect" causes the program to freeze.
+- Clicking "Connect" gives an error about a connection attempt failing.  
+![image](https://user-images.githubusercontent.com/30205550/94997847-7f4c0b00-0573-11eb-8c7a-9052f736ec6f.png)  
+- Clicking "Connect" throws no errors but the boxes are blank.
+
+# Step-by-Step  
+The vast majority of connection issues are one of these problems. Please read through each step carefully and make sure you have set everything up correctly.
+
+### 1. **Ping your Switch's IP.**  
+This is a quick way to check if your computer is able to communicate with your Switch.  
+    - Open Command Prompt. You can press `Ctrl + R` and then and enter "cmd", or right-click the Start Menu and select "Command Prompt."  
+        ![image](https://user-images.githubusercontent.com/30205550/125878640-41b24665-911b-468a-8e82-aafa364be83e.png)  
+    - If the ping succeeds, you will see a reply with times. If the ping fails, you will see "Destination host unreachable."  
+    ![image](https://user-images.githubusercontent.com/30205550/125879141-7f9a68bf-8580-48fa-ade5-031f290cc9c4.png)  
+    A failure can mean any of the following problems is present. If you succeed but still cannot connect, this may be a problem with a dual-band router or you are connecting to some other device on your network that is not your Switch.
+
+### 2. **Check that you have sys-botbase installed.**  
+Look in your SD card at the `atmosphere/contents/430000000000000B` directory.  
+    ![image](https://user-images.githubusercontent.com/30205550/125879551-974decdd-1670-4827-b5ae-6d77ab3ff0d1.png)  
+    ![image](https://user-images.githubusercontent.com/30205550/125879574-afff72ae-0046-42de-b7fc-4cb47f09e4e7.png)  
+     If you do not see this, ensure that you have installed [sys-botbase](https://github.com/olliz0r/sys-botbase/releases/tag/1.8) or [USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) correctly. You should download the `zip` file and extract everything inside it to the root of your SD card (where you see `atmosphere`, `bootloader`, and `Nintendo` folders). **Make sure you restart your Switch afterwards.**
+
+### 3. **Check that your IP is correct.**  
+Open the Homebrew Menu and press the Y button.  
+    ![image](https://user-images.githubusercontent.com/30205550/125880017-b11a034f-657a-49cd-9030-87cc9a0935e6.png)  
+    The IP underlined in red is the one you should be using when you create a new bot or configure LiveHex. Ignore the port you see here.
+
+### 4. **Check that your port is 6000.**  
+Both programs should have 6000 as a default. This should not be changed.
+    This is what it should look like in LiveHex.  
+    ![image](https://user-images.githubusercontent.com/30205550/125881176-12c9306f-e362-44bb-b41e-f4565b33092f.png)  
+    This is what it should look like in SysBot.NET.  
+    ![image](https://user-images.githubusercontent.com/30205550/125880242-c34991ed-dc96-4463-8eb5-a19774df9d26.png)  
+
+### 5. **Ensure that you have restarted your Switch and router.**
+This is a catch-all for fixing numerous issues, such as improper sys-botbase installation or occasional network hiccups after the programs have been working fine.
+
+### 6. **Check if your router is dual-banded.**  
+Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded).
+
+# I am unable to get anything here to work.  
+- Please show the results of the above 6 steps when asking for help.
+- If the problem is that your Wi-fi connection is unstable, consider [USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
+
