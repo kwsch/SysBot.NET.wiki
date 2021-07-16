@@ -45,10 +45,13 @@ Both programs should have 6000 as a default. This should not be changed.
 ### 5. **Ensure that you have restarted your Switch and router.**
 This is a catch-all for fixing numerous issues, such as improper sys-botbase installation or occasional network hiccups after the programs have been working fine.
 
-### 6. **Check if your router is dual-banded.**  
+### 6. **Ensure that you are online in-game or have native LAN enabled.**
+The recommended way to run both of these programs is to connect online with Y-Comm. If you do not have NSO, you may go into the Settings and hold L + R + Left Stick (press) to enable native LAN. You can also install ldn_mitm to allow for a connection at any time, but keep in mind that this submodule frequently has errors due to being out-of-date.
+
+### 7. **Check if your router is dual-banded.**  
 Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded).
 
 # I am unable to get anything here to work.  
-- Please show the results of the above 6 steps when asking for help.
+- Please show the results of the above 7 steps when asking for help.
 - If the problem is that your Wi-fi connection is unstable, consider [USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 
