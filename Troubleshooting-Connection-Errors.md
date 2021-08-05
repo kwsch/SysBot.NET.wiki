@@ -49,7 +49,7 @@ This is a catch-all for fixing numerous issues, such as improper sys-botbase ins
 The recommended way to run both of these programs is to connect online with Y-Comm. If you do not have NSO, you may go into the Settings and hold L + R + Left Stick (press) to enable native LAN. You can also install ldn_mitm to allow for a connection at any time, but keep in mind that this submodule frequently has errors due to being out-of-date.
 
 ### 7. **Check if your router is dual-banded.**  
-Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded).
+Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded). If they are on the same band but it does not work, try switching both to the other band.
 
 ### 8. **Remove all cheats and game mods that can shift your RAM.**  
 This is not necessarily a connection error, but can fool users into believe they have one. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
