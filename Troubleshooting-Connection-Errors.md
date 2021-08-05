@@ -22,7 +22,7 @@ This is a quick way to check if your computer is able to communicate with your S
         ![image](https://user-images.githubusercontent.com/30205550/125878640-41b24665-911b-468a-8e82-aafa364be83e.png)  
     If the ping succeeds, you will see a reply with times. If the ping fails, you will see "Destination host unreachable."  
     ![image](https://user-images.githubusercontent.com/30205550/125879141-7f9a68bf-8580-48fa-ade5-031f290cc9c4.png)  
-    A failure can mean any of the following problems is present. If you succeed but still cannot connect, this may be a problem with a dual-band router or you are connecting to some other device on your network that is not your Switch.
+    A failure can indicate any of the following problems is present, but generally means you are not on the same network or your IP is incorrect. If you succeed but still cannot connect, this may be a problem with a dual-band router or you are connecting to some other device on your network that is not your Switch.
 
 ### 2. **Check that you have sys-botbase installed.**  
 Look in your SD card at the `atmosphere/contents/430000000000000B` directory.  
