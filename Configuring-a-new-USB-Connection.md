@@ -16,3 +16,5 @@ To use USB-Botbase:
 1. On your computer, go to ``Start > Device Manager``, scroll down until you see ``libusbK Devices``, right click your device, select ``Properties``, and make note of your USB port without the leading zeroes. This should be added to the configuration when setting up a bot.
 
 Note: If you are only using USB-Botbase instead of sys-botbase, it is recommended to remove ldn_mitm. This sys-module is unnecessary since it is for Wi-Fi communications.
+
+If you are having connection errors, it may be necessary to disconnect the USB cable from your Switch, reboot your Switch entirely, and then reconnect the cable.
