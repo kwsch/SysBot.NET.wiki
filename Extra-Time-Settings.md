@@ -17,4 +17,4 @@ These should be adjusted if your Switch takes more time than usual to click cert
 
 ### Miscellaneous Time Settings
 * **KeypressTime**: Sets the time in milliseconds per keypress in Switch Menus such as when entering Link Codes and navigating the Friends menu.
-* **AvoidSystemUpdate**: If enabled, this performs an extra UP and A after clicking on the game to decline system updates.
+* **AvoidSystemUpdate**: If enabled, this performs an extra UP and A after clicking on the game to decline system updates. This setting will also disable rescue methods if the game fails to restart for any reason since the goal is to avoid accidentally clicking on an update.
