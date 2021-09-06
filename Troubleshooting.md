@@ -29,7 +29,7 @@ When you first connect, the bot should display your trainer name and 6-digit tra
 **I instantly get a crash every time I try to connect or start a bot.  
 I get an error about something like ``SysBot.Base.SwitchSocketAsync.Read(Byte[] buffer)``.  
 I get an error about something like ``System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)``.**  
-Please carefully review the [Troubleshooting Connection Errors](https://github.com/kwsch/SysBot.NET/wiki/Troubeshooting-Connection-Errors) page.
+Please carefully review the [Troubleshooting Connection Errors](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors) page.
 
 **I am scared of getting banned if I go online.**  
 We have not heard of anyone being banned for using SysBot.NET. However, use these tools at your own risk, and do not pirate, install NSPs, etc while online. SysBot.NET's offline bots will work in LAN mode. Obviously you need to go online if you want to use any of the trade bots online.
