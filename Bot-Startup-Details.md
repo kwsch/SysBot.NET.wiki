@@ -26,10 +26,10 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. Make sure your console and PC have a reliable internet connection as timing is important for these bots.
 * Current requirements for Atmosphère, sys-botbase, and ldn_mitm:
     - **sys-botbase** or **USB-Botbase** is required for SysBot.NET to communicate with the Switch.
-       - **sys-botbase**: Download ``sys-botbase.zip`` version 1.8 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/1.8) and extract the contents to the root of your SD card. This connects on port 6000. Reboot your Switch afterwards.
+       - **sys-botbase**: Download ``sys-botbase.zip`` version 1.9 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/1.9) and extract the contents to the root of your SD card. This connects on port 6000. Reboot your Switch afterwards.
        - **USB-Botbase**: If you are unable to maintain a stable Wi-Fi connection, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
     - Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
-    - **ldn_mitm** 1.8.0 [Release](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.8.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract softbans and disconnects in tradebots, and optional otherwise. It is unnecessary if you choose to run USB-Botbase.
+    - **ldn_mitm** [build for Atmosphère 1.1.0](https://cdn.discordapp.com/attachments/401845190605668352/889248245312802876/ldn_mitm_for_1.1.0.zip) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract softbans and disconnects in tradebots, and optional otherwise. It is unnecessary if you choose to run USB-Botbase.
 * Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are also known to cause issues.
 * Set your text speed to **Fast**. The bot should set your in-game PC to Box 1 if necessary. You should not have any in-game menus open when starting the bot.
 * Disable casual controls from the in-game Settings.
