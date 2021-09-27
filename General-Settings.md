@@ -15,9 +15,12 @@ Settings are saved when you hit Start, and are also saved when you close the pro
 * Deleting the config will cause the program to regenerate the default settings the next time it opens.
 * In general, config files are compatible for future updates. However, some settings may be forgotten/reset, so if you notice things misbehaving, double check your settings for that feature.
 
-## Feature Toggle  
+## Settings  
+These are settings that apply to multiple bots and may be scattered around the Hub.
 * **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings.
-* **ScreenDetection** / **ConsoleLanguage**: Allows switching between Original and ConsoleLanguageSpecific screen detection. ConsoleLanguageSpecific is currently safer for overworld detection. Ensure that you have set your ConsoleLanguage properly.
+* **ScreenDetection** / **ConsoleLanguage**: Allows switching between `Original` and `ConsoleLanguageSpecific` screen detection. `ConsoleLanguageSpecific` is currently safer for overworld detection. Ensure that you have set your `ConsoleLanguage` properly.
+* **ScreenOff**: Every bot has this setting, which turns the screen off when the bot is started and turns the screen back on when the bot is stopped.
+* **EmitCountsOnStatusCheck**: When enabled, the bot's counts will be displayed in `$statuss`.
 
 ## Debug
 * **SkipConsoleBotCreation**: Bots will not be started if enabled. This can be used to test integration with Twitch, Discord, etc.
