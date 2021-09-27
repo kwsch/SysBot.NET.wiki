@@ -28,7 +28,10 @@ Configure the bot's settings on your server. If you only want it in a few specif
 - **ModuleBlacklist**: Add the names of any modules you do not want loaded. Separate multiple module names with commas. A full list is available under ``$help``.
 - **BotGameStatus**: Displays the status of the bot as the game it is playing.
 - **HelloResponse**: Customized response for ``$hi``.
-- **ReturnPK8s**: If enabled, the bot will send users a PK8 in PMs when they interact with the trade bot functions.
+- **ReturnPKMs**: If enabled, the bot will send users a PK8 in PMs when they interact with the trade bot functions.
+- **BotColorStatusTradeOnly**: If enabled, the bot's presence status on Discord will only be based on Trade-type bots.
+- **ReplyCannotUseCommandInChannel**: If enabled, the bot will tell users when they cannot use a command. Otherwise, it will ignore them.
+- **AsyncCommands**: Toggle to handle commands asynchronously or synchronously. Can be left alone.
 
 ### Role and User Settings  
 - **RoleCanTrade** / **RoleCanSeedCheck** / **RoleCanClone** / **RoleCanDump** / **RoleRemoteControl**: Roles are defaulted to `DISABLE` which hopefully isn't a name of one of your Discord roles. If users do not have the required role, they will not be able to use the command. Separate multiple roles with commas. Roles are case-sensitive and must be entered exactly. If you want to permit anyone to use a command, set the field as ``@everyone``.
