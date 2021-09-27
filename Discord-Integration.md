@@ -28,11 +28,13 @@ Configure the bot's settings on your server. If you only want it in a few specif
 - **ModuleBlacklist**: Add the names of any modules you do not want loaded. Separate multiple module names with commas. A full list is available under ``$help``.
 - **BotGameStatus**: Displays the status of the bot as the game it is playing.
 - **HelloResponse**: Customized response for ``$hi``.
+- **ReturnPK8s**: If enabled, the bot will send users a PK8 in PMs when they interact with the trade bot functions.
+
+### Role and User Settings  
 - **RoleCanTrade** / **RoleCanSeedCheck** / **RoleCanClone** / **RoleCanDump** / **RoleRemoteControl**: Roles are defaulted to `DISABLE` which hopefully isn't a name of one of your Discord roles. If users do not have the required role, they will not be able to use the command. Separate multiple roles with commas. Roles are case-sensitive and must be entered exactly. If you want to permit anyone to use a command, set the field as ``@everyone``.
 - **RoleSudo**: Gives a role admin powers over the bot and bypasses all command restrictions. Should not be given out lightly as sudo users can cause damage by changing your bot configurations.
 - **GlobalSudoList** / **AllowGlobalSudo**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on the second setting to enable this.
 - **UserBlacklist**: List of user IDs that cannot trade with the bot separated by commas. To get a user ID, you need to be in Developer Mode on Discord and right click a user's name to "Copy ID". Users can also be added with the ``$blacklist @user`` or ``$blacklistid #`` commands on Discord. They can be removed with the ``$unblacklist`` and ``$unblacklistid``.
-- **ReturnPK8s**: If enabled, the bot will send users a PK8 in PMs when they interact with the trade bot functions.
 
 ### Channel Settings 
 - **ChannelWhitelist**: If any channels are added, these will be the only channels that the bot acknowledges commands. Channels can be added with ``$addchannel`` and removed with ``$removechannel``.
