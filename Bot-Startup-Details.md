@@ -41,7 +41,7 @@ In addition to the hub configuration, you must ensure the game is set up correct
 ## GUI Usage
 1. Launch the executable (.exe). You will see a program pop up. This example has already had some bots added but not started:  
 
-   ![Main Screen](https://user-images.githubusercontent.com/30205550/104850962-aecf1b00-58b7-11eb-9266-feff3e5ab220.png)
+   ![Main Screen](https://user-images.githubusercontent.com/30205550/134948552-ed5c0512-adba-4aa0-bf07-efd65a4a0047.png)
 
 1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always change the settings to different folders from default.
 1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure.  
