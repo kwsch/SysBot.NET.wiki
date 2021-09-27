@@ -2,7 +2,7 @@
 1. [Bot Startup Details](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details)
    * [USB-Botbase Setup](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection)
    * [Building the .sln](https://github.com/kwsch/SysBot.NET/wiki/Building-the-.sln)
-1. [Trade Bot Summaries](https://github.com/kwsch/SysBot.NET/wiki/Trade-Bot-Summaries)
+1. [Trade Bot Features & Settings](https://github.com/kwsch/SysBot.NET/wiki/Trade-Bot-Features-and-General-Settings)
    * [Surprise Trade](https://github.com/kwsch/SysBot.NET/wiki/Surprise-Trade)
    * [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade)
    * [Seed Check](https://github.com/kwsch/SysBot.NET/wiki/Seed-Check)
