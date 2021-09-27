@@ -20,7 +20,7 @@ These are settings that apply to multiple bots and may be scattered around the H
 * **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings.
 * **ScreenDetection** / **ConsoleLanguage**: Allows switching between `Original` and `ConsoleLanguageSpecific` screen detection. `ConsoleLanguageSpecific` is currently safer for overworld detection. Ensure that you have set your `ConsoleLanguage` properly.
 * **ScreenOff**: Every bot has this setting, which turns the screen off when the bot is started and turns the screen back on when the bot is stopped.
-* **EmitCountsOnStatusCheck**: When enabled, the bot's counts will be displayed in `$statuss`.
+* **EmitCountsOnStatusCheck**: When enabled, the bot's counts will be displayed in `$status`.
 
 ## Debug
 * **SkipConsoleBotCreation**: Bots will not be started if enabled. This can be used to test integration with Twitch, Discord, etc.
