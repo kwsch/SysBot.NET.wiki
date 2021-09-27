@@ -46,7 +46,7 @@ In addition to the hub configuration, you must ensure the game is set up correct
 1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always change the settings to different folders from default.
 1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure.  
 
-   ![Config](https://user-images.githubusercontent.com/30205550/89702816-c4084c80-d90a-11ea-887c-8aa0568ece6a.png)
+   ![Config](https://user-images.githubusercontent.com/30205550/134948390-a66294b7-8261-4168-8c9b-8c1f2a9ee65f.png)
 
 1. Add the IP/Port of the console for each bot. The port should always be **6000** for sys-botbase and varies for USB-botbase.
 1. Click **Start** when ready. You should see trainer data appear and the lamp should turn green.
