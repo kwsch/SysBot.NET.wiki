@@ -31,5 +31,6 @@ These settings can be used to mitigate trade abuses such as bypassing trade cool
 - **TradeAbuseExpiration**: Bot will alert if a user is detected using multiple Discord/Twitch accounts in less than this setting's value in minutes.
 - **TradeAbuseAction**: Sets the action when a user is detected using multiple accounts to queue. ``Ignore`` does nothing, ``Quit`` leaves the trade, and ``Block`` initializes the in-game block routine.
 - **BannedIDs** / **BlockDetectedBannedUser**: A list of IDs that are banned from using the bot. If a user is encountered matching one of these IDs and ``BlockDetectedBannedUser`` is enabled, the bot will block them in-game during trade. Otherwise, it will leave the trade.
+    - Users can be added to this list with ``$bantrade <Nintendo ID> "Comment"``.
 - **EchoNintendoOnlineIDMulti**: Sets whether to include the Nintendo ID in echoes when multiple accounts are detected.
 - **EchoNintendoOnlineIDCooldown**: Sets whether to include the Nintendo ID in echoes when trade cooldown is ignored.
