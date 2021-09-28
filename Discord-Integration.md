@@ -41,7 +41,7 @@ These settings grant permissions to specific roles on Discord. Roles are case-se
 
 ### User Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135013363-dd352760-fb52-4c0a-a6fb-4126a9f86fc3.png)  
-These settings grant permissions to specific users on Discord. To get a Discord user ID, you need to be in Developer Mode and right-click a user's name to "Copy ID". Comment and Name fields can be used for notes, and do not affect function.  
+These settings grant permissions to specific users on Discord. To get a Discord user ID, you need to be in Developer Mode and right-click a user's name to "Copy ID". Comment and Name fields can be used for notes and do not affect function.  
 - **GlobalSudoList**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on **AllowGlobalSudo** to enable this.
     - Users can be added with ``$addsudo @user`` command or manually edited into the configuration.
     - Users can be removed with ``$removesudo @user``.
@@ -53,7 +53,7 @@ These settings grant permissions to specific users on Discord. To get a Discord 
 
 ### Channel Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135015162-0ab09efc-06fd-4eb9-88e1-0a3ab9bcd621.png)  
-These settings whitelist specific Discord channels by ID for commands and logging. Channel IDs can be obtained in Developer Mode, or a channel can be added with the appropriate command. Comment and Name fields can be used for notes, and do not affect function.  
+These settings whitelist specific Discord channels by ID for commands and logging. Channel IDs can be obtained in Developer Mode, or a channel can be added with the appropriate command. Comment and Name fields can be used for notes and do not affect function.  
 - **ChannelWhitelist**: list of channel IDs where the bot acknowledges commands.
     - Channels can be whitelisted with ``$addchannel`` and removed with ``$removechannel``.
     - If **AllowIfEmpty** is set to ``true``, then the bot will acknowledge all commands in channels it can see.
