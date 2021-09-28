@@ -35,13 +35,13 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ### Role Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135014897-ff67cb29-d3e1-4ab5-a87c-8dbbd9410ad5.png)  
-These settings grant permissions to specific roles on Discord. Roles are case-sensitive and must be entered exactly.  
+These settings grant permissions to specific roles on Discord. Roles are case-sensitive and must be entered exactly. Comment and ID fields are unused.  
 - **RoleCanTrade** / **RoleCanSeedCheck** / **RoleCanClone** / **RoleCanDump** / **RoleRemoteControl**: Allow certain roles to use these bot commands. If **AllowIfEmpty** is set to `true`, then all users have that permission if no roles are specified.
 - **RoleSudo**: Gives a role admin powers over the bot. Should not be given out lightly as sudo users can cause damage by changing your bot configurations.
 
 ### User Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135013363-dd352760-fb52-4c0a-a6fb-4126a9f86fc3.png)  
-These settings grant permissions to specific users on Discord. To get a user ID, you need to be in Developer Mode on Discord and right click a user's name to "Copy ID".  
+These settings grant permissions to specific users on Discord. To get a user ID, you need to be in Developer Mode on Discord and right click a user's name to "Copy ID". Comment and Name fields can be used for notes, and do not affect function.  
 - **GlobalSudoList**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on **AllowGlobalSudo** to enable this.
     - Users can be added with ``$addsudo @user`` command or manually edited into the configuration.
     - Users can be removed with ``$removesudo @user``.
@@ -51,7 +51,7 @@ These settings grant permissions to specific users on Discord. To get a user ID,
 
 ### Channel Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135015162-0ab09efc-06fd-4eb9-88e1-0a3ab9bcd621.png)  
-These settings whitelist specific Discord channels by ID for commands and logging. Channel IDs can be obtained in Developer Mode, or a channel can be added with the appropriate command.  
+These settings whitelist specific Discord channels by ID for commands and logging. Channel IDs can be obtained in Developer Mode, or a channel can be added with the appropriate command. Comment and Name fields can be used for notes, and do not affect function.  
 - **ChannelWhitelist**: list of channel IDs where the bot acknowledges commands.
     - Channels can be whitelisted with ``$addchannel`` and removed with ``$removechannel``.
     - If **AllowIfEmpty** is set to ``true``, then the bot will acknowledge all commands in channels it can see.
