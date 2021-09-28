@@ -25,6 +25,7 @@ The following commands are used by the bot if integration is enabled. The comman
 - `$echoinfo`: Shows the echo settings for the bot.
 - `$echoclear`: Clears echoes for the channel the command is used in.
 - `$echoclearall`: Clears all logging settings.
+- `$toss`: Discards an EncounterBot match if **ContinueAfterMatch** is set to `PauseWaitAcknowledge`.
 
 ### Trade Start Module
 - `$starthere`: A bot admin command which adds trade starts to the channel this command was used in. This prints ticket IDs for users being served.
@@ -37,6 +38,7 @@ The following commands are used by the bot if integration is enabled. The comman
 - `$unblacklist`: Removes a blacklist on a specified user.
 - `$blacklistid`: Disallows a user by Discord user ID from accessing the bot.
 - `$unblacklistid`: Removes a blacklist on a specified Discord user ID.
+- `$blacklistsummary`: Prints a list of blacklisted users.
 
 ### Owner Module
 - `$addsudo`: A bot admin command to grant admin powers to a `@user`. Use with caution.
@@ -61,6 +63,10 @@ The following commands are used by the bot if integration is enabled. The comman
 ### Legalizer Module
 - `$legalize`: Tries to legalize the attached PKM file using Auto-Legality Mod.
 - `$convert`: Generates a legal PKM file using a Showdown Set using Auto-Legality Mod. This also requires an argument for generation in which the Pokemon is supposed to be generated.
+
+### Batch Editing Module
+- `$batchinfo`: Gets information about a requested property, such as `Species`.
+- `$batchvalidate`: Checks if a batch command is valid.
 
 ### Queue Module
 - `$queuestatus`: Shows the user their position and queue they are in.
@@ -88,6 +94,7 @@ The following commands are used by the bot if integration is enabled. The comman
 ### Trade Module
 - `$trade`: Makes the bot trade you the provided PKM file or Showdown Set by adding it to the queue. This can convert older generation files to generation 8.
 - `$tradelist`: A bot admin command to check the current trade queue users.
+- `$bantrade <ID> "Comment"`: A bot admin command to ban a user by Nintendo ID. The ID can be found in logs or in echoes when trade abuse is detected, if the setting is enabled.
 - `$tradeuser`: A bot admin command to trade a provided PK8 to another user.
 
 ### Seedcheck Module
