@@ -45,9 +45,11 @@ These settings grant permissions to specific users on Discord. To get a user ID,
 - **GlobalSudoList**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on **AllowGlobalSudo** to enable this.
     - Users can be added with ``$addsudo @user`` command or manually edited into the configuration.
     - Users can be removed with ``$removesudo @user``.
-- **UserBlacklist**: List of user IDs that cannot trade with the bot.
+- **UserBlacklist**: List of Discord user IDs that cannot trade with the bot.
     - Users can also be added with the ``$blacklist @user`` or ``$blacklistid #`` commands on Discord or manually added.
     - Users can be removed with the ``$unblacklist @user`` and ``$unblacklistid #``.
+- **Trade > BannedIDs**: List of Nintendo IDs that cannot trade with the bot.
+    - Refer to the [Trade Abuse](https://github.com/kwsch/SysBot.NET/wiki/Trade-Bot-Features-and-General-Settings#trade-abuse-settings) section for more details.
 
 ### Channel Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135015162-0ab09efc-06fd-4eb9-88e1-0a3ab9bcd621.png)  
