@@ -33,17 +33,35 @@ Configure the bot's settings on your server. If you only want it in a few specif
 - **ReplyCannotUseCommandInChannel**: If enabled, the bot will tell users when they cannot use a command. Otherwise, it will ignore them.
 - **AsyncCommands**: Toggle to handle commands asynchronously or synchronously. Can be left alone.
 
-### Role and User Settings  
-- **RoleCanTrade** / **RoleCanSeedCheck** / **RoleCanClone** / **RoleCanDump** / **RoleRemoteControl**: Roles are defaulted to `DISABLE` which hopefully isn't a name of one of your Discord roles. If users do not have the required role, they will not be able to use the command. Separate multiple roles with commas. Roles are case-sensitive and must be entered exactly. If you want to permit anyone to use a command, set the field as ``@everyone``.
-- **RoleSudo**: Gives a role admin powers over the bot and bypasses all command restrictions. Should not be given out lightly as sudo users can cause damage by changing your bot configurations.
-- **GlobalSudoList** / **AllowGlobalSudo**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on the second setting to enable this.
-- **UserBlacklist**: List of user IDs that cannot trade with the bot separated by commas. To get a user ID, you need to be in Developer Mode on Discord and right click a user's name to "Copy ID". Users can also be added with the ``$blacklist @user`` or ``$blacklistid #`` commands on Discord. They can be removed with the ``$unblacklist`` and ``$unblacklistid``.
+### Role Settings  
+![image](https://user-images.githubusercontent.com/30205550/135014897-ff67cb29-d3e1-4ab5-a87c-8dbbd9410ad5.png)  
+These settings grant permissions to specific roles on Discord. Roles are case-sensitive and must be entered exactly.  
+- **RoleCanTrade** / **RoleCanSeedCheck** / **RoleCanClone** / **RoleCanDump**: Allow certain roles to use trade-type commands. If **AllowIfEmpty** is set to `true`, then all users have that permission if no roles are specified.
+- **RoleRemoteControl**: Grants access to remote control commands.
+- **RoleSudo**: Gives a role admin powers over the bot. Should not be given out lightly as sudo users can cause damage by changing your bot configurations.
 
-### Channel Settings 
-- **ChannelWhitelist**: If any channels are added, these will be the only channels that the bot acknowledges commands. Channels can be added with ``$addchannel`` and removed with ``$removechannel``.
-- **LoggingChannels**: List of comma-separated channels where the bot posts its logs. If this is set to a public channel, users will be able to see link codes.
-- **TradeStartingChannels**: List of comma-separated channels where the bot announces trades by ticket number. Use this if you want to inform users of where they are in the queue so they do not have to constantly spam ``$qs``.
-- **EchoChannels**: List of comma-separated channels where the bot announces status changes (e.g. start, stop, idle, queue opening/closing). Also used for certain bots such as RaidBot to announce that a raid is starting.
+### User Settings  
+![image](https://user-images.githubusercontent.com/30205550/135013363-dd352760-fb52-4c0a-a6fb-4126a9f86fc3.png)  
+These settings grant permissions to specific users on Discord. To get a user ID, you need to be in Developer Mode on Discord and right click a user's name to "Copy ID".  
+- **GlobalSudoList**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on **AllowGlobalSudo** to enable this.
+    - Users can be added with ``$addsudo @user`` command or manually edited into the configuration.
+    - Users can be removed with ``$removesudo @user``.
+- **UserBlacklist**: List of user IDs that cannot trade with the bot.
+    - Users can also be added with the ``$blacklist @user`` or ``$blacklistid #`` commands on Discord or manually added.
+    - Users can be removed with the ``$unblacklist @user`` and ``$unblacklistid #``.
+
+### Channel Settings  
+![image](https://user-images.githubusercontent.com/30205550/135015162-0ab09efc-06fd-4eb9-88e1-0a3ab9bcd621.png)  
+These settings whitelist specific Discord channels by ID for commands and logging. Channel IDs can be obtained in Developer Mode, or a channel can be added with the appropriate command.  
+- **ChannelWhitelist**: list of channel IDs where the bot acknowledges commands.
+    - Channels can be whitelisted with ``$addchannel`` and removed with ``$removechannel``.
+    - If **AllowIfEmpty** is set to ``true``, then the bot will acknowledge all commands in channels it can see.
+- **LoggingChannels**: List of channel IDs where the bot posts its logs. If this is set to a public channel, users will be able to see link codes.
+    - Logging channels can be added with ``$loghere`` and removed with ``$startclear`` or ``$startclearall``
+- **TradeStartingChannels**: List of channel IDs where the bot announces trades by ticket number. Use this if you want to inform users of where they are in the queue so they do not have to constantly spam ``$qs``.
+    - Trade Starting channels can be added with ``$starthere`` and removed with ``$logclear`` or ``$logclearall``
+- **EchoChannels**: List of channel IDs where the bot announces status changes (e.g. start, stop, idle, queue opening/closing), result matches for EncounterBot, raid start status for RaidBot, and trade abuse detection.
+    - Echo channels can be added with ``$echohere`` and removed with ``$echoclear`` or ``$echolearall``
 
 _**Refer to the specific bot page or ``$help`` commands for more details.**_
 
