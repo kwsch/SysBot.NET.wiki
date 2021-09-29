@@ -37,6 +37,7 @@ These are limits on users on multiple Discord/Twitch accounts queuing for the sa
 - **TradeAbuseExpiration**: Bot will alert if a user is detected using multiple Discord/Twitch accounts in less than this setting's value in minutes.
 - **EchoNintendoOnlineIDMulti**: Sets whether to include the Nintendo ID in echoes when multiple accounts are detected.
 - **TradeAbuseAction**: Sets the action when a user is detected using multiple accounts to queue. ``Ignore`` does nothing, ``Quit`` leaves the trade, and ``Block`` initializes the in-game block routine.
+- **BanIDWhenBlockingUser**: Sets whether to add a user's Nintendo ID to the BannedIDs list when they are blocked in-game for multiple accounts. This will cause them to be blocked in-game again if they switch games.
 
 ### ID Banlist  
 These are bans on Nintendo online account IDs.
