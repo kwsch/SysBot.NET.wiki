@@ -17,7 +17,7 @@
    * [Encounter](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot)
      * [Line](https://github.com/kwsch/SysBot.NET/wiki/Line)
      * [Reset](https://github.com/kwsch/SysBot.NET/wiki/Reset)
-     * [Legendary Dog & Calyrex](https://github.com/kwsch/SysBot.NET/wiki/Legendary-Dogs-&-Calyrex)
+     * [Legendary Dog](https://github.com/kwsch/SysBot.NET/wiki/Legendary-Dogs-&-Calyrex)
    * [Remote Control](https://github.com/kwsch/SysBot.NET/wiki/Remote-Control)
 1. [General Settings](https://github.com/kwsch/SysBot.NET/wiki/General-Settings)
    * [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality)
