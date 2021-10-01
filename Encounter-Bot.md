@@ -3,7 +3,7 @@
 * Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Stop-Conditions) to tell the bot what kind of Pokémon to target.
 
 ## In-Game Setup
-1. Optimally, your first Pokémon should not be shiny or have any announced abilities. It should also have enough Speed to run away from the opposing Pokémon if this is part of the routine. This makes encounters faster.
+1. Optimally, your first Pokémon should not be shiny, have an announced ability, or have enough friendship to move in battle. It should have enough Speed to run away from the opposing Pokémon if this is part of the routine. You should have animations off.  This makes encounters faster.
 1. Position your character depending on the EncounteringType below.
 
 ### Line  
@@ -20,7 +20,8 @@ Back yourself up against a wall to the left left of your screen.  Starting in th
 ![Route 9](https://user-images.githubusercontent.com/30205550/134954905-541687ae-7736-482c-9d14-0c0c710b8e06.png)
 
 ### Reset
-These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need the latest version of ldn_mitm.
+These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need the latest version of ldn_mitm.  
+- Set **EncounteringType** to the Routine that you wish to run.
 
 #### Routines  
 - **Gift**: Any encounter where an NPC gives you a Pokémon or trades you a Pokémon. This checks for Box 1, Slot 1 to change, so if you are trading, put the Pokémon you want to trade in that slot, and if you are receiving a gift, leave it empty. You must have a full party and settings configured to automatically send Pokémon to box.
