@@ -21,6 +21,7 @@ In prior generations, trade bots were able to perform automated trades across th
 - **DistributeWhileIdle**: Toggles idle distribution on or off.
 - **Shuffled**: The bot will trade all Pokémon in the Distribution folder in order the first pass and then shuffle the order when it starts over each time.
 - **LedySpecies**: If set, the bot will require a matching species for a Ledy swap via nickname. If species does not match, then a random Pokémon will be sent.
+- **LedyQuitIfNoMatch**: When set to true, the bot will quit Random Distribution trades if the offered Pokémon does not match a nickname or the set species.
 - **TradeCode** / **RandomCode**: If **RandomCode** is enabled, the bot will randomize Link Codes with **MinTradeCode** and **MaxTradeCode** under the Trade category. Otherwise, it uses the code specified in **TradeCode**.
 - **SynchronizeBots**: If multiple distribution bots are active, this allows them to start trades at the same time. It is recommended to have all bots block each other to avoid matching.
 - **SynchronizeDelayBarrier**: Amount of time in seconds to wait once all bots are prepared to start a trade.
