@@ -43,8 +43,8 @@ These settings grant permissions to specific roles on Discord. Roles are case-se
 ![image](https://user-images.githubusercontent.com/30205550/135013363-dd352760-fb52-4c0a-a6fb-4126a9f86fc3.png)  
 These settings grant permissions to specific users on Discord. To get a Discord user ID, you need to be in Developer Mode and right-click a user's name to "Copy ID". Comment and Name fields can be used for notes and do not affect function.  
 - **GlobalSudoList**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on **AllowGlobalSudo** to enable this.
-    - Users can be added with ``$addsudo @user`` command or manually edited into the configuration.
-    - Users can be removed with ``$removesudo @user``.
+    - Users can be added with the ``$addsudo @user`` command or manually edited into the configuration.
+    - Users can be removed with the ``$removesudo @user``.
 - **UserBlacklist**: List of Discord user IDs that cannot trade with the bot.
     - Users can also be added with the ``$blacklist @user`` or ``$blacklistid #`` commands on Discord or manually added.
     - Users can be removed with the ``$unblacklist @user`` and ``$unblacklistid #``.
