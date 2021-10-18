@@ -52,7 +52,7 @@ The recommended way to run both of these programs is to connect online with Y-Co
 Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded). If they are on the same band but it does not work, try switching both to the other band.
 
 ### 8. **Remove all cheats and game mods that can shift your RAM.**  
-This is not necessarily a connection error, but can fool users into believe they have one. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
+This is not necessarily a connection error, but can fool users into believing they have one. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
 
 # I am unable to get anything here to work.  
 - Please show the results of the above 8 steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
