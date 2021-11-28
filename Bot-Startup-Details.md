@@ -35,6 +35,14 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
 * Disable casual controls from the in-game Settings.
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive.
 
+## Mode  
+* The mode is set in the `config.json` file, and determines what game you are running the bots in.
+* You cannot mix bots from different games (e.g. both Sword and Shield can be on the same instance of the program, Sword and Brilliant Diamond cannot be on the same instance of the program).
+* To generate a `config.json` file, open the program once and close it. Edit the `Mode` for the game you want to automate:
+    - `1` for Sword and Shield
+    - `2` for Brilliant Diamond and Shining Pearl
+* If you did this correctly, the game should be displayed in the header like "(SWSH)" or "(BDSP)".
+
 ## Bot Requirements  
 In addition to the hub configuration, you must ensure the game is set up correctly. Ensure the game is in a quiet area. Certain considerations are listed on the associated Bot Wiki page. Ensure that the settings necessary for your bot have been configured properly. Double check your Player Character starting position for the bot you are trying to run.
 
