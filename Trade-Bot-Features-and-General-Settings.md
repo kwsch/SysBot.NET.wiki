@@ -1,3 +1,7 @@
+Seed Check and Surprise Trade bots only work for Pokémon Sword / Shield.
+
+The rest work on both Pokémon Sword / Shield and Pokemon Brilliant Diamond / Shining Pearl.
+
 ## Trade Bots
 The bot performs trades separated by queue. The Seed Check queue is separate from the Trade queue, and bots only process the queue they are assigned to. If the bot is assigned as FlexTrade, it will process all queues assigned by their weight.
 
