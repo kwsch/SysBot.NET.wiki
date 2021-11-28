@@ -3,6 +3,8 @@ The bot performs trades separated by queue. The Seed Check queue is separate fro
 
 The bot will private message users when it is their turn to be processed.
 
+All of these bots work for Pokémon Sword and Shield. Only Link Trade works for Pokémon Brilliant Diamond and Shining Pearl.
+
 1. **Surprise Trade**: The bot Surprise Trades PKM files from the Distribution folder.
 1. **Link Trade**: The bot link trades Pokémon from either a Showdown set or a file.
 1. **Seed Check**: The bot link trades to peek at an offered Pokémon and then calculates the raid seed for Max Raid Den RNG abuse.
@@ -24,3 +26,4 @@ If a trade is disconnected at just the wrong time, a softban can be placed on bo
 ## Trade Bot Settings
 - **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 45 seconds.
 - **MinTradeCode** / **MaxTradeCode**: The range of Link Codes the bot uses. Set them to the same value if you want to use the same Link Code every time.
+- **TradeAnimationMaxDelaySeconds**: Max amount of time in seconds to continue pressing A to wait for a trade to end before trying to exit to overworld.
