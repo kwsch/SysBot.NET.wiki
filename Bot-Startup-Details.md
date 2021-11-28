@@ -42,6 +42,7 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
     - `1` for Sword and Shield
     - `2` for Brilliant Diamond and Shining Pearl
 * If you did this correctly, the game should be displayed in the header like "(SWSH)" or "(BDSP)".
+* Adding a bot type that is not supported for the current mode will result in an error message.
 
 ## Bot Requirements  
 In addition to the hub configuration, you must ensure the game is set up correctly. Ensure the game is in a quiet area. Certain considerations are listed on the associated Bot Wiki page. Ensure that the settings necessary for your bot have been configured properly. Double check your Player Character starting position for the bot you are trying to run.
