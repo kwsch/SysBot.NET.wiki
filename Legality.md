@@ -10,7 +10,8 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
 ## Other Settings
    * **MGDBPath**: directory path for any additional Wonder Cards that should be loaded. An example of a path is ``C:\Users\Anubis\Desktop\Sysbot\mgdb`` if the directory is the ``mgdb`` directory.
       * Most Wonder Cards should be bundled with the stable PKHeX Core, but this can be used to load in any new Wonder Cards before an official release is published.
-      * New Wonder Cards can be obtained from [Project Pokémon](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Github repository](https://github.com/projectpokemon/EventsGallery) and should end in `.wc8`. A Wonder Card is NOT a pk8 file; putting pk8 files into this directory will not work.
+      * New Wonder Cards can be obtained from [Project Pokémon](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Github repository](https://github.com/projectpokemon/EventsGallery) and should end in `.wc8`.
+      * - A Wonder Card is NOT a pk8/pb8 file; putting pk8/pb8 files into this directory will not work. The file extension should be wc8/wb8.
       * Restart the program after configuring an MGDBPath.
    * **SetAllLegalRibbons**: attempts to add all legal ribbons according to PKHeX legality.
    * **SetMatchingBalls**: applies a legal Pokéball that matches the color of the Pokémon.
