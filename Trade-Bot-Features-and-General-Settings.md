@@ -20,6 +20,10 @@ You can schedule trades via Discord/Twitch. YouTube has very restricted message 
 
 For trading bots, it is recommended to use the **Flex** bot as it will handle all types of trade. For information on how to configure Flex trading, refer to [the associated wiki topic](https://github.com/kwsch/SysBot.NET/wiki/Queue-Settings).
 
+## In-Game Requirements
+* SWSH: You must have obtained access to the Y-Comm, which happens after you get your Dynamax Band.
+* BDSP: You must have access to the Y-Menu for the Union Room, which happens after you defeat the Oreburgh Gym and visit the lower level of the Pokémon Center.
+
 ## Softban Recovery  
 If a trade is disconnected at just the wrong time, a softban can be placed on both traders. This is usually a 30 minute wait before either user can trade again. SysBot.NET is able to detect and remove softbans automatically.  
 - If you are connecting with sys-botbase, you must install [**ldn_mitm**](https://github.com/spacemeowx2/ldn_mitm/releases) to allow the bot to control your Switch once the game is offline. This is unnecessary for USB-Botbase.
