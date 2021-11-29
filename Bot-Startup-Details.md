@@ -44,10 +44,10 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
 
 ## In-Game Requirements  
 Ensure the game is set up correctly:  
-* Have your character stand in the correct area for the bot you want to run. Certain considerations are listed on the associated Bot Wiki page.
+* Stand in the correct area for the bot you want to run. Certain considerations are listed on the associated Bot Wiki page.
 * If you are trying to run a trade bot, ensure that you are able to trade online and have gone through the motions once to get rid of help prompts.
 * Set your text speed to **Fast**. This is an in-game setting.
-* You should set your in-game PC to Box 1.
+* Set your in-game PC to Box 1 for anything that is receiving Pokémon or trading.
 * You should be standing in the overworld without any in-game menus open when starting the bot.
 * Disable casual controls from the in-game Settings for SWSH.
 
