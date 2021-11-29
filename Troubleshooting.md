@@ -61,10 +61,6 @@ Your bot was slow to connect to Twitch when it tried to send an Echo. This can h
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
 Use a reliable connection. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi. Windows 7 is known to have issues and not supported.
 
-## I have read all of this, but nothing is working. ##  
-Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
-- Ask any SysBot.NET questions in #sysbot-pkm-help.
-
 ## Sword/Shield Issues
 
 **RaidBot keeps crashing whenever it opens the raid.**  
@@ -75,3 +71,16 @@ Try changing your ScreenDetection to the other mode. Original mode works fine fo
 
 **Seed checking only returns an error about z3.**  
 Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
+
+
+## Brilliant Diamond/Shining Pearl Issues
+
+**My bot keeps entering the Global Union room without a code.**  
+Your text speed needs to be FAST. This is an in-game setting.
+
+**My bot doesn't open the Y menu but presses other buttons.**  
+You must have access to the Y menu first by beating the first gym and going downstairs in the Pokémon Center. This menu can only be opened while outside.
+
+## I have read all of this, but nothing is working.  
+Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
+- Ask any SysBot.NET questions in #sysbot-pkm-help.
