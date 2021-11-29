@@ -38,7 +38,7 @@ Close the program and restart it.
 Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase or USB-Botbase and restart your Switch. **Please note that if you are on the latest version of Atmosphère, you need to have [sys-botbase version 1.9](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#general-usage).**
 
 **The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
-You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST. If your Wi-Fi network is unable to handle fast keypresses, increase the timing under ``Operation > Timings > KeypressTime``.
+You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST. Text speed needs to be changed in the in-game settings. If your Wi-Fi network is unable to handle fast keypresses, increase the timing under ``Operation > Timings > KeypressTime``.
 
 **I see trainer data when I connect, and the bot starts, but it doesn't make it into Link Code entry or trade.**  
 Ensure that you have a strong connection and your text speed is set to fast.
@@ -50,7 +50,7 @@ Your bot doesn't have permission to manage messages. The bot is attempting to cl
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub. See the [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade#auto-legality-mod-alm) bot page and [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) pages for more information on ALM configuration.
 
 **How do I get my TID16/SID16?**  
-Open the pk8 file in PKHeX and hover over the Pokémon's TID. Both of these should be 5 digit numbers.
+Open the Pokémon file in PKHeX and hover over the Pokémon's TID. Both of these should be 5 digit numbers.
 
 **I put files in my Distribution directory but the bot can't find them or won't trade them.**  
 Check that 1) the files are legal, 2) they can be Surprise Traded if you're trying to Surprise Trade, 3) you are putting the files in a location where the bot has access (NOT OneDrive), 4) you do not have ads in the Pokémon's nickname or OT, 5) you have at least two unique trainer names.
@@ -59,7 +59,8 @@ Check that 1) the files are legal, 2) they can be Surprise Traded if you're tryi
 Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
 
 **I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
-Use a reliable connection. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi. Windows 7 is known to have issues and not supported.
+Use a reliable connection. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi. Windows 7 is known to have issues and is not supported.
+
 
 ## Sword/Shield Issues
 
