@@ -38,7 +38,7 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
 ## Mode  
 * The mode is set in the `config.json` file and determines what game you are running the bots in.
 * You cannot mix bots from different games (e.g. both Sword and Shield can be on the same instance of the program, Sword and Brilliant Diamond cannot be on the same instance of the program).
-* To generate a `config.json` file, open the program once and close it. Edit the `Mode` for the game you want to automate:
+* To generate a `config.json` file, open the program once and close it. The file will be in the same folder as where your SysBot.exe is. Open the file in a text editor and edit the `Mode` for the game you want to automate:
     - `1` for Sword and Shield
     - `2` for Brilliant Diamond and Shining Pearl
 * If you did this correctly, the game should be displayed in the header like "(SWSH)" or "(BDSP)".
