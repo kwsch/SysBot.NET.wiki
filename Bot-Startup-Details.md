@@ -31,7 +31,7 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
     - Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
     - **ldn_mitm** [v1.11.0](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.11.0) allows connecting to Switch without being online. It is necessary for Raid Bot, a helpful feature to counteract softbans and disconnects in tradebots, and optional otherwise. It is unnecessary if you choose to run USB-Botbase.
 * Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are also known to cause issues.
-* Set your text speed to **Fast**. The bot should set your in-game PC to Box 1 if necessary. You should not have any in-game menus open when starting the bot.
+* Set your text speed to **Fast**. You should set your in-game PC to Box 1. You should not have any in-game menus open when starting the bot.
 * Disable casual controls from the in-game Settings.
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive.
 
