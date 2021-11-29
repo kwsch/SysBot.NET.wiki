@@ -4,10 +4,12 @@ These should be adjusted if your Switch takes more time than usual to click cert
 * **ExtraTimeLoadProfile**: Add extra time in milliseconds to wait if clicking on a game requires more time for the profiles to load.
 * **ExtraTimeCheckDLC**: Add extra time in milliseconds if your game requires you to check if DLC is usable before starting.
 * **ExtraTimeLoadGame**: Add extra time in milliseconds to wait after starting the game and before pressing A to exit the title screen. Add time if your game gets stuck in the title screen. You can further extend this if you want to increase the interval between raids.
+* **ExtraTimeLoadOverworld**: [BDSP] Add extra time in milliseconds to wait after pressing A to exit the title screen. Add time if your game starts pressing commands before the black loading screen ends.
 * **ExtraTimeReturnHome**: Add extra time in milliseconds to wait after pressing HOME to minimize the game.
 * **ExtraTimeCloseGame**: Add extra time in milliseconds to wait after hitting A to close the game. Add extra time if your Switch takes longer than 5 seconds to close the game.
 * **ExtraTimeReconnectYComm**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
 * **ExtraTimeOpenCodeEntry**: Add extra time in milliseconds to wait for the code entry keypad to open during Link Trades. Add time here if you need more time for your stream's blocking image to appear as well.
+* **ExtraTimeLeaveUnionRoom**: [BDSP] Add extra time in milliseconds to wait after leaving the Union Room. Add time if your game starts pressing trade commands too early.
 
 ### Raid Bot Extra Time Settings
 * **ExtraTimeLoadRaid**: Add extra time in milliseconds to wait right after clicking the den, but before entering Link Code. Add time if your game requires more than 5 seconds to load the raid.
