@@ -49,20 +49,11 @@ Your bot doesn't have permission to manage messages. The bot is attempting to cl
 **I want to set my custom OT/TID/SID for the Pokémon created by the bot.**  
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub. See the [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade#auto-legality-mod-alm) bot page and [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) pages for more information on ALM configuration.
 
-**RaidBot keeps crashing whenever it opens the raid.**  
-This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
-
-**The bot gets stuck on the overworld with "Unexpected behavior, recover position".**  
-Try changing your ScreenDetection to the other mode. Original mode works fine for many people but can cause errors later down the line.
-
 **How do I get my TID16/SID16?**  
 Open the pk8 file in PKHeX and hover over the Pokémon's TID. Both of these should be 5 digit numbers.
 
 **I put files in my Distribution directory but the bot can't find them or won't trade them.**  
 Check that 1) the files are legal, 2) they can be Surprise Traded if you're trying to Surprise Trade, 3) you are putting the files in a location where the bot has access (NOT OneDrive), 4) you do not have ads in the Pokémon's nickname or OT, 5) you have at least two unique trainer names.
-
-**Seed checking only returns an error about z3.**  
-Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
 
 **I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch.**  
 Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
@@ -73,3 +64,14 @@ Use a reliable connection. Use USB-Botbase if you do not have a stable connectio
 ## I have read all of this, but nothing is working. ##  
 Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
 - Ask any SysBot.NET questions in #sysbot-pkm-help.
+
+## Sword/Shield Issues
+
+**RaidBot keeps crashing whenever it opens the raid.**  
+This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
+
+**The bot gets stuck on the overworld with "Unexpected behavior, recover position".**  
+Try changing your ScreenDetection to the other mode. Original mode works fine for many people but can cause errors later down the line.
+
+**Seed checking only returns an error about z3.**  
+Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
