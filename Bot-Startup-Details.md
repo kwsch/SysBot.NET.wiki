@@ -13,7 +13,7 @@ Q: _Can I use this on SXOS?_
 A: Some people have figured out how to get it to run sys-modules. We don't provide any technical support for SXOS so you have to figure it out yourself.
 
 Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_    
-A: No, this only works for Pokémon Sword and Pokémon Shield.
+A: No, this only works for SWSH and BDSP.
 
 Q: _How do I install this?_  
 A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64-bit platforms are supported.
