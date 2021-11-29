@@ -40,7 +40,7 @@ Dock your joycons and disconnect any extra controllers. It is also acceptable to
 **The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
 You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST. If your Wi-Fi network is unable to handle fast keypresses, increase the timing under ``Operation > Timings > KeypressTime``.
 
-**I see trainer data when I connect, and the bot starts, but it doesn't make it into PIN entry or trade.**  
+**I see trainer data when I connect, and the bot starts, but it doesn't make it into Link Code entry or trade.**  
 Ensure that you have a strong connection and your text speed is set to fast.
 
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
