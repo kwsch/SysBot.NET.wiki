@@ -22,7 +22,7 @@ For trading bots, it is recommended to use the **Flex** bot as it will handle al
 
 ## In-Game Requirements
 * SWSH: You must have obtained access to the Y-Comm, which happens after you get your Dynamax Band.
-* BDSP: You must have access to the Y-Menu for the Union Room, which happens after you defeat the Oreburgh Gym and visit the lower level of the Pokémon Center. This menu can only be accessed when standing outdoors. You must be in Box 1.
+* BDSP: You must have access to the Y-Menu for the Union Room, which happens after you defeat the Oreburgh Gym and visit the lower level of the Pokémon Center. This menu can only be accessed when standing outdoors. You must be in Box 1. It may help with load times to stand in a smaller map such as the Route south of Jubilife City, Twinleaf Town, or Celestic Town.
 
 ## Softban Recovery  
 If a trade is disconnected at just the wrong time, a softban can be placed on both traders. This is usually a 30 minute wait before either user can trade again. SysBot.NET is able to detect and remove softbans automatically.  
