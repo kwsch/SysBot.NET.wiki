@@ -9,8 +9,8 @@ These should be adjusted if your Switch takes more time than usual to click cert
 * **ExtraTimeOpenCodeEntry**: Add extra time in milliseconds to wait for the code entry keypad to open during Link Trades. Add time here if you need more time for your stream's blocking image to appear as well.
 
 ## BDSP Extra Time Settings  
-* **ExtraTimeLoadOverworld**: [BDSP] Add extra time in milliseconds to wait after pressing A to exit the title screen. Add time if your game starts pressing commands before the black loading screen ends.
-* **ExtraTimeLeaveUnionRoom**: [BDSP] Add extra time in milliseconds to wait after leaving the Union Room. Add time if your game starts pressing trade commands too early.
+* **ExtraTimeLoadOverworld**: Add extra time in milliseconds to wait after pressing A to exit the title screen. Add time if your game starts pressing commands before the black loading screen ends.
+* **ExtraTimeLeaveUnionRoom**: Add extra time in milliseconds to wait after leaving the Union Room. Add time if your game starts pressing trade commands too early.
 
 ## SWSH Extra Time Settings  
 * **ExtraTimeReconnectYComm**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
