@@ -3,9 +3,11 @@ Discord integration requires configuration in the Hub for it to be functional in
 ## Setup
 Create a new Discord Application and Bot for your server on Discord's [Developer Portal](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiIkvHx1NvpAhUNZc0KHZtrAtkQFjAAegQIBxAC&url=https%3A%2F%2Fdiscord.com%2Fdevelopers&usg=AOvVaw0LumgydjtyvdMHMjRiLkAM).  
 
+### Intents  
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
 - Under Privileged Gateway Intents, enable ``Presence Intent``, ``Server Members Intent``, and ``Message Content Intent`` under the same tab.
 
+### Inviting  
 To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions.  You will need at minimum:
 - Manage Messages (deletes a user's message to hide their trade code, for privacy)
 - Send Messages
