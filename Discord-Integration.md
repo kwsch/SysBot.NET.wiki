@@ -11,7 +11,7 @@ To invite the Bot to your server, you must generate an OAuth2 URL with the corre
 - Embed Links (for the neat embeds such as in ``$stats``)
 
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
-- Enable ``Privileged Gateway Intents`` and ``Server Members Intent`` under the same tab.
+- Under ``Privileged Gateway Intents``, enable ``Presence Intent``, ``Server Members Intent``, and ``Message Content Intent`` under the same tab.
 
 ## Before Starting
 Once you have added your Discord bot to your server, paste your Bot Token into the program's Hub config. Do not share the token or other people will be able to access your Discord bot account.
