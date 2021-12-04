@@ -11,6 +11,8 @@ These should be adjusted if your Switch takes more time than usual to click cert
 ## BDSP Extra Time Settings  
 * **ExtraTimeLoadOverworld**: Add extra time in milliseconds to wait after pressing A to exit the title screen. Add time if your game starts pressing commands before the black loading screen ends.
 * **ExtraTimeLeaveUnionRoom**: Add extra time in milliseconds to wait after leaving the Union Room. Add time if your game starts pressing trade commands too early.
+* **ExtraTimeOpenYMenu**: Add extra time in milliseconds to wait after opening the Y menu to start a Global Trade. Add time if your game enters Local Trade instead.
+* **ExtraTimeJoinUnionRoom**: Add extra time in milliseconds to wait after getting past the "Communicating" menu. Add time if your game misses opening the call menu.
 
 ## SWSH Extra Time Settings  
 * **ExtraTimeReconnectYComm**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
