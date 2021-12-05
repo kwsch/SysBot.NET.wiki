@@ -55,6 +55,12 @@ Open the Pokémon file in PKHeX and hover over the Pokémon's TID. Both of these
 **I put files in my Distribution directory but the bot can't find them or won't trade them.**  
 Check that 1) the files are legal, 2) they can be Surprise Traded if you're trying to Surprise Trade, 3) you are putting the files in a location where the bot has access (NOT OneDrive), 4) you do not have ads in the Pokémon's nickname or OT, 5) you have at least two unique trainer names.
 
+**Pokémon are generating with different IVs than specified.**  
+Certain games have PID/IV correlation that must be respected for legality. If you want very specific IVs, you may need to alter your set to target different games, e.g. `=Gen7=True` for Stakataka so it generates from USUM rather than SWSH where Max Lair has Xoroshiro correlation. See [this page](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F#generating) for how Auto-Legality Mod generates Pokémon.
+
+**Pokémon I request as level 50 are generating at level 100.**  
+This is intended behavior since formats that scale Pokémon to level 50 still allow Hyper-Training and moves learned after level 50. See [this page](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F#generating) for how Auto-Legality Mod generates Pokémon.
+
 **I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch.**  
 Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
 
