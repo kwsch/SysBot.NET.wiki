@@ -9,7 +9,7 @@ In prior generations, trade bots were able to perform automated trades across th
 ## Setup  
 1. Your bot must be configured as one of the trade bot types: LinkTrade, Seedcheck, Clone, Dump, or FlexTrade. Do not set your bot to "Idle" if you want it to do Distribution trades.
 1. Set the `Distribution > DistributeWhileIdle` field to `True`.
-1. Create a distribution folder and fill it with legal pk8 files. Pokémon skipped by anti-spam checks only affect Surprise Trade, not Distribution Trades.
+1. Create a distribution folder and fill it with legal Pokémon files. They should be pk8 for SWSH and pb8 for BDSP. Pokémon skipped by anti-spam checks or because they are title legendaries only affect Surprise Trade in SWSH, not Distribution Trades.
     - Name your files in the distribution folder with unique names if you want to use Ledy Functions. Make sure they aren't bad words (wordfilter).
 1. Set the path to the Distribution folder under `Operation > Folder > DistributeFolder` to specify where your files are stored.
 1. In the Distribution settings, set the `LedySpecies` the trade partner must offer in to unlock this function (default Wooloo). 
