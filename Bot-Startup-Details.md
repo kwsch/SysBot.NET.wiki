@@ -72,4 +72,4 @@ Ensure the game is set up correctly:
 
 **Note**: For clean stopping (finish current task) rather than an abrupt stopping, hold control or shift when clicking the Stop button. The bot will finish its current task, and go to the idle state. You can also right click a specific bot and choose "Idle". If you want to restart, do a regular Stop, then Start.
 
-If anything here is not behaving as expected, refer to [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting).
+If anything here is not behaving as expected, refer to [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting). Look at the Logs tab if you have errors. The program also creates text logs with more information in the `log` folder.
