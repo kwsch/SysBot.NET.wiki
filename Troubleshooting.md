@@ -1,6 +1,8 @@
 ## Information  
 This is a basic guide for common issues that users have with SysBot.NET. Please read this page before asking for help. If your issue is listed here, you will be directed to read this page; we don't want to answer questions that are already answered!
 
+Please make sure you look at the Logs tab and check the entire log (scroll up) if you have errors. The program also creates text logs in the `logs` folder. Most problems should be immediately obvious from here.
+
 ## Common Issues for SysBot.NET  
 **I do not have CFW.**  
 You are out of luck unless you are able to hack your Switch and install CFW. The rest of this guide will not be helpful to you until you solve this problem.
