@@ -1,7 +1,7 @@
 ## Information  
 This is a basic guide for common issues that users have with SysBot.NET. Please read this page before asking for help. If your issue is listed here, you will be directed to read this page; we don't want to answer questions that are already answered!
 
-Please make sure you look at the Logs tab and check the entire log (scroll up) if you have errors. The program also creates text logs in the `logs` folder. Most problems should be immediately obvious from here.  
+Please make sure you look at the Logs tab and check the entire log (scroll up) if you have errors. The program also creates text logs in the `logs` folder which can contain more information. Most problems should be immediately obvious from here.  
 
 ![image](https://user-images.githubusercontent.com/30205550/145054801-c737a40d-5f56-4a3b-862e-36c265054219.png)
 
