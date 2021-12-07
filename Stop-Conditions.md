@@ -5,6 +5,7 @@ These settings need be configured for Fossil Bot, Egg Bot, and Encounter Bot to 
 * **TargetMinIVs** / **TargetMaxIVs**: Allows you to specify minimum and maximum IVs you want the bot to search for. When defining a spread, use "x" for unchecked IVs and "/" as a separator. By default, TargetIVs is empty and the bot will not check any IVs.
 * **ShinyTarget**: Allows you to specify the type of shiny to stop on. "DisableOption" ignores the shiny status.
 * **MarkOnly**: Only stops on Pokémon with a [Mark](https://bulbapedia.bulbagarden.net/wiki/Mark) if set to "true".
+* **UnwantedMarks**: List of marks to ignore, separated by commas. Use the full name, e.g. "Uncommon Mark, Dawn Mark, Prideful Mark".
 * **CaptureVideoClip** / **ExtraTimeWaitCaptureVideo**: If enabled, the bot will hold Capture to record a 30 second video clip when it finds a target. Adjust the time in milliseconds if you want it to wait longer after a match. Beware that many encounters are detected before the Pokémon is visible on screen.
 * **MatchShinyAndIV**: If set to "true", the bot will only stop if the encounter matches the TargetIvs and ShinyTarget. Otherwise, it will stop if either of them match. This is useful if you are okay with specific IVs or any shiny with any IVs, but do not necessarily want both on the same Pokémon.
 * **MatchFoundEchoMention**: If not empty, this will be prepended to the "Result Found" notification to Echo alerts for whomever is specified. For Discord, use `<@userIDnumber>` for a mention.
