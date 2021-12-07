@@ -1,5 +1,5 @@
 ## Information  
-This is a basic guide for common issues that users have with SysBot.NET.
+This is a basic guide for common issues that users have with SysBot.NET. Please read this page before asking for help. If your issue is listed here, you will be directed to read this page; we don't want to answer questions that are already answered!
 
 ## Common Issues for SysBot.NET  
 **I do not have CFW.**  
