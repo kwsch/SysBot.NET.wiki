@@ -37,7 +37,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 ![image](https://user-images.githubusercontent.com/30205550/135014897-ff67cb29-d3e1-4ab5-a87c-8dbbd9410ad5.png)  
 These settings grant permissions to specific roles on Discord. Roles are case-sensitive and must be entered exactly. Comment and ID fields are unused.  
 - **RoleCanTrade** / **RoleCanSeedCheck** / **RoleCanClone** / **RoleCanDump** / **RoleRemoteControl**: Allow certain roles to use these bot commands. If **AllowIfEmpty** is set to `true`, then all users have that permission if no roles are specified.
-- **RoleSudo**: Gives a role admin powers over the bot. Should not be given out lightly as sudo users can cause damage by changing your bot configurations.
+- **RoleSudo**: Gives a role admin powers over the bot. Should not be given out lightly as sudo users can cause damage by changing your bot configurations. Sudo users are treated like [Favored Users](https://github.com/kwsch/SysBot.NET/wiki/Favored-Users).
 
 ### User Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135013363-dd352760-fb52-4c0a-a6fb-4126a9f86fc3.png)  
