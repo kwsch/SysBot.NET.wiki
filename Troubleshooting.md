@@ -92,6 +92,9 @@ Your text speed needs to be FAST. This is an in-game setting.
 **My bot doesn't open the Y menu but presses other buttons.**  
 You must have access to the Y menu first by beating the first gym and going downstairs in the Pokémon Center. This menu can only be opened while outside.
 
+**I get an error on startup about "Game" being out of range or it says the title is invalid.**  
+This is a mismatch between the program and game. Ensure that you are on the latest version of SysBot.NET (re-download it to be sure) and you have updated the game to the latest online version. You should be running BDSP mode for BDSP (see [Bot Startup](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode)).
+
 ## I have read all of this, but nothing is working.  
 Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
 - Ask any SysBot.NET questions in #sysbot-pkm-help.
