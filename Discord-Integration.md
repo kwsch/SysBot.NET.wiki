@@ -8,7 +8,7 @@ Under the Bot tab, make your bot private to prevent other people from inviting i
 
 ![image](https://user-images.githubusercontent.com/30205550/147606726-e187edf0-ce81-4f22-86a9-84a2b219e839.png)
 
-To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions.  You will need at minimum:
+To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions.  You will need only these permissions:
 - Manage Messages (deletes a user's message to hide their trade code, for privacy)
 - Send Messages
 - Read Message History
