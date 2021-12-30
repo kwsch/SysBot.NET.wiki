@@ -85,7 +85,7 @@ Try changing your ScreenDetection to the other mode. Original mode works fine fo
 Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
 
 **I am getting an error like ``The type initializer for 'SysBot.Base.RecordUtil`1' threw an exception.``**  
-You have somehow locked up the file in `records` for logging trades. This can be due to an unstable connection or multiple programs open. Restarting your computer should fix the issue.
+Somehow, the bot is failing to log trades to the text file in `records`. If this happens to you, submit the file for analysis. You can bypass the issue by starting over in a new folder, but ideally this can be handled for every user.
 
 ## Brilliant Diamond/Shining Pearl Issues
 
