@@ -26,3 +26,14 @@ These are bans on Nintendo online account IDs.
 These are restrictions on Random Distribution trades.
 - **EchoNintendoOnlineIDLedy**: Sets whether to include the Nintendo ID in echoes when a user abuses Ledy trades.
 - **LedyAbuseEchoMention**: If not empty, the provided string will be appended to Echo alerts to notify whomever you specify when a user abuses Ledy trades. For Discord, use `<@userIDnumber>` to mention.
+
+### Record Logging  
+A folder named `records` is generated to log each user that is encountered. Each line should have in the following order:  
+- whether a trade started/ended
+- Nintendo ID in hexadecimal
+- the In-Game Name that was encountered
+- the type of trade
+- the Discord ID that started the trade (or 0 if Distribution)
+- the number of the trade
+- the EC of the Pokémon
+
