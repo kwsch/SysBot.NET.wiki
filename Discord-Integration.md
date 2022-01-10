@@ -30,7 +30,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 ## Settings
 ### Basic Settings 
-- **CommandPrefix**: Used before all commands. Default is `$`.
+- **CommandPrefix**: Used before all commands. Default is `$`. This can be set to multiple characters, e.g. `$dp` would change commands to `$dptrade`, `$dpclone`, etc.
 - **ModuleBlacklist**: Add the names of any modules you do not want loaded. Separate multiple module names with commas. A full list is available under ``$help``.
 - **BotGameStatus**: Displays the status of the bot as the game it is playing.
 - **HelloResponse**: Customized response for ``$hi``.
