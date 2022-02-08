@@ -13,7 +13,7 @@ Q: _Can I use this on SXOS?_
 A: Some people have figured out how to get it to run sys-modules. We don't provide any technical support for SXOS so you have to figure it out yourself.
 
 Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_    
-A: No, this only works for SWSH and BDSP.
+A: No, this only works for SWSH, BDSP, and LA.
 
 Q: _How do I install this?_  
 A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64-bit platforms are supported.
@@ -38,7 +38,8 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
 * To generate a `config.json` file, open the program once and close it. The file will be in the same folder as where your `SysBot.exe` is. Open the file in a text editor and edit the `Mode` for the game you want to automate:
     - `1` for Sword and Shield
     - `2` for Brilliant Diamond and Shining Pearl
-* If you did this correctly, the game should be displayed in the header like "(SWSH)" or "(BDSP)".
+    - `3` for Legends: Arceus
+* If you did this correctly, the game should be displayed in the header like "(SWSH)", "(BDSP)", or "(LA)".
 * You cannot mix bots from different games (e.g. both Sword and Shield can be on the same instance of the program, Sword and Brilliant Diamond cannot be on the same instance of the program).
 * Adding a bot type that is not supported for the current mode will result in an error message.
 
