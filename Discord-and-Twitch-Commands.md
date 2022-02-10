@@ -46,6 +46,9 @@ The following commands are used by the bot if integration is enabled. The comman
 - `$addchannel`: A bot admin command to whitelist a channel for bot commands.
     - If no channels are whitelisted, the bot will accept commands from all channels it is in. If at least one channel is whitelisted, then it will only respect whitelisted channels.
 - `$removechannel`: A bot admin command to unwhitelist a channel for bot commands.
+- `$leave`: Instructs the bot to leave the current server.
+- `$leaveguild <guild ID>`: Instructs the bot to leave a server by guild ID.
+- `$leaveall`: Instructs the bot to leave all servers.
 - `$sudoku`: Terminates the bot process. Beware that this will not save any changes to settings.
 
 ### Bot Module
