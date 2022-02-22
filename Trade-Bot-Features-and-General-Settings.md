@@ -1,6 +1,6 @@
-SWSH supports all bot types.
-BDSP supports Link Trade and Dump.
-LA supports Link Trade, Clone, and Dump.
+SWSH supports all bot types.  
+BDSP supports Link Trade and Dump.  
+LA supports Link Trade, Clone, and Dump.  
 
 ## Trade Bots
 The bot performs trades separated by queue. The Seed Check queue is separate from the Trade queue, and bots only process the queue they are assigned to. If the bot is assigned as FlexTrade, it will process all queues assigned by their weight.
