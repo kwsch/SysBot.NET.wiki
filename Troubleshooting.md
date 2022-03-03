@@ -15,6 +15,9 @@ Many issues people have are already fixed on more recent builds. The most recent
 **Nothing happens when I try to open SysBot.exe.**  
 This is usually a problem with mismatched DLLs or a bad config.json. Remove your extra `PKHeX.Core.dll` and `PKHeX.Core.Automod.dll` files; you should only be using these if you are willing to risk problems with development builds. You may have to delete config.json and redo your settings if your problem is not with DLLs.
 
+**The game recently updated and now the program no longer works.**  
+Updates frequently require changes to the program. Wait for an update that fixes compatibility and then download the new version of the program from the usual place.
+
 **I am having an error about "Field not found" or "Method not found" every time I try to trade.**  
 Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory; these should only be added if you want to risk unstable development builds. SysBot.exe already contains stable versions of these DLLs.
 
