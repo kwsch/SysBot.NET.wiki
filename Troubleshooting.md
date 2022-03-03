@@ -26,6 +26,7 @@ Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX
 
 **I am seeing empty, garbage, or incorrect trainer data and trainer ID when I connect to SysBot.NET.**  
 **I am seeing language "Hacked" when I connect to SysBot.NET.**  
+**I am getting the error "Trainer data is not valid" when I start my bots**  
 When you first connect, the bot should display your trainer name and 6-digit trainer ID and then check your text speed and language. If you do not see this, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting up the game to see if these are the problem. Once you have made those changes, reboot your Switch and try again. If you still cannot fix the problem after removing the known offenders, you may need to delete everything except the Nintendo folder and reinstall CFW.
 
 **I instantly get a crash every time I try to connect or start a bot.  
