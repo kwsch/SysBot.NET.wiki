@@ -58,7 +58,13 @@ This should be in config. Alternatively, you can create a directory with pkm fil
 Open the Pokémon file in PKHeX and hover over the Pokémon's TID. Both of these should be 5 digit numbers.
 
 **I put files in my Distribution directory but the bot can't find them or won't trade them.**  
-Check that 1) the files are legal, 2) they can be Surprise Traded if you're trying to Surprise Trade, 3) you are putting the files in a location where the bot has access (NOT OneDrive), 4) you do not have ads in the Pokémon's nickname or OT, 5) you have at least two unique trainer names, 6) you have either restarted the program or used `$poolreload` after adding new files.
+Read the logs for errors (scroll all the way to the top). Check that:  
+1) the files are legal,
+2) they can be Surprise Traded if you're trying to Surprise Trade,
+3) you are putting the files in a location where the bot has access (NOT OneDrive),
+4) you do not have ads in the Pokémon's nickname or OT,
+5) you have at least two unique trainer names,
+6) you have either restarted the program or used `$poolreload` after adding new files.
 
 **Pokémon are generating with different IVs than specified.**  
 Certain games have PID/IV correlation that must be respected for legality. If you want very specific IVs, you may need to alter your set to target different games, e.g. `=Gen7=True` for Stakataka so it generates from USUM rather than SWSH where Max Lair has Xoroshiro correlation. See [this page](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F#generating) for how Auto-Legality Mod generates Pokémon.
