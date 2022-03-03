@@ -69,8 +69,8 @@ This is intended behavior since formats that scale Pokémon to level 50 still al
 **I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch.**  
 Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
 
-**I am using a hotspot/hotel Wi-Fi/Windows 7 and the bot quits working midway through a routine.**  
-Use a reliable connection. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi. Windows 7 is known to have issues and is not supported.
+**The bot quits working midway through a routine randomly, but works other times.**  
+Random changes in the routine are usually due to bad Wi-Fi connection to your router. This is not to be confused with your internet connection; you can have very fast internet but weak Wi-Fi locally in your home. Move the Switch closer to your router. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi.
 
 
 ## Sword/Shield Issues
