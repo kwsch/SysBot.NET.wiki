@@ -46,7 +46,7 @@ Both programs should have 6000 as a default. This should not be changed.
 This is a catch-all for fixing numerous issues, such as improper sys-botbase installation or occasional network hiccups after the programs have been working fine.
 
 ### 6. **SWSH: Ensure that you are online in-game or have native LAN enabled.**
-The recommended way to run both of these programs is to connect online with Y-Comm. If you do not have NSO, you may go into the Settings and hold L + R + Left Stick (press) to enable native LAN. You can also install ldn_mitm to allow for a connection at any time, but keep in mind that this submodule frequently has errors due to being out-of-date.
+The recommended way to run both of these programs is to connect online with Y-Comm. If you do not have NSO, you may go into the Settings and hold L + R + Left Stick (press) to enable native LAN for offline bots. You can also install ldn_mitm to allow for a connection at any time, but keep in mind that this submodule frequently has errors due to being out-of-date.
 
 ### 7. **Check if your router is dual-banded.**  
 Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded). If they are on the same band but it does not work, try switching both to the other band.
