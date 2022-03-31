@@ -10,3 +10,4 @@ Dumped PK8 files and legality results will be sent to the user in private DMs.
 ## Settings
 - **MaxDumpsPerTrade**: Max number of Pokémon the bot scans before disconnecting.
 - **MaxDumpTradeTime**: Max number of seconds the bot waits for Pokémon before disconnecting.
+- **DumpTradeLegalityCheck**: Configures whether to output legality check information to the user when returning PKM files.
