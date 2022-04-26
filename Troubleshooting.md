@@ -59,7 +59,7 @@ Your bot doesn't have permission to manage messages. The bot is attempting to cl
 **I want to set my custom OT/TID/SID for the Pokémon created by the bot.**  
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub. See the [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade#auto-legality-mod-alm) bot page and [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) pages for more information on ALM configuration.
 
-**How do I get my TID16/SID16?**  
+**I don't know how to get my TID16/SID16.**  
 Open the Pokémon file in PKHeX and hover over the Pokémon's TID. Both of these should be 5 digit numbers.
 
 **I put files in my Distribution directory but the bot can't find them or won't trade them.**  
@@ -81,8 +81,8 @@ This is intended behavior since formats that scale Pokémon to level 50 still al
 Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
 
 **The bot quits working midway through a routine randomly, but works other times.**  
+**My connection keeps dropping even though I have very fast/strong internet!!**  
 Random changes in the routine are usually due to bad Wi-Fi connection to your router. This is not to be confused with your internet connection; you can have very fast internet but weak Wi-Fi locally in your home. Move the Switch closer to your router. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi.
-
 
 ## Sword/Shield Issues
 
