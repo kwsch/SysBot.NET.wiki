@@ -30,7 +30,7 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
        - **USB-Botbase**: If you are unable to maintain a stable Wi-Fi connection, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
     - Latest version of [**Atmosphère**](https://github.com/Atmosphere-NX/Atmosphere/releases) and [**Hekate**](https://github.com/CTCaer/hekate/releases) are recommended. Follow their installation instructions.
     - SWSH only: [**ldn_mitm**](https://github.com/spacemeowx2/ldn_mitm/releases/latest) allows connecting to SWSH without being online. It is necessary for Raid Bot, a helpful feature to counteract softbans and disconnects in tradebots, and optional otherwise. It is unnecessary if you choose to run USB-Botbase.
-* Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are also known to cause issues.
+* Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are known to cause issues. Many layeredfs mods fall into this category.
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive.
 
 ## Mode  
