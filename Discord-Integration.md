@@ -36,6 +36,8 @@ Configure the bot's settings on your server. If you only want it in a few specif
 - **HelloResponse**: Customized response for ``$hi``.
 - **ReturnPKMs**: If enabled, the bot will send users a PK8 in PMs when they interact with the trade bot functions.
 - **BotColorStatusTradeOnly**: If enabled, the bot's presence status on Discord will only be based on Trade-type bots.
+- **ConvertPKMToShowdownSet**: Toggles whether to reply with a Showdown Set whenever a PKM file is uploaded without a command.
+- **ConvertPKMReplyAnyChannel**: Toggles whether to reply with a Showdown Set in any channel the bot can see, not just whitelisted ones.
 - **ReplyCannotUseCommandInChannel**: If enabled, the bot will tell users when they cannot use a command. Otherwise, it will ignore them.
 - **AsyncCommands**: Toggle to handle commands asynchronously or synchronously. Can be left alone.
 
