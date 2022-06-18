@@ -54,6 +54,8 @@ Both your Switch and computer need to be on the same band. Look up how to check 
 ### 8. **Remove all cheats and game mods that can shift your RAM.**  
 This is not necessarily a connection error, but can fool users into believing they have one. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
 
+If you're unsure what sys-modules you have running, remove everything from `contents` except for `430000000000000B` (sys-botbase) and `4200000000000010` (ldn_mitm, SWSH only) and try again.
+
 # I am unable to get anything here to work.  
 - Please show the results of the above 8 steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
 - If the problem is that your Wi-fi connection is unstable, consider [USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
