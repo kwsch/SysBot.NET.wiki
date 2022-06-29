@@ -53,17 +53,17 @@ Ensure the game is set up correctly:
 * Disable casual controls from the in-game Settings for SWSH.
 
 ## GUI Usage
-1. Launch the executable (.exe). You will see a program pop up. This example has already had some bots added but not started:  
+1. Launch the executable (.exe). You will see a program pop up. The game should be in the header. This example has already had some SWSH bots added but not started:  
 
    ![Main Screen](https://user-images.githubusercontent.com/30205550/134948552-ed5c0512-adba-4aa0-bf07-efd65a4a0047.png)
 
 1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always change the settings to different folders from default.
-1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure.  
+1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure. This example is configured for LA mode.  
 
-   ![Config](https://user-images.githubusercontent.com/30205550/134948390-a66294b7-8261-4168-8c9b-8c1f2a9ee65f.png)
+   ![Config](https://user-images.githubusercontent.com/30205550/176556605-65ff0021-5d8a-4573-aa1a-3e3e804d5fd7.png)
 
 1. Add the IP/Port of the console for each bot. The port should always be **6000** for sys-botbase and varies for USB-botbase.
-1. Click **Start** when ready. You should see trainer data appear and the lamp should turn green.
+1. Click **Start** when ready. You should see trainer data appear and the lamp should turn green. If the lamp does not stay green, read the "Logs" at the top to see what errors occurred.  
 
    ![Running](https://user-images.githubusercontent.com/30205550/134948662-cf258f2b-2325-4fb4-a500-fdd7afc97ec8.png)
 
