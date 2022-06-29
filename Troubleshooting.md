@@ -89,9 +89,6 @@ Random changes in the routine are usually due to bad Wi-Fi connection to your ro
 **RaidBot keeps crashing whenever it opens the raid.**  
 This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
 
-**The bot gets stuck on the overworld with "Unexpected behavior, recover position".**  
-Try changing your ScreenDetection to the other mode. Original mode works fine for many people but can cause errors later down the line.
-
 **Seed checking only returns an error about z3.**  
 Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
 
