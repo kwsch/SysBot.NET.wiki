@@ -27,4 +27,4 @@ In prior generations, trade bots were able to perform automated trades across th
 - **SynchronizeBots**: If multiple distribution bots are active, this allows them to start trades at the same time. It is recommended to have all bots block each other to avoid matching.
 - **SynchronizeDelayBarrier**: Amount of time in seconds to wait once all bots are prepared to start a trade.
 - **SynchronizeTimeout**: Amount of time in seconds to wait before all bots are released, even if not all bots are ready.
-- **RemainInUnionRoomBDSP**: BDSP only. If true, instructs the bot to remain in the same Union Room to start new trades.
+- **RemainInUnionRoomBDSP**: BDSP only. If `true`, instructs the bot to remain in the same Union Room to start new trades.
