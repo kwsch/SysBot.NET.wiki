@@ -56,8 +56,9 @@ These settings grant permissions to specific users on Discord. To get a Discord 
 - **UserBlacklist**: List of Discord user IDs that cannot trade with the bot.
     - Users can also be added with the ``$blacklist @user`` or ``$blacklistid #`` commands on Discord or manually added.
     - Users can be removed with the ``$unblacklist @user`` and ``$unblacklistid #``.
+    - A list of Discord users can be viewed with ``$blacklistsummary``.
 - **Trade > BannedIDs**: List of Nintendo IDs that cannot trade with the bot. This does not use the Discord user ID.
-    - Refer to the [Trade Abuse](https://github.com/kwsch/SysBot.NET/wiki/Trade-Bot-Features-and-General-Settings#trade-abuse-settings) section for more details.
+    - Refer to the [Trade Abuse](https://github.com/kwsch/SysBot.NET/wiki/Trade-Abuse-Monitoring) section for more details.
 
 ### Channel Settings  
 ![image](https://user-images.githubusercontent.com/30205550/135015162-0ab09efc-06fd-4eb9-88e1-0a3ab9bcd621.png)  
