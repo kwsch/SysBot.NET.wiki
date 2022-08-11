@@ -21,4 +21,4 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
    * **AllowTrainerDataOverride**: Allows usage of the `OT:`, `TID:`, `SID:`, and `OTGender` fields.
    * **AllowBatchCommands**: Enables use of Batch Editor commands for further customization.
    * **Timeout**: Maximum time in seconds to spend generating from a Showdown set before canceling. This prevents difficult sets from freezing the bot. Default time is 15 seconds.
-   * **ResetHOMETracker**: zeroes out the HOME tracker for traded and cloned Pokémon.
+   * **ResetHOMETracker**: zeroes out the [HOME tracker](https://projectpokemon.org/home/forums/topic/56296-read-home-tracker-value/) for traded and cloned Pokémon.
