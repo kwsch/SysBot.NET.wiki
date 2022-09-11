@@ -1,6 +1,7 @@
 ## Configuration
 * Under the Hub tab, set the **EncounteringType** you want to run.
 * Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Stop-Conditions) to tell the bot what kind of Pokémon to target.
+* These programs were intended for undocked Switches. If encounters are sluggish, run the program while undocked.
 
 ## In-Game Setup
 1. For any bot that engages in battle, ensure the following for maximum efficiency:
