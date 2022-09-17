@@ -30,7 +30,7 @@ You do not have a libusb filter installed (Step 3). Open the libusb filter wizar
 ![image](https://user-images.githubusercontent.com/30205550/190838481-119443e4-f401-4813-86d2-6291a463eae0.png)
 
 1. **Driver is showing as "WinUSB".**  
-You haven't installed the libusbK driver (Step 7). Make sure you are using USB-Botbase, then boot into sysNAND with Atmosphere. Connect a USB cable and wait until the right JoyCon flashes blue. Install the driver.
+You haven't installed the libusbK driver (Step 6-7). Make sure you are using USB-Botbase, then boot into sysNAND with Atmosphere. Connect a USB cable and wait until the right JoyCon flashes blue. Install the driver.
 
 1. **USB ID is showing 2000 instead of 3000.**  
 You installed the libusbK driver without USB-Botbase initialized or you are using sys-botbase. Remove libusb filters, revert to the WinUSB driver, reboot your Switch, then go back to Step 3.  
