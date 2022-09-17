@@ -1,5 +1,8 @@
 USB-Botbase can be used instead of sys-botbase if you are having trouble maintaining a stable Wi-Fi connection. Keep in mind that Wi-Fi can be unstable even if your internet speed is excellent.
 
+## Important  
+You must follow every step in **EXACTLY THE RIGHT ORDER**. Do not skip any steps or hop around. If you go out of order, uninstall what you have installed and start over.
+
 ## Setup  
 To use USB-Botbase:
 
@@ -17,4 +20,27 @@ To use USB-Botbase:
 
 Note: If you are only using USB-Botbase instead of sys-botbase, it is recommended to remove ldn_mitm. This sys-module is unnecessary since it is for Wi-Fi communications.
 
-If you are having connection errors, it may be necessary to disconnect the USB cable from your Switch, reboot your Switch entirely, and then reconnect the cable.
+## Troubleshooting  
+If you are having an issue, chances are you did not follow every step in the correct order.
+
+Start with opening Zadig and looking at what it shows.
+
+1. **There's no funnel icon underneath the green arrow.**  
+You do not have a libusb filter installed (Step 3). Open the libusb filter wizard and install it.  
+![image](https://user-images.githubusercontent.com/30205550/190838481-119443e4-f401-4813-86d2-6291a463eae0.png)
+
+1. **Driver is showing as "WinUSB".**  
+You haven't installed the libusbK driver (Step 7). Make sure you are using USB-Botbase, then boot into sysNAND with Atmosphere. Connect a USB cable and wait until the right JoyCon flashes blue. Install the driver.
+
+1. **USB ID is showing 2000 instead of 3000.**  
+You installed the libusbK driver without USB-Botbase initialized or you are using sys-botbase. Remove libusb filters, revert to the WinUSB driver, reboot your Switch, then go back to Step 3.  
+![image](https://user-images.githubusercontent.com/30205550/190838307-287ae9e6-fee7-45d5-9cd5-6047d8718c86.png)
+
+1. **My Switch keeps discharging.**  
+Due to how USB works, you need a USB data port capable of supplying 1.5A over 5V (7.5W). In other words, your computer either needs to have a native USB-C port, or you need to use a powered USB hub.
+
+1. **My Switch does not appear in Device Manager.**  
+Make sure your Switch is powered on, not asleep, and that you're using a compatible USB-A to USB-C, or a USB-C to USB-C cable. 
+
+No, it will not work with the Nintendo Switch dock.  
+No, various USB-A to USB-C adapters will not work. Native ports and compatible powered hubs only.  
