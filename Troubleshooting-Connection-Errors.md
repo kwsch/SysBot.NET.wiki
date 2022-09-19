@@ -1,5 +1,5 @@
 # Connection Errors  
-This page is specifically for troubleshooting connection problems with **sys-botbase** and SysBot.NET / LiveHeX. USB-botbase errors should refer to [this page](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
+This page is specifically for troubleshooting connection problems with **sys-botbase** and SysBot.NET / LiveHeX. USB-Botbase errors should refer to [this page](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
 
 ### SysBot.NET  
 - I instantly get a crash every time I try to connect or start a bot.  
@@ -28,7 +28,7 @@ This is a quick way to check if your computer is able to communicate with your S
 Look in your SD card at the `atmosphere/contents/430000000000000B` directory.  
     ![image](https://user-images.githubusercontent.com/30205550/125879551-974decdd-1670-4827-b5ae-6d77ab3ff0d1.png)  
     ![image](https://user-images.githubusercontent.com/30205550/125879574-afff72ae-0046-42de-b7fc-4cb47f09e4e7.png)  
-     If you do not see this, ensure that you have installed the latest [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) or [USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) correctly. You should download the `zip` file and extract everything inside it to the root of your SD card (where you see `atmosphere`, `bootloader`, and `Nintendo` folders). **Make sure you restart your Switch afterwards. Your HOME button should blink blue if your right joycon is docked.**  
+     If you do not see this, ensure that you have installed the latest [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) or [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) correctly. You should download the `zip` file and extract everything inside it to the root of your SD card (where you see `atmosphere`, `bootloader`, and `Nintendo` folders). **Make sure you restart your Switch afterwards. Your HOME button should blink blue if your right joycon is docked.**  
 
 ### 3. **Check that your IP is correct.**  
 Open the Homebrew Menu and press the Y button.  
@@ -58,5 +58,5 @@ If you're unsure what sys-modules you have running, remove everything from `cont
 
 # I am unable to get anything here to work.  
 - Please show the results of the above 8 steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
-- If the problem is that your Wi-fi connection is unstable, consider [USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
+- If the problem is that your Wi-fi connection is unstable, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 
