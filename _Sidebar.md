@@ -33,4 +33,4 @@
    * [Favored Users](https://github.com/kwsch/SysBot.NET/wiki/Favored-Users)
 1. [Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting)
    * [Connection Errors - sys-botbase](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors)
-   * [Connection Errors - USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection#troubleshooting)
+   * [Connection Errors - USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection#troubleshooting)
