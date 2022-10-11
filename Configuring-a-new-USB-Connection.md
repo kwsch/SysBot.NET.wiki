@@ -13,7 +13,7 @@ To use USB-Botbase:
     ![image](https://user-images.githubusercontent.com/30205550/125879551-974decdd-1670-4827-b5ae-6d77ab3ff0d1.png)  
     ![image](https://user-images.githubusercontent.com/30205550/125879574-afff72ae-0046-42de-b7fc-4cb47f09e4e7.png)  
 1. Reboot to payload, boot back into Atmosphere.
-1. Connect your Switch via a USB cable to your computer. Wait until the right JoyCon flashes blue to indicate USB-Botbase has initialized.
+1. Connect your Switch via a USB cable to your computer. Wait until the right JoyCon flashes blue to indicate USB-Botbase has initialized. (If it does not blink blue, you haven't installed USB-Botbase correctly. Try step 4 again.)
 1. Open Zadig, click on "Options" -> "List all devices".
 1. Select "Nintendo Switch", choose libusbK, click "Replace/Reinstall". Your driver should now be libusbK instead of WinUSB.
 1. Open the libusb filter wizard, click "Install a device filter", select your Nintendo Switch.
