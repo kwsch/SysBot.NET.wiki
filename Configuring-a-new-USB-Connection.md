@@ -12,7 +12,8 @@ To use USB-Botbase:
 1. Copy the contents of the extracted `usb-botbase.7z` file to the root of your SD card. The `atmosphere` folder should be copied to where you see an existing `atmosphere` folder in root. Look in your SD card at the `atmosphere/contents/430000000000000B` directory to check that you did it correctly.  
     ![image](https://user-images.githubusercontent.com/30205550/125879551-974decdd-1670-4827-b5ae-6d77ab3ff0d1.png)  
     ![image](https://user-images.githubusercontent.com/30205550/125879574-afff72ae-0046-42de-b7fc-4cb47f09e4e7.png)  
-1. Reboot to payload, boot back into Atmosphere, then connect your Switch via a USB cable to your computer.
+1. Reboot to payload, boot back into Atmosphere.
+1. Connect your Switch via a USB cable to your computer.
 1. Open Zadig, click on "Options" -> "List all devices".
 1. Select "Nintendo Switch", choose libusbK, click "Replace/Reinstall". Your driver should now be libusbK instead of WinUSB.
 1. Open the libusb filter wizard, click "Install a device filter", select your Nintendo Switch.
