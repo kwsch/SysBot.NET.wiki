@@ -18,6 +18,8 @@ In prior generations, trade bots were able to perform automated trades across th
 1. For each cycle, the bot will pick a Pokémon from the pool and attempt to trade it on the provided link codes. It will go in order the first round, then after every Pokémon has been attempted once, it will shuffle the order if the `Shuffled` setting is toggled.
     - If the trade partner shows a Pokémon with a nickname matching one of your magic filenames, the bot will swap and trade that Pokémon instead!
 
+** If you add new PKM files to the distribution folder, you must use `$poolreload` or restart the program to have it load them in again!**
+
 ## Settings
 - **DistributeWhileIdle**: Toggles idle distribution on or off.
 - **Shuffled**: The bot will trade all Pokémon in the Distribution folder in order the first pass and then shuffle the order when it starts over each time.
