@@ -111,6 +111,9 @@ This is a mismatch between the program and game. Ensure that you are on the late
 **My bot keeps ending up in Union Circle or Raids.**  
 Make sure you are on the latest release. Do not put your character in a town. Stand on the beach where you fight Nemona or out at sea where you do not have a lot of surrounding objects. If you do not want to move your character, you can increase `Timings > ExtraTimeLoadPortal`, which will make each trade loop slower but should give you more time to load the Poké Portal to avoid a desync.
 
+**My Switch keeps falling asleep even though I have AntiIdle on.**  
+AntiIdle does not work for SV, because pressing B to keep the Switch awake exits the Poké Portal. You need to [disable Sleep Mode](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22353/~/how-to-change-the-sleep-mode-settings) in your Switch settings.
+
 ## I have read all of this, but nothing is working.  
 Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
 - Ask any SysBot.NET questions in #sysbot-pkm-help.
