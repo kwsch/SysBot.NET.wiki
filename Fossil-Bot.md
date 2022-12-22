@@ -1,3 +1,5 @@
+**This bot functions in Sword/Shield only.**
+
 ## Configuration
 * Under the hub tab/config of SysBot.NET, set the fossil species that you want the bot to revive. 
 * Inject fossils is disabled by default, but allows the bot to restore your inventory to the state it was in when the bot was first started. This results in the bot always having access to fossils whenever it runs low. If this option is disabled, the bot will stop running once all fossil pieces are exhausted.
