@@ -106,6 +106,11 @@ You must have access to the Y menu first by beating the first gym and going down
 **I get an error on startup about "Game" being out of range or it says the title is invalid.**  
 This is a mismatch between the program and game. Ensure that you are on the latest version of SysBot.NET (re-download it to be sure) and you have updated the game to the latest online version. You should be running BDSP mode for BDSP (see [Bot Startup](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode)).
 
+## Scarlet/Violet Issues
+
+**My bot keeps ending up in Union Circle or Raids.**  
+Make sure you are on the latest release. Do not put your character in a town. Stand on the beach where you fight Nemona or out at sea where you do not have a lot of surrounding objects.
+
 ## I have read all of this, but nothing is working.  
 Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
 - Ask any SysBot.NET questions in #sysbot-pkm-help.
