@@ -24,6 +24,7 @@ A: Download the latest commit ([link to download page](https://projectpokemon.or
 For best use of SysBot.NET, we recommend a clean installation of Atmosphère on your SD card with as few extras as needed.
 * Dock your joycons and disable all extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. If your router is dual banded, make sure your PC and console are on the same band. You should have a reliable Wi-Fi and internet connection as timing is important for these bots.
+* Disable Sleep Mode for your console. Official instructions [here](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22353/~/how-to-change-the-sleep-mode-settings). Some games permit the use of the `AntiIdle` toggle which presses `B` periodically.
 * Current requirements for Atmosphère, sys-botbase, and ldn_mitm:
     - **sys-botbase** or **USB-Botbase** is required for SysBot.NET to communicate with the Switch.
        - **sys-botbase**: Download ``sys-botbase.zip`` version 2.2 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v2.2) and extract the contents to the root of your SD card. This connects on port 6000. Reboot your Switch afterwards.
