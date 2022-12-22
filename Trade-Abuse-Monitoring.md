@@ -1,6 +1,6 @@
 These settings can be used to mitigate trade abuses such as bypassing trade cooldown and using multiple accounts to queue. It is also possible to disallow users from using the bot by Nintendo ID. The bot will use Echo channels to alert when trade abuse is detected and any action is taken. Mentions can be added to call for further action on the user.
 
-This is fully implemented for SWSH trade bots. LA and BDSP trade bots are only able to leave the trade when a banned user is detected.
+This is fully implemented for SWSH trade bots. LA, BDSP, and SV trade bots are only able to leave the trade when a banned user is detected.
 
 ### Trade Cooldown  
 This is a limit on how often a user may trade with the bot.
