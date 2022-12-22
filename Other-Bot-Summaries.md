@@ -1,6 +1,6 @@
 These bots are only for Pokémon Sword and Shield.
 
-## Simple
+## Summary
 1. **Idle**: The bot will not do anything. Used to test connection.
 1. **Egg**: The bot will repeatedly gather eggs, and dump their details. Can stop if a shiny is found.
 1. **Fossil**: The bot will repeatedly gather fossils and dump their details. Can stop if a shiny is found.
