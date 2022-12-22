@@ -24,12 +24,14 @@ For trading bots, it is recommended to use the **Flex** bot as it will handle al
 * SWSH: You must have obtained access to the Y-Comm, which happens after you get your Dynamax Band.
 * BDSP: You must have access to the Y-Menu for the Union Room, which happens after you defeat the Oreburgh Gym and visit the lower level of the Pokémon Center. This menu can only be accessed when standing outdoors. You must be in Box 1. It may help with load times to stand in a smaller map such as the Route south of Jubilife City, Twinleaf Town, or Celestic Town.
 * LA: You must be standing in front of Simona (outside the Training Grounds) and able to talk to her. If you have not reached postgame, Dialga/Palkia with your save file's trainer information cannot be traded out.
+* SV: You should be standing on the overworld. To minimize menu load times, it is best to surf as far out into the ocean as possible and then point your character towards the edge of the map. Save once you are there.
 * Ensure that you are able to trade online and have gone through the motions once to get rid of help prompts.
 
 ## Softban Recovery  
-If a trade is disconnected at just the wrong time, a softban can be placed on both traders. This is usually a 30 minute wait before either user can trade again. SysBot.NET is able to detect and remove softbans automatically.  
-- If you are connecting with sys-botbase, you must install [**ldn_mitm**](https://github.com/spacemeowx2/ldn_mitm/releases) to allow the bot to control your Switch once the game is offline. This is unnecessary for USB-Botbase.
+If a trade is disconnected at just the wrong time, a softban can be placed on both traders. This is usually a 30 minute wait before either user can trade again. SysBot.NET is able to detect and remove softbans automatically in all games except for Scarlet/Violet.  
+- If you are connecting with sys-botbase and running SWSH, you must install [**ldn_mitm**](https://github.com/spacemeowx2/ldn_mitm/releases) to allow the bot to control your Switch once the game is offline. This is unnecessary for USB-Botbase or any other game.
 - If you are having trouble getting back into the game (e.g. getting stuck in DLC menu or title screen), make sure you adjust your [Extra Time Settings](https://github.com/kwsch/SysBot.NET/wiki/Extra-Time-Settings). Reset game settings can be verified using Raid Bot.
+- Scarlet/Violet softbans are server-sided, so the only options are to wait 30 minutes or load another save file.
 
 ## Trade Bot Settings
 - **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 45 seconds.
