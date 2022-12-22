@@ -6,7 +6,7 @@ Create a new Discord Application and Bot for your server on Discord's [Developer
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
 - Under Privileged Gateway Intents, enable ``Presence Intent``, ``Server Members Intent``, and ``Message Content Intent`` under the same tab.
 
-![image](https://user-images.githubusercontent.com/30205550/147606726-e187edf0-ce81-4f22-86a9-84a2b219e839.png)
+![image](https://user-images.githubusercontent.com/30205550/209041655-dd5ad0a7-ae4a-4a57-bdc3-b60a90551534.png)
 
 To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions.  You will need only these permissions:
 - Manage Messages (deletes a user's message to hide their trade code, for privacy)
@@ -15,7 +15,7 @@ To invite the Bot to your server, you must generate an OAuth2 URL with the corre
 - Attach Files (if ``convert`` is used to create a PKM file)
 - Embed Links (for the neat embeds such as in ``$stats``)
 
-![image](https://user-images.githubusercontent.com/30205550/147606692-7304200f-4d05-4dc3-9121-5915b7b83cef.png)
+![image](https://user-images.githubusercontent.com/30205550/209041792-da11160d-1ff2-49c0-8041-9672a2b976e1.png)
 
 Use the generated URL at the bottom to invite your bot to a server.
 
