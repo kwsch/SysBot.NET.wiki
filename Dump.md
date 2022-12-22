@@ -5,7 +5,9 @@ This bot behaves similar to the Link Trade bot, scheduling a trading session wit
 * The trading partner will have a couple of seconds to change what they offer, allowing the bot to dump multiple files.
 * When the limit of time/count expires, the bot will leave the trade.
 
-Dumped PK8 files and legality results will be sent to the user in private DMs.
+Dumped PKM files and legality results will be sent to the user in private DMs.
+
+The program will also notify for shiny Pokémon Eggs for users who want to check eggs without hatching them.
 
 ## Settings
 - **MaxDumpsPerTrade**: Max number of Pokémon the bot scans before disconnecting.
