@@ -1,4 +1,4 @@
-Get a bot token from Twitch, fill out the twitch configuration fields, then start. You will need to define:
+Get a Twitch Access Token for bots from Twitch, and fill out the Twitch configuration fields. You will need to define:
 
 1. **Channel**: The username that owns the channel you will be streaming on; this is to tell your bot which channel to join and interact with.
 1. **Username**: The username of the bot account that will be interacting with your channel.
@@ -7,6 +7,8 @@ Get a bot token from Twitch, fill out the twitch configuration fields, then star
     - `chat:read`
     - `whispers:edit`
     - `whispers:read`
+
+Close the program and open it again after adding this information.
 
 **WARNING: Do not run the bot with credentials that are your own user (streaming) account.**
 * Twitch will warn you and suspend your main account if you are found to be self-botting. 
