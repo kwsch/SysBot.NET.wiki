@@ -39,7 +39,8 @@ For best use of SysBot.NET, we recommend a clean installation of Atmosphère on 
     - `1` for Sword and Shield
     - `2` for Brilliant Diamond and Shining Pearl
     - `3` for Legends: Arceus
-* If you did this correctly, the game should be displayed in the header like "(SWSH)", "(BDSP)", or "(LA)".
+    - `4` for Scarlet and Violet
+* If you did this correctly, the game should be displayed in the header like "(SWSH)", "(BDSP)", "(LA)", or "(SV)".
 * You cannot mix bots from different games (e.g. both Sword and Shield can be on the same instance of the program, Sword and Brilliant Diamond cannot be on the same instance of the program).
 * Adding a bot type that is not supported for the current mode will result in an error message.
 
