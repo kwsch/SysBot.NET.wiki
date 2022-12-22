@@ -15,7 +15,11 @@ These should be adjusted if your Switch takes more time than usual to click cert
 * **ExtraTimeJoinUnionRoom**: Add extra time in milliseconds to wait after getting past the "Communicating" menu. Add time if your game misses opening the call menu.
 
 ## SWSH Extra Time Settings  
-* **ExtraTimeReconnectYComm**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
+* **ExtraTimeConnectOnline**: Add extra time in milliseconds to wait right after clicking ``+`` to reconnect to Y-Comm.
+
+## SV Extra Time Settings  
+* **ExtraTimeConnectOnline**: Add extra time in milliseconds to wait right after clicking ``L`` to connect online.
+* **ExtraTimeLoadPorta**: Add extra time in milliseconds to wait right after entering the Poké Portal. Add more time if your bot does not make it down to the Link Trade button.
 
 ### Raid Bot Extra Time Settings
 * **ExtraTimeLoadRaid**: Add extra time in milliseconds to wait right after clicking the den, but before entering Link Code. Add time if your game requires more than 5 seconds to load the raid.
