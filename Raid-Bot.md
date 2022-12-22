@@ -1,4 +1,6 @@
-This bot hosts raids and restarts the game once the raid is starting. It can be configured to add and delete friends in between raids.
+**This bot functions in Sword/Shield only.**
+
+It hosts raids and restarts the game once the raid is starting. It can be configured to add and delete friends in between raids.
 
 ## Configuration
 * You must have ldn_mitm sysmodule installed to maintain bot connection to the Switch through restart. See [Bot Startup](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details) for the required version.
