@@ -11,7 +11,7 @@
    * [Distribution](https://github.com/kwsch/SysBot.NET/wiki/Distribution)
    * [Trade Abuse Monitoring](https://github.com/kwsch/SysBot.NET/wiki/Trade-Abuse-Monitoring)
 1. [Other Bot Summaries](https://github.com/kwsch/SysBot.NET/wiki/Other-Bot-Summaries)
-   * [Egg](https://github.com/kwsch/SysBot.NET/wiki/Egg-Finder)
+   * [Egg (SWSH)](https://github.com/kwsch/SysBot.NET/wiki/Egg-Finder)
    * [Fossil (SWSH)](https://github.com/kwsch/SysBot.NET/wiki/Fossil-Bot)
    * [Raid (SWSH)](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot)
    * [Encounter (SWSH)](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot)
