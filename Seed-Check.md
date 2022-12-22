@@ -1,4 +1,6 @@
-**This bot functions in Sword/Shield only.** This bot behaves similar to the Link Trade bot, scheduling a trading session with the bot (via Link Code).
+**This bot functions in Sword/Shield only.**
+
+This bot behaves similar to the Link Trade bot, scheduling a trading session with the bot (via Link Code).
 
 * The bot will wait until the trade partner shows something, then will exit the trade.
 
