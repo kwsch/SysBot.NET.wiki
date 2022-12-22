@@ -25,7 +25,7 @@ For trading bots, it is recommended to use the **Flex** bot as it will handle al
 * SWSH: You must have obtained access to the Y-Comm, which happens after you get your Dynamax Band.
 * BDSP: You must have access to the Y-Menu for the Union Room, which happens after you defeat the Oreburgh Gym and visit the lower level of the Pokémon Center. This menu can only be accessed when standing outdoors. You must be in Box 1. It may help with load times to stand in a smaller map such as the Route south of Jubilife City, Twinleaf Town, or Celestic Town.
 * LA: You must be standing in front of Simona (outside the Training Grounds) and able to talk to her. If you have not reached postgame, Dialga/Palkia with your save file's trainer information cannot be traded out.
-* SV: You should be standing on the overworld. To minimize menu load times, it is best to surf as far out into the ocean as possible and then point your character towards the edge of the map. Save once you are there.
+* SV: You should be standing on the overworld. To minimize menu load times, pick somewhere that does not have a lot of objects. One method is to surf as far out into the ocean as possible and then point your character towards the edge of the map. Others have pointed their characters at walls. Save once you are positioned.
 * Ensure that you are able to trade online and have gone through the motions once to get rid of help prompts.
 
 ## Softban Recovery  
