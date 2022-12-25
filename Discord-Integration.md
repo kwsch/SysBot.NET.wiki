@@ -38,7 +38,7 @@ There is something wrong with your token. Go into the Discord dev portal, click 
 **My bot user is online, but does not respond to commands.**  
 Check the text logs in the `logs` folder where you have SysBot.exe.
 - If you do not see your commands in the logs, then your bot does not have permission to see the channel where you are typing. Refer to the [Guide on Setting Up Permissions](https://support.discord.com/hc/en-us/articles/206029707-Setting-Up-Permissions-FAQ) to do this properly. Giving it permissions in the dev portal is not enough if you have overridden them in your server.
-- Under **ChannelWhitelist**, either whitelist the channels where you want the bot to have permission, or toggle `AllowIfEmpty` to true.  
+- Under **ChannelWhitelist**, either whitelist the channels where you want the bot to have permission, or toggle `AllowIfEmpty` to true. You can use `$addchannel` in the channel to be added to have the program do this automatically.  
     ![image](https://user-images.githubusercontent.com/30205550/209473797-c60d5bf6-387e-4381-aa0f-363b3d1a27bc.png)
 
 ## Settings
