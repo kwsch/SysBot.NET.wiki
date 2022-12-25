@@ -109,6 +109,7 @@ This is a mismatch between the program and game. Ensure that you are on the late
 ## Scarlet/Violet Issues
 
 **My bot keeps ending up in Union Circle or Raids.**  
+**My bot is having trouble loading and orienting itself in the Poké Portal.**  
 Make sure you are on the latest release. Do not put your character in a town. Stand on the beach where you fight Nemona or out at sea where you do not have a lot of surrounding objects. If you do not want to move your character, you can increase `Timings > ExtraTimeLoadPortal`, which will make each trade loop slower but should give you more time to load the Poké Portal to avoid a desync.
 
 **My Switch keeps falling asleep even though I have AntiIdle on.**  
