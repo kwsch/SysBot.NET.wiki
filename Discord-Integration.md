@@ -33,7 +33,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 Make sure that you are looking in a channel where it is not restricted. If it does not show up in `Server Settings > Members`, then you need to create a new invite URL and invite it.
 
 **The bot user in my server is always offline, even when I start the program.**  
-There is something wrong with your token. Go into the Discord dev portal, click `Reset Token`, copy the Token into SysBot.NET, and then close/reopen the program.
+There is something wrong with your token. Go into the Discord dev portal, click `Reset Token`, copy the Token into SysBot.NET, and then close/reopen the program. Make sure the Token is still visible under `Integration > Discord > Token`. Do not run multiple instances of the program out of the same folder -- they will overwrite each others' configs.
 
 **My bot user is online, but does not respond to commands.**  
 Check the text logs in the `logs` folder where you have SysBot.exe.
