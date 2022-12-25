@@ -28,6 +28,19 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 **NOTE**: Restarting the program will not retain the users that have joined the queue.
 
+## Troubleshooting  
+**I cannot see my bot user in my server.**  
+Make sure that you are looking in a channel where it is not restricted. If it does not show up in `Server Settings > Members`, then you need to create a new invite URL and invite it.
+
+**The bot user in my server is always offline, even when I start the program.**  
+There is something wrong with your token. Go into the Discord dev portal, click `Reset Token`, copy the Token into SysBot.NET, and then close/reopen the program.
+
+**My bot user is online, but does not respond to commands.**  
+Check the text logs in the `logs` folder where you have SysBot.exe.
+- If you do not see your commands in the logs, then your bot does not have permission to see the channel where you are typing. Refer to the [Guide on Setting Up Permissions](https://support.discord.com/hc/en-us/articles/206029707-Setting-Up-Permissions-FAQ) to do this properly. Giving it permissions in the dev portal is not enough if you have overridden them in your server.
+- Under **ChannelWhitelist**, either whitelist the channels where you want the bot to have permission, or toggle `AllowIfEmpty` to true.
+    ![image](https://user-images.githubusercontent.com/30205550/209473797-c60d5bf6-387e-4381-aa0f-363b3d1a27bc.png)
+
 ## Settings
 ### Basic Settings 
 - **CommandPrefix**: Used before all commands. Default is `$`. This can be set to multiple characters, e.g. `$dp` would change commands to `$dptrade`, `$dpclone`, etc.
