@@ -48,10 +48,7 @@ Close the program and restart it.
 Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase or USB-Botbase and restart your Switch.
 
 **The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
-You have a bad connection or you did not read the warning in the logs saying to set text speed to FAST. Text speed needs to be changed in the in-game settings. If your Wi-Fi network is unable to handle fast keypresses, increase the timing under ``Operation > Timings > KeypressTime``.
-
-**I see trainer data when I connect, and the bot starts, but it doesn't make it into Link Code entry or trade.**  
-Ensure that you have a strong connection and your text speed is set to fast.
+You may have a weak Wi-Fi connection. If your Wi-Fi network is unable to handle fast keypresses, increase the timing under ``Operation > Timings > KeypressTime``. This will only affect the Link Code, not other button presses.
 
 **I am getting error messages on Discord such as "The server responded with error 403: Forbidden".**  
 Your bot doesn't have permission to manage messages. The bot is attempting to clear trade requests and failing. You need to either set its permissions or re-invite your bot with permission to manage messages. Review the [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) page.
@@ -96,9 +93,6 @@ Review the guide and ensure that you have installed z3 properly. Make sure you h
 Somehow, the bot is failing to log trades to the text file in `records`. You can bypass the issue by starting over in a new folder, but please provide more information so we can handle this for other users.
 
 ## Brilliant Diamond/Shining Pearl Issues
-
-**My bot keeps entering the Global Union room without a code.**  
-Your text speed needs to be FAST. This is an in-game setting.
 
 **My bot doesn't open the Y menu but presses other buttons.**  
 You must have access to the Y menu first by beating the first gym and going downstairs in the Pokémon Center. This menu can only be opened while outside.
