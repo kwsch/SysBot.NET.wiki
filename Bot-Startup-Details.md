@@ -9,11 +9,14 @@ A: Yes.
 Q: _How do I know if my Nintendo Switch is hackable?_    
 A: Try installing custom firmware -- follow an updated text guide from a trusted source (don't ask us for a link -- you can be resourceful!). If custom firmware can be installed, then you're good to go!
 
-Q: _Can I use this on SXOS?_    
-A: Some people have figured out how to get it to run sys-modules. We don't provide any technical support for SXOS so you have to figure it out yourself.
+Q: _Should I run this on EmuNAND to avoid a ban?_    
+A: No, EmuNAND should stay offline always, and you do not need it for SysBot.NET. You should only perform online functions on SysNAND/SysCFW. Going online on both is a ban risk.
+
+Q: _Do I need a legitimate copy of the game to run this?_    
+A: Yes, pirated games will get your Switch banned. You should purchase the games and run legitimate copies online.
 
 Q: _Can I use this on LGPE, SM/USUM, XY/ORAS, etc?_    
-A: No, this only works for SWSH, BDSP, and LA.
+A: No, this only works for SWSH, BDSP, LA, and SV. If a specific bot type does not specify which games it works on, it works for all of these games. Otherwise, only specified games are supported.
 
 Q: _How do I install this?_  
 A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64-bit platforms are supported.
