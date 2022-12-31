@@ -106,7 +106,7 @@ This is a mismatch between the program and game. Ensure that you are on the late
 **My bot is having trouble loading and orienting itself in the Poké Portal.**  
 Make sure you are on the latest release. Do not put your character in a town. Stand on the beach where you fight Nemona or out at sea where you do not have a lot of surrounding objects. If you do not want to move your character or continue to have the problem, you can increase `Timings > ExtraTimeLoadPortal`, which will make each trade loop slower but should give you more time to load the Poké Portal to avoid a desync.
 
-**People say they are receiving the wrong Pokémon from Ledy Distribution and everything is correct.**  
+**People say they are receiving the wrong Pokémon from Ledy Distribution and everything else about my setup is correct.**  
 Your game may be taking longer than expected to load the box. You can increase `Timings > ExtraTimeOpenBox` to give it more time to load the box.
 
 **My Switch keeps falling asleep even though I have AntiIdle on.**  
