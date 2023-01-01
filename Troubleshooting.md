@@ -24,8 +24,8 @@ Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX
 **I am unable to trade or generate a Pokémon that is newly released.**  
 **I do not know how to make new event Pokémon legal in SysBot.**  
 - Ensure that you are on the latest commit of SysBot.NET.
-- For new event Pokémon, follow the instructions for setting up ``MGDBPath`` on [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#other-settings).
-- If the latest commit of SysBot.NET does not work, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing.
+- For new Mystery Gift Pokémon, follow the instructions for setting up ``MGDBPath`` on [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#other-settings).
+- For new Tera Raid Pokémon, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing.
 
 **I am seeing empty, garbage, or incorrect trainer data and trainer ID when I connect to SysBot.NET.**  
 **I am seeing language "Hacked" when I connect to SysBot.NET.**  
