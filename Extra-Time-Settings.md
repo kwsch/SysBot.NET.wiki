@@ -33,5 +33,5 @@ These should be adjusted if your Switch takes more time than usual to click cert
 * **AvoidSystemUpdate**: If enabled, this performs an extra UP and A after clicking on the game to decline system updates. This setting will also disable rescue methods if the game fails to restart for any reason since the goal is to avoid accidentally clicking on an update.
 
 ## Reconnect Time Settings
-* **ReconnectAttempts**: Number of times to attempt reconnecting to a socket connection after a connection is lost.
+* **ReconnectAttempts**: Number of times to attempt reconnecting to a socket connection after a connection is lost. Set this to `-1` to have the program try indefinitely.
 * **ExtraReconnectDelay**: Extra time in milliseconds to wait between reconnect attempts. The program will by default wait 30 seconds between attempts, so setting this to 10000 would force it to wait 40 seconds instead.
