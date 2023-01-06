@@ -42,6 +42,9 @@ Check the text logs in the `logs` folder where you have SysBot.exe.
 - Under **ChannelWhitelist**, either whitelist the channels where you want the bot to have permission, or toggle `AllowIfEmpty` to true. You can use `$addchannel` in the channel to be added to have the program do this automatically.  
     ![image](https://user-images.githubusercontent.com/30205550/209473797-c60d5bf6-387e-4381-aa0f-363b3d1a27bc.png)
 
+**My bot is not properly acknowledging users who have newly gained roles on Discord.**  
+You do not have your intents set up correctly. Go back to the Setup section on this page to learn how to set the intents on your token.
+
 ## Settings
 ### Basic Settings 
 - **CommandPrefix**: Used before all commands. Default is `$`. This can be set to multiple characters, e.g. `$dp` would change commands to `$dptrade`, `$dpclone`, etc.
