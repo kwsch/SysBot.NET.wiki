@@ -115,4 +115,4 @@ AntiIdle does not work for SV, because pressing B to keep the Switch awake exits
 
 ## I have read all of this, but nothing is working.  
 Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
-- Ask any SysBot.NET questions in #sysbot-pkm-help.
+- Ask any SysBot.NET questions in #sysbot-net-help.
