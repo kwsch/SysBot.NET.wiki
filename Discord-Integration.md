@@ -81,9 +81,9 @@ These settings whitelist specific Discord channels by ID for commands and loggin
     - Channels can be whitelisted with ``$addchannel`` and removed with ``$removechannel``.
     - If **AllowIfEmpty** is set to ``true``, then the bot will acknowledge all commands in channels it can see.
 - **LoggingChannels**: List of channel IDs where the bot posts its logs. If this is set to a public channel, users will be able to see link codes.
-    - Logging channels can be added with ``$loghere`` and removed with ``$startclear`` or ``$startclearall``
+    - Logging channels can be added with ``$loghere`` and removed with ``$logclear`` or ``$logclearall``.
 - **TradeStartingChannels**: List of channel IDs where the bot announces trades by ticket number. Use this if you want to inform users of where they are in the queue so they do not have to constantly spam ``$qs``.
-    - Trade Starting channels can be added with ``$starthere`` and removed with ``$logclear`` or ``$logclearall``
+    - Trade Starting channels can be added with ``$starthere`` and removed with ``$startclear`` or ``$startclearall``.
 - **EchoChannels**: List of channel IDs where the bot announces status changes (e.g. start, stop, idle, queue opening/closing), result matches for EncounterBot, raid start status for RaidBot, and trade abuse detection.
     - Echo channels can be added with ``$echohere`` and removed with ``$echoclear`` or ``$echolearall``
 
