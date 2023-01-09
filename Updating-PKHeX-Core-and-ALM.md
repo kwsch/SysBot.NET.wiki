@@ -2,6 +2,10 @@ SysBot already contains stable releases of Auto Legality Mod and PKHeX Core. How
 
 **Please note that updating the DLLs will put you on an UNSTABLE BUILD which can break the bot. Do not do this unless you understand what you are doing. To revert, delete the DLLs and use the stable versions that are already built into the bot instead.**
 
+Note that you do not always need to update both at the same time, and they can be incompatible with each other. Again, this is why we encourage you only to do this if you know what you are doing.
+
+If you are trying to make a new Pokémon legal, you likely can get away with only updating `PKHeX.Core.dll.` If you are trying to fix an error in generation, you may need `PKHeX.Core.AutoMod.dll`.
+
 1. To update, download or build the most recent commit (developer build) for PKHeX and PKHeX-Plugins.
 1. Place `PKHeX.Core.AutoMod.dll` and `PKHeX.Core.dll` in the same folder as `SysBot.exe`.
 1. Right-click each of the DLL files and unblock them if you downloaded from online.
