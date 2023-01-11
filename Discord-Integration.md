@@ -5,19 +5,20 @@ Create a new Discord Application and Bot for your server on Discord's [Developer
 
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
 - Under Privileged Gateway Intents, enable ``Presence Intent``, ``Server Members Intent``, and ``Message Content Intent`` under the same tab.
+- The Token can be obtained by clicking "Reset Token" on this page.
 
-![image](https://user-images.githubusercontent.com/30205550/209041655-dd5ad0a7-ae4a-4a57-bdc3-b60a90551534.png)
+![image](https://user-images.githubusercontent.com/30205550/211842050-3b3deb40-b835-45b0-892a-fef7c3e46884.png)
 
-To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions.  You will need only these permissions:
+To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions. You will need only these permissions:
 - Manage Messages (deletes a user's message to hide their trade code, for privacy)
 - Send Messages
 - Read Message History
 - Attach Files (if ``convert`` is used to create a PKM file)
 - Embed Links (for the neat embeds such as in ``$stats``)
 
-![image](https://user-images.githubusercontent.com/30205550/209041792-da11160d-1ff2-49c0-8041-9672a2b976e1.png)
+![image](https://user-images.githubusercontent.com/30205550/211842687-cbbc6bcd-aafe-451f-81d2-b813eb73c85e.png)
 
-Use the generated URL at the bottom to invite your bot to a server.
+Use the generated URL at the bottom to invite your bot to a server. **Do not grant other permissions, especially admin; this is unsafe.**
 
 ## Before Starting
 Once you have added your Discord bot to your server, paste your Bot Token into the program's Hub config. Do not share the token or other people will be able to access your Discord bot account. Close the program and open it again after adding your Token.
