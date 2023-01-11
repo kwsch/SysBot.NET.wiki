@@ -39,8 +39,8 @@ I get an error about something like ``SysBot.Base.SwitchSocketAsync.Read(Byte[] 
 I get an error about something like ``System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)``.**  
 Please carefully review the [Troubleshooting Connection Errors](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors) page.
 
-**I am scared of getting banned if I go online.**  
-We have not heard of anyone being banned for using SysBot.NET. However, use these tools at your own risk, and do not pirate, install NSPs, etc while online. SysBot.NET's offline bots will work in LAN mode. Obviously you need to go online if you want to use any of the trade bots online.
+**I am getting the error "Provided Pokémon content is blocked from trading!" when I try to trade a specific Pokémon.**  
+SysBot.NET has filters for ads, which include periods and certain URL and streamer suffixes. This is due to users using free SysBots to generate ads for their own streams/websites. This is intentionally strict due to abuse.
 
 **I have changed (some setting) but it is not immediately working.**  
 Close the program and restart it.
