@@ -57,6 +57,7 @@ This is not necessarily a connection error, but can fool users into believing th
 If you're unsure what sys-modules you have running, remove everything from `contents` except for `430000000000000B` (sys-botbase) and `4200000000000010` (ldn_mitm, SWSH only) and try again.
 
 # I am unable to get anything here to work.  
-- Please show the results of the above 8 steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
+- If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/kwsch/SysBot.NET). Please show the results of the above 8 steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
+- Ask any SysBot.NET questions in **#sysbot-net-help**. You can unlock access to this channel by entering `!unlock dragonfly` in the #bot-testing channel. You will be expected to have read this page for your error before asking for help on Discord.
 - If the problem is that your Wi-fi connection is unstable, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 
