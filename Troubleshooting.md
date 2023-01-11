@@ -25,7 +25,7 @@ Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX
 **I do not know how to make new event Pokémon legal in SysBot.**  
 - Ensure that you are on the latest commit of SysBot.NET.
 - For new Mystery Gift Pokémon, follow the instructions for setting up ``MGDBPath`` on [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#other-settings).
-- For new Tera Raid Pokémon, you can [update your PKHeX Core and Auto Legality Mod to UNSTABLE builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing. Remove these cores when a new stable PKHeX is released.
+- For new Tera Raid Pokémon, you likely only need to can [update your PKHeX Core to UNSTABLE development builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing. Remove these cores when a new stable PKHeX/SysBot.NET is released.
 - For new Pokémon GO Pokémon, you can build [PGET](https://github.com/projectpokemon/PoGoEncTool) and extract the pkl files to put in the same folder as SysBot.exe. Remove these pkl files when a new stable PKHeX is released.
 
 **I am seeing empty, garbage, or incorrect trainer data and trainer ID when I connect to SysBot.NET.**  
