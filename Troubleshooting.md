@@ -118,5 +118,5 @@ Your game may be taking longer than expected to load the box. You can increase `
 AntiIdle does not work for SV, because pressing B to keep the Switch awake exits the Poké Portal. You need to [disable Sleep Mode](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22353/~/how-to-change-the-sleep-mode-settings) in your Switch settings.
 
 ## I have read all of this, but nothing is working.  
-Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
-- Ask any SysBot.NET questions in #sysbot-net-help. Provide the word "dragonfly" to prove that you have gotten this far. You will be expected to have read this page for your error before asking for help.
+Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run to be sure you are not missing anything else in the settings. Make sure you have rebooted your Switch. If these still don't resolve your issue, come to the ALM Discord linked on the repository.
+- Ask any SysBot.NET questions in #sysbot-net-help. You can unlock access to this channel by entering `!unlock dragonfly` in the #bot-testing channel. You will be expected to have read this page for your error before asking for help on Discord.
