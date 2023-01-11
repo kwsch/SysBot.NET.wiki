@@ -45,3 +45,7 @@ Make sure your Switch is powered on, not asleep, and that you're using a compati
 
 No, it will not work with the Nintendo Switch dock.  
 No, various USB-A to USB-C adapters will not work. Native ports and compatible powered hubs only.  
+
+# I am unable to get anything here to work.  
+- If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/kwsch/SysBot.NET). Please show the results of the above steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
+- Ask any SysBot.NET questions in **#sysbot-net-help**. You can unlock access to this channel by entering `!unlock dragonfly` in the **#bot-testing** channel. You will be expected to have read this page for your error before asking for help on Discord.
