@@ -16,7 +16,7 @@ To invite the Bot to your server, you must generate an OAuth2 URL with the corre
 - Attach Files (if ``convert`` is used to create a PKM file)
 - Embed Links (for the neat embeds such as in ``$stats``)
 
-![image](https://user-images.githubusercontent.com/30205550/211842687-cbbc6bcd-aafe-451f-81d2-b813eb73c85e.png)
+![image](https://user-images.githubusercontent.com/30205550/211842870-2d5e7734-d9cc-49ca-8ec9-38bfa7c872c8.png)
 
 Use the generated URL at the bottom to invite your bot to a server. **Do not grant other permissions, especially admin; this is unsafe.**
 
