@@ -91,7 +91,7 @@ These settings whitelist specific Discord channels by ID for commands and loggin
 - **ChannelWhitelist**: list of channel IDs where the bot acknowledges commands.
     - Channels can be whitelisted with ``$addchannel`` and removed with ``$removechannel``.
     - If **AllowIfEmpty** is set to ``true``, then the bot will acknowledge all commands in channels it can see.
-- **LoggingChannels**: List of channel IDs where the bot posts its logs. If this is set to a public channel, users will be able to see link codes.
+- **LoggingChannels**: List of channel IDs where the bot posts its logs. If this is set to a public channel, users will be able to see link codes. Excessive logging will rate limit your bot for an hour. It is recommended to only use this feature if you are not at your PC and need to see what is happening.
     - Logging channels can be added with ``$loghere`` and removed with ``$logclear`` or ``$logclearall``.
 - **TradeStartingChannels**: List of channel IDs where the bot announces trades by ticket number. Use this if you want to inform users of where they are in the queue so they do not have to constantly spam ``$qs``.
     - Trade Starting channels can be added with ``$starthere`` and removed with ``$startclear`` or ``$startclearall``.
