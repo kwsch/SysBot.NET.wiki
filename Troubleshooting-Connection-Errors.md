@@ -54,10 +54,11 @@ The recommended way to run both of these programs is to connect online with Y-Co
 ### 8. **Check if your router is dual-banded.**  
 Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded). If they are on the same band but it does not work, try switching both to the other band.
 
-### 9. **Remove all cheats and game mods that can shift your RAM.**  
-This is not necessarily a connection error, but can fool users into believing they have one. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
+### 9. **Remove all cheats, game mods, and extra sys-modules.**  
+Go into `atmosphere/contents` and remove **everything** from `contents` except for `430000000000000B` (sys-botbase) and `4200000000000010` (ldn_mitm, SWSH only) and try again. You can back up the extra folders to your PC and slowly replace them once you get it working.
 
-If you're unsure what sys-modules you have running or you still cannot get this to work, remove **everything** from `contents` except for `430000000000000B` (sys-botbase) and `4200000000000010` (ldn_mitm, SWSH only) and try again.
+This is not necessarily a connection error, but can fool users into believing they have one by shifting RAM. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
+
 
 # I am unable to get anything here to work.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/kwsch/SysBot.NET). Please show the results of the above steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
