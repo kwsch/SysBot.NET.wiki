@@ -28,33 +28,36 @@ This is a quick way to check if your computer is able to communicate with your S
 Look in your SD card at the `atmosphere/contents/430000000000000B` directory.  
     ![image](https://user-images.githubusercontent.com/30205550/125879551-974decdd-1670-4827-b5ae-6d77ab3ff0d1.png)  
     ![image](https://user-images.githubusercontent.com/30205550/125879574-afff72ae-0046-42de-b7fc-4cb47f09e4e7.png)  
-     The current release of sys-botbase should have an exefs.nsp that is 94 kb in size. If you do not see this, ensure that you have installed the latest [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) or [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) correctly. You should download the `zip` file and extract everything inside it to the root of your SD card (where you see `atmosphere`, `bootloader`, and `Nintendo` folders). **Make sure you restart your Switch afterwards. Your HOME button should blink blue as Wi-Fi establishes if your right joycon is docked.**  
+     The current release of sys-botbase should have an exefs.nsp that is 94 kb in size. If you do not see this, ensure that you have installed the latest [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) or [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) correctly. You should download the `zip` file and extract everything inside it to the root of your SD card (where you see `atmosphere`, `bootloader`, and `Nintendo` folders). **Make sure you restart your Switch afterwards.
 
-### 3. **Check that your IP is correct.**  
+### 3. Check that your HOME button on the left joycon blinks blue as Wi-Fi establishes.**  
+Dock your left joycon while the Switch is turning on. Wait until Wi-Fi connects, and watch for the button to turn blue. If it doesn't turn blue, go back to the previous step; you do not have sys-botbase installed correctly.
+
+### 4. **Check that your IP is correct.**  
 Open the Homebrew Menu and press the Y button.  
     ![image](https://user-images.githubusercontent.com/30205550/125880017-b11a034f-657a-49cd-9030-87cc9a0935e6.png)  
     The IP underlined in red is the one you should be using when you create a new bot or configure LiveHex. Ignore the port you see here.
 
-### 4. **Check that your port is 6000.**  
+### 5. **Check that your port is 6000.**  
 Both programs should have 6000 as a default. This should not be changed.
     This is what it should look like in LiveHex.  
     ![image](https://user-images.githubusercontent.com/30205550/125881176-12c9306f-e362-44bb-b41e-f4565b33092f.png)  
     This is what it should look like in SysBot.NET.  
     ![image](https://user-images.githubusercontent.com/30205550/125880242-c34991ed-dc96-4463-8eb5-a19774df9d26.png)  
 
-### 5. **Ensure that you have restarted your Switch and router.**
+### 6. **Ensure that you have restarted your Switch and router.**
 This is a catch-all for fixing numerous issues, such as improper sys-botbase installation or occasional network hiccups after the programs have been working fine.
 
-### 6. **SWSH: Ensure that you are online in-game or have native LAN enabled.**
+### 7. **SWSH: Ensure that you are online in-game or have native LAN enabled.**
 The recommended way to run both of these programs is to connect online with Y-Comm. If you do not have NSO, you may go into the Settings and hold L + R + Left Stick (press) to enable native LAN for offline bots. You can also install ldn_mitm to allow for a connection at any time, but keep in mind that this submodule frequently has errors due to being out-of-date.
 
-### 7. **Check if your router is dual-banded.**  
+### 8. **Check if your router is dual-banded.**  
 Both your Switch and computer need to be on the same band. Look up how to check and change this on your router if you are unsure: [CLICK](https://www.google.com/search?q=is+my+router+is+dual+banded). If they are on the same band but it does not work, try switching both to the other band.
 
-### 8. **Remove all cheats and game mods that can shift your RAM.**  
+### 9. **Remove all cheats and game mods that can shift your RAM.**  
 This is not necessarily a connection error, but can fool users into believing they have one. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
 
-If you're unsure what sys-modules you have running, remove everything from `contents` except for `430000000000000B` (sys-botbase) and `4200000000000010` (ldn_mitm, SWSH only) and try again.
+If you're unsure what sys-modules you have running or you still cannot get this to work, remove **everything** from `contents` except for `430000000000000B` (sys-botbase) and `4200000000000010` (ldn_mitm, SWSH only) and try again.
 
 # I am unable to get anything here to work.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/kwsch/SysBot.NET). Please show the results of the above 8 steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
