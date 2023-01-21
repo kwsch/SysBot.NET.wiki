@@ -31,7 +31,7 @@ Look in your SD card at the `atmosphere/contents/430000000000000B` directory.
      The current release of sys-botbase should have an exefs.nsp that is 94 kb in size. If you do not see this, ensure that you have installed the latest [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) or [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) correctly. You should download the `zip` file and extract everything inside it to the root of your SD card (where you see `atmosphere`, `bootloader`, and `Nintendo` folders). **Make sure you restart your Switch afterwards.
 
 ### 3. **Check that your HOME button on the left joycon blinks blue as Wi-Fi establishes.**  
-Dock your left joycon while the Switch is turning on. Wait until Wi-Fi connects, and watch for the button to turn blue. If it doesn't turn blue, go back to the previous step; you do not have sys-botbase installed correctly.
+Dock your joycons and wait while the Switch is turning on. Wait until Wi-Fi connects, and watch for the button to turn blue. If it doesn't turn blue, go back to the previous step; you do not have sys-botbase installed correctly.
 
 ### 4. **Check that your IP is correct.**  
 Open the Homebrew Menu and press the Y button.  
