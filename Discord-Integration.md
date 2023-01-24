@@ -45,7 +45,11 @@ There is something wrong with your token. Go into the Discord dev portal, click 
 Check the text logs in the `logs` folder where you have SysBot.exe.
 - If you do not see your commands in the logs, then your bot does not have permission to see the channel where you are typing, or it does not recognize you due to missing intents. Giving it permissions in the dev portal is not enough if you have overridden them in your server.
     - Refer to the [Guide on Setting Up Permissions](https://support.discord.com/hc/en-us/articles/206029707-Setting-Up-Permissions-FAQ) to do this properly.
-    - Ensure that you have given it the correct intents (see the top of this page). 
+    - You can remove all roles from the channel and allow the `@everyone` role to have all the required bot permissions to see if the bot responds. Then slowly add your restrictions back.
+    - Ensure that you have given it the correct intents (see the top of this page).
+    - View the server as your bot role to be sure you can see in the channel and write in it.  
+      ![image](https://user-images.githubusercontent.com/30205550/214197588-406fa356-badf-480f-8cef-50ee3698424d.png)
+
 - If you do see your commands in the logs, then your bot does not have permission to respond in the channel. Again, see the above for how to add permissions to write in a channel.
 - Under **ChannelWhitelist**, either whitelist the channels where you want the bot to have permission, or toggle `AllowIfEmpty` to true. You can use `$addchannel` in the channel to be added to have the program do this automatically.  
     ![image](https://user-images.githubusercontent.com/30205550/209473797-c60d5bf6-387e-4381-aa0f-363b3d1a27bc.png)
