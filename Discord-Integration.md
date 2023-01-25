@@ -26,7 +26,9 @@ Again:
 **DO NOT GIVE YOUR BOT ADMINISTRATOR. IT WILL NOT FIX THE PROBLEM AND CAUSES MORE PROBLEMS.**  
 
 ## Before Starting
-Once you have added your Discord bot to your server, paste your Bot Token into the program's Hub config. Do not share the token or other people will be able to access your Discord bot account. Close the program and open it again after adding your Token.
+Once you have added your Discord bot to your server, paste your Bot Token into the program's Hub config. Do not share the token or other people will be able to access your Discord bot account.
+
+**CLOSE THE PROGRAM AND OPEN IT AGAIN AFTER ADDING YOUR TOKEN TO THE GUI SETTINGS.**  
 
 When you Start your bots via the GUI, the Discord bot will be launched. 
 
