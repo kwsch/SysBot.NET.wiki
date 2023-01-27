@@ -40,6 +40,6 @@ If a trade is disconnected at just the wrong time, a softban can be placed on bo
 - Scarlet/Violet softbans are server-sided, so the only options are to wait 30 minutes or load another save file.
 
 ## Trade Bot Settings
-- **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 45 seconds.
+- **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 30 seconds.
 - **MaxTradeConfirmTime**: Max amount of time in seconds to continue pressing A to lock into a trade before trying to exit to overworld. Increase this time if you or your users have a slow connection and it is taking a long time after confirmation to process.
 - **MinTradeCode** / **MaxTradeCode**: The range of Link Codes the bot uses. Set them to the same value if you want to use the same Link Code every time. If you enter a number shorter than 8 digits, the bot will add leading 0's.
