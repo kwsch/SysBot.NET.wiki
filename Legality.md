@@ -6,7 +6,7 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
 * You can specify your own OT, TID, and SID in the bot settings. These will not be game specific.  
 
     The **GenerateTID16** and **GenerateSID16** should be 5 digit numbers seen in PKHeX when hovering over the trainer information.  
-    TID16: 15040 and SID16: 18831 in this example:  
+    TID16: 15040 and SID16: 18831 in this example. Gen 1-6 Pokemon will have TID: 15040 and Gen 7+ will have TID: 123456.
     ![image](https://user-images.githubusercontent.com/30205550/215219016-459cd68b-789d-42d6-8eed-a5186488627d.png)     
     These values may be changed by ALM if required for legality, such as for shiny Pokémon. If you do not provide trainer files for other games, ensure that your OT does not contain any characters that are illegal in any game.  
 
