@@ -3,7 +3,10 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
 ## Custom Trainer Data  
 * Refer to Auto-Legality Mod's page on [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data).
 * Once you have created a folder of pkm files, put the path to the folder in the **GeneratePathTrainerInfo** field. You need trainer data for EVERY game if you want to ensure that any generated Pokémon has the trainer details you provide.
-* You can specify your own OT, TID, and SID in the bot settings. These will not be game specific. The **GenerateTID16** and **GenerateSID16** should be 5 digit numbers seen in PKHeX when hovering over the trainer information (TID16: 15040 and SID16: 18831 in this example):  
+* You can specify your own OT, TID, and SID in the bot settings. These will not be game specific.  
+
+    The **GenerateTID16** and **GenerateSID16** should be 5 digit numbers seen in PKHeX when hovering over the trainer information.  
+    TID16: 15040 and SID16: 18831 in this example:  
     ![image](https://user-images.githubusercontent.com/30205550/215219016-459cd68b-789d-42d6-8eed-a5186488627d.png)     
     These values may be changed by ALM if required for legality, such as for shiny Pokémon. If you do not provide trainer files for other games, ensure that your OT does not contain any characters that are illegal in any game.  
 
