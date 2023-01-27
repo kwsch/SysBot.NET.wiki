@@ -2,8 +2,7 @@
 
 ### Before Building
 * Ensure you have [.NET 7.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) installed.
-* Ensure you have [.NET Core 3.1 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/3.1) installed.
-* Both of these need to be the Build App; Runtime is not sufficient.
+* This need to be the Build App; Runtime is not sufficient.
 
 ### When building:
 * Ensure the x64 option is selected in the top menu bar
