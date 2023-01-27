@@ -16,7 +16,9 @@ You are out of luck unless you are able to hack your Switch and install CFW. The
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/). Please do not report issues unless you are on the latest commit. If you are using a fork, direct questions to the owner of the fork.
 
 **Nothing happens when I try to open SysBot.exe.**  
-This is usually a problem with mismatched DLLs or a bad config.json. Remove your extra `PKHeX.Core.dll` and `PKHeX.Core.Automod.dll` files; you should only be using these if you are willing to risk problems with development builds. You may have to delete config.json and redo your settings if your problem is not with DLLs.
+This is usually a problem with mismatched DLLs or a bad config.json.
+- Remove your extra `PKHeX.Core.dll` and `PKHeX.Core.Automod.dll` files; you should only be using these if you are willing to risk problems with development builds.
+- You may have to delete config.json and redo your settings if your problem is not with DLLs. You can open your original in a text editor and copy values into the Hub to set up a new bot.
 
 **The game recently updated and now the program no longer works.**  
 Updates frequently require changes to the program. Wait for an update that fixes compatibility and then download the new version of the program from the usual place.
@@ -45,7 +47,7 @@ Please carefully review the [Troubleshooting Connection Errors](https://github.c
 **I am getting the error "Provided Pokémon content is blocked from trading!" when I try to trade a specific Pokémon.**  
 SysBot.NET has filters for ads, which include periods and certain URL and streamer suffixes. This is due to users using free SysBots to generate ads for their own streams/websites. This is intentionally strict due to abuse.
 
-**I have changed (some setting) but it is not immediately working.**  
+**I have changed (some setting) but it is not working.**  
 Close the program and restart it.
 
 **I see trainer data when I connect and the bot produces messages, but the game is not moving at all.**  
@@ -124,4 +126,5 @@ AntiIdle does not work for SV, because pressing B to keep the Switch awake exits
 ## I have read all of this, but nothing is working.  
 Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run to be sure you are not missing anything else in the settings. Make sure you have rebooted your Switch.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/kwsch/SysBot.NET).
-- Ask any SysBot.NET questions in **#sysbot-net-help**. You can unlock access to this channel by entering `!unlock dragonfly` in the **#bot-testing** channel. You will be expected to have read this page for your error before asking for help on Discord.
+- Ask any SysBot.NET questions in **#sysbot-net-help**. You can unlock access to this channel by reading very carefully. Asking for help in this channel is a confirmation that you know what is on this page.
+    * The unlock word is `tulips`, but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `hawks`, you would type `!unlock hawks`.)
