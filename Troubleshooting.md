@@ -61,7 +61,8 @@ Your bot doesn't have permission to manage messages. The bot is attempting to cl
 This should be in config. Alternatively, you can create a directory with pkm files from trainers in the games you want to use and link that in the hub. See the [Link Trade](https://github.com/kwsch/SysBot.NET/wiki/Link-Trade#auto-legality-mod-alm) bot page and [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) pages for more information on ALM configuration.
 
 **I don't know how to get my TID16/SID16.**  
-Open the Pokémon file in PKHeX and hover over the Pokémon's TID. Both of these should be 5 digit numbers.
+**SysBot is not accepting my 6 digit TID in the config.**  
+Review how to find and add your TID16/SID16 on the Legality > [Custom Trainer Data](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) page.
 
 **I put files in my Distribution directory but the bot can't find them or won't trade them.**  
 Read the logs for errors (scroll all the way to the top). Check that:  
