@@ -9,7 +9,7 @@ Dumped PKM files and legality results will be sent to the user in private DMs.
 
 Dump will print out the trainer data for Auto-Legality Mod Showdown Sets.
 
-The program can notify for shiny Pokémon Eggs for users who want to check eggs without hatching them.
+The program can notify for shiny Pokémon Eggs for users who want to check eggs without hatching them. They should ensure that they only collect eggs after saving if going online forces a save.
 
 ## Settings
 - **MaxDumpsPerTrade**: Max number of Pokémon the bot scans before disconnecting.
