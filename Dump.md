@@ -1,7 +1,7 @@
 This bot behaves similar to the Link Trade bot, scheduling a trading session with the bot (via Link Code).
 
 * No data is traded from the bot; it only observes.
-* The bot will scan whatever Pokémon the trade partner shows.
+* The bot will scan whatever Pokémon the trade partner shows. Legends: Arceus allows scrolling over a Pokémon, while all the other games require the user to select offer.
 * The trading partner will have a couple of seconds to change what they offer, allowing the bot to dump multiple files.
 * When the limit of time/count expires, the bot will leave the trade.
 
