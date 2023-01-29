@@ -7,7 +7,9 @@ This bot behaves similar to the Link Trade bot, scheduling a trading session wit
 
 Dumped PKM files and legality results will be sent to the user in private DMs.
 
-The program will also notify for shiny Pokémon Eggs for users who want to check eggs without hatching them.
+Dump will print out the trainer data for Auto-Legality Mod Showdown Sets.
+
+The program can notify for shiny Pokémon Eggs for users who want to check eggs without hatching them.
 
 ## Settings
 - **MaxDumpsPerTrade**: Max number of Pokémon the bot scans before disconnecting.
