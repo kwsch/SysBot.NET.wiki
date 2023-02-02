@@ -59,15 +59,10 @@ Go into `atmosphere/contents` and remove **everything** from `contents` except f
 This is not necessarily a connection error, but can fool users into believing they have one by shifting RAM. Things that might cause this include layeredfs mods, EdiZon cheats, Tesla overlays, and CaptureSight usage. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
 
 
-# I am unable to get anything here to work.  
+# I have read all of this, but nothing is working.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/kwsch/SysBot.NET). Please show the results of the above steps when asking for help. This means show photos/screenshots, not only tell us in text that everything is right.
 - You can unlock access to the help channels by reading very carefully. Asking for help in any channel is a confirmation that you know what is on this page. Please state what you have already tried from the Wiki.
     - Ask any SysBot.NET questions in **#sysbot-net-help**.
     - Ask any PKHeX-Plugins questions in **#alm-livehex-help**.
     - The unlock word for SysBot.NET is `tulips` but spelled backwards. The unlock word for PKHeX-Plugins is `world` but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `hawks`, you would type `!unlock hawks`.)
 - If the problem is that your Wi-fi connection is unstable, consider [USB-Botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
-
-
-## I have read all of this, but nothing is working.  
-- If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/architdate/PKHeX-Plugins#support-server).
-
