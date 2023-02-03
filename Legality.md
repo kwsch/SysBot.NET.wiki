@@ -10,7 +10,7 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
     ![image](https://user-images.githubusercontent.com/30205550/215219016-459cd68b-789d-42d6-8eed-a5186488627d.png)     
     These values may be changed by ALM if required for legality, such as for shiny Pokémon.  
 
-    If you do not provide trainer files for other games, ensure that your **GenerateOT** is legal for all games, i.e. no illegal characters in any game and not blank. If it is longer than the game allows (either 10 characters or 12 characters), it will be truncated.
+    If you do not provide trainer files for other games, ensure that your **GenerateOT** is legal for all games, i.e. no illegal characters in any game and not blank. If it is longer than the game allows (5 or 6 for Asian languages, 10 or 12 for Western languages), it will be truncated.
 
 ## Other Settings
    * **MGDBPath**: directory path for any additional Wonder Cards that should be loaded. An example of a path is ``C:\Users\Anubis\Desktop\Sysbot\mgdb`` if the directory is the ``mgdb`` directory.
