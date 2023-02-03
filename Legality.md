@@ -8,7 +8,7 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
     The **GenerateTID16** and **GenerateSID16** should be 5 digit numbers seen in PKHeX when hovering over the trainer information.  
     TID16: 15040 and SID16: 18831 in this example. Gen 1-6 Pokemon will have TID: 15040 and Gen 7+ will have TID: 123456.
     ![image](https://user-images.githubusercontent.com/30205550/215219016-459cd68b-789d-42d6-8eed-a5186488627d.png)     
-    These values may be changed by ALM if required for legality, such as for shiny Pokémon. If you do not provide trainer files for other games, ensure that your OT does not contain any characters that are illegal in any game.  
+    These values may be changed by ALM if required for legality, such as for shiny Pokémon. If you do not provide trainer files for other games, ensure that your GenerateOT is legal (no illegal in any game and not blank).  
 
 ## Other Settings
    * **MGDBPath**: directory path for any additional Wonder Cards that should be loaded. An example of a path is ``C:\Users\Anubis\Desktop\Sysbot\mgdb`` if the directory is the ``mgdb`` directory.
