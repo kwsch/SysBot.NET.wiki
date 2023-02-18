@@ -8,5 +8,6 @@ If you are trying to make a new Pokémon legal, you likely can get away with onl
 
 1. To update, download or build the most recent commit (developer build) for PKHeX and PKHeX-Plugins.
 1. Place `PKHeX.Core.AutoMod.dll` and `PKHeX.Core.dll` in the same folder as `SysBot.exe`.
+   - In some cases, if `PKHeX.Drawing.PokeSprite.dll` and `PKHeX.Drawing.dll` have been updated since last stable, you may need to add these too.
 1. Right-click each of the DLL files and unblock them if you downloaded from online.
-1. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.** Either delete old DLLs and use the one bundled into SysBot.exe.
+1. **Do not mix old DLLs with new SysBot.NET; they will override any updates built into the bot.** Either delete old DLLs and use the ones bundled into SysBot.exe.
