@@ -1,6 +1,8 @@
 # Connection Errors  
 This page is specifically for troubleshooting connection problems with **sys-botbase** and SysBot.NET / LiveHeX. USB-Botbase errors should refer to [this page](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
 
+**Ensure that your program version matches the game version first. For example, trying to use an earlier version of SysBot.NET on any major game patch will fail. Trying to follow this guide with a program that is for a different version of the game is a waste of your time.**
+
 ### SysBot.NET  
 - I instantly get a crash every time I try to connect or start a bot.  
 - I get an error about ``SysBot.Base.SwitchSocketAsync.Read(Byte[] buffer)``.  
