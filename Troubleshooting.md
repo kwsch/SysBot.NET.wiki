@@ -130,5 +130,5 @@ AntiIdle does not work for SV, because pressing B to keep the Switch awake exits
 ## I have read all of this, but nothing is working.  
 Read the [SysBot.NET Wiki](https://github.com/kwsch/SysBot.NET/wiki) for the bot you are trying to run to be sure you are not missing anything else in the settings. Make sure you have rebooted your Switch.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/kwsch/SysBot.NET).
-- Ask any SysBot.NET questions in **#sysbot-net-help**. You can unlock access to this channel by reading very carefully. Asking for help in this channel is a confirmation that you know what is on this page. Please state what you have already tried on this page.
+- Ask any SysBot.NET questions in **#sysbot-net-help**. You need to tell us what is happening in-game and what the logs say, if applicable, for us to troubleshoot. You can unlock access to this channel by reading very carefully. Asking for help in this channel is a confirmation that you know what is on this page. Please state what you have already tried on this page.
     * The unlock word is `pigeons` but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `cherry`, you would type `!unlock cherry`.)
