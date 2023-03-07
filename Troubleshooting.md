@@ -8,6 +8,8 @@ The program also creates text logs in the `logs` folder which can contain more i
 ![image](https://user-images.githubusercontent.com/30205550/214196050-648527e7-dbe3-47ca-8612-d6e02a420717.png)  
 Most problems should be immediately obvious from these two places.
 
+You should also look at the Switch and see what is happening. It is very hard to know where things are going wrong if you only look at logs, and not at the actual screen.
+
 ## Common Issues for SysBot.NET  
 **I do not have CFW.**  
 You are out of luck unless you are able to hack your Switch and install CFW. The rest of this guide will not be helpful to you until you solve this problem.
