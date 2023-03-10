@@ -22,7 +22,7 @@ These are limits on users on multiple Discord/Twitch accounts queuing for the sa
 ### ID Banlist  
 These are bans on Nintendo online account IDs.
 - **BannedIDs** / **BlockDetectedBannedUser**: A list of IDs that are banned from using the bot. If a user is encountered matching one of these IDs and ``BlockDetectedBannedUser`` is enabled, the bot will block them in-game during trade. Otherwise, it will leave the trade.
-    - Users can be added to this list with ``$bantrade <Nintendo ID> "Comment"``. The ID to use should show up as "OT-TID (ID: x)" when a trade partner is found.
+    - Users can be added to this list with ``$bantrade <Nintendo ID> "Comment"``, e.g. ``$bantrade 1234567890123 "bad user"``. The ID to use should show up as "OT-TID (ID: x)" when a trade partner is found.
 - **BannedIDMatchEchoMention**: If not empty, the provided string will be appended to Echo alerts to notify whomever you specify when a user matches a banned ID. For Discord, use `<@userIDnumber>` to mention.
 
 ### Random Distribution (Ledy) Trades
