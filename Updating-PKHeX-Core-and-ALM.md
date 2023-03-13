@@ -8,8 +8,8 @@ If you are trying to make a new Pokémon legal, you likely can get away with onl
 
 ## Updating to Unstable PKHeX or Auto-Legality Mod  
 
-1. Follow the instructions for building [Bleeding Edge PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins#building). This should also have you update PKHeX and the Nuget folder.
-1. If you updated your Nuget folder for PKHeX correctly, building SysBot.NET should automatically pull the latest PKHeX Core version.
+1. Follow the instructions for building [Bleeding Edge PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins#building). This should also have you update PKHeX and the NuGet folder.
+1. If you updated your NuGet folder for PKHeX correctly, building SysBot.NET should automatically pull the latest PKHeX Core version.
    - If `PKHeX.Drawing.PokeSprite.dll` and `PKHeX.Drawing.dll` have been updated since last stable, you may need to add these to `SysBot.Pokemon\deps`.
    - Alternatively, you can download the Development Build and move all required dlls into the running directory after you've built SysBot.NET.
 1. To update Auto-Legality Mod, place the `PKHeX.Core.AutoMod.dll` you built into `SysBot.Pokemon\deps` folder in the SysBot.NET repo.
