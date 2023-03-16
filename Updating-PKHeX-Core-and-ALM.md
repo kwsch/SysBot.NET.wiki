@@ -1,6 +1,6 @@
 SysBot already contains stable releases of Auto Legality Mod and PKHeX Core. However, it does not automatically update legality checking for every new bug fix or new event.
 
-**Please note that updating the DLLs will put you on an UNSTABLE BUILD which can break the bot. Do not do this unless you understand what you are doing or if you need to ask for help. Help is not provided for this use case; do not do this unless you can troubleshoot everything yourself.**
+**Please note that updating the DLLs will put you on an UNSTABLE BUILD which can break the bot. Do not do this unless you understand what you are doing. Help is not provided for this use case; do not do this unless you can troubleshoot everything yourself.**
 
 Note that you do not always need to update both at the same time, and they can be incompatible with each other. Again, this is why we encourage you only to do this if you know what you are doing.
 
