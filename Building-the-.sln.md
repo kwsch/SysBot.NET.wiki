@@ -11,6 +11,7 @@ Due to the dependencies required to run the Z3 solver logic (used to determine R
 
 1. Select `Git > Clone Repository` and provide the URL `https://github.com/kwsch/SysBot.NET`.  
     ![image](https://user-images.githubusercontent.com/30205550/225780794-1c973c99-c27d-4279-b7d8-ef4ebacba3d9.png)  
+    If you already had a folder at the Path, you can delete it to clone a fresh copy or select a new folder.  
     ![image](https://user-images.githubusercontent.com/30205550/225830596-7008a442-3b78-4a24-8e24-49590ebabab3.png)  
 
 1. In the top menu bar, select "x64." Then select "SysBot.Pokemon.WinForms" as the Startup project. You can choose either "Debug" or "Release".  
