@@ -9,8 +9,9 @@ Due to the dependencies required to run the Z3 solver logic (used to determine R
 ### Building Instructions
 1. Install an IDE. This example uses [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/).
 
-1. Select `Git > Clone Repository` and provide the URL `https://github.com/kwsch/SysBot.NET`. It should pick a folder on your PC by itself. (If you are starting over, you can delete the original SysBot folder on your PC before cloning again.)  
-    ![image](https://user-images.githubusercontent.com/30205550/225780794-1c973c99-c27d-4279-b7d8-ef4ebacba3d9.png)
+1. Select `Git > Clone Repository` and provide the URL `https://github.com/kwsch/SysBot.NET`.  
+    ![image](https://user-images.githubusercontent.com/30205550/225780794-1c973c99-c27d-4279-b7d8-ef4ebacba3d9.png)  
+    ![image](https://user-images.githubusercontent.com/30205550/225830596-7008a442-3b78-4a24-8e24-49590ebabab3.png)  
 
 1. In the top menu bar, select "x64." Then select "SysBot.Pokemon.WinForms" as the Startup project. You can choose either "Debug" or "Release".  
     ![image](https://user-images.githubusercontent.com/30205550/215206866-f7680356-f8e2-4656-8a73-87613a74e96a.png)
