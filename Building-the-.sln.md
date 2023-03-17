@@ -16,8 +16,7 @@ Due to the dependencies required to run the Z3 solver logic (used to determine R
     ![image](https://user-images.githubusercontent.com/30205550/215206866-f7680356-f8e2-4656-8a73-87613a74e96a.png)
 
 1. Open the solution under Solution Explorer. Right-click on the solution and select "Rebuild Solution", or use `Build > Rebuild Solution` from the top menu.  
-    ![image](https://user-images.githubusercontent.com/30205550/225781029-6bc76ed3-ea89-48b4-8f08-4b66ae8cbeb6.png)  
-    ![image](https://user-images.githubusercontent.com/30205550/225823398-da3f8ca8-6308-48f7-a207-1840748f9827.png)  
+    ![image](https://user-images.githubusercontent.com/30205550/225781029-6bc76ed3-ea89-48b4-8f08-4b66ae8cbeb6.png)  ![image](https://user-images.githubusercontent.com/30205550/225823398-da3f8ca8-6308-48f7-a207-1840748f9827.png)  
 
 1. The program will build to the location in the "Output" window at the bottom. Navigate to this Winforms folder to find `SysBot.exe`.  
     ![image](https://user-images.githubusercontent.com/30205550/225823013-27c953df-de21-49a6-bd50-768cf354807f.png)
