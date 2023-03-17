@@ -11,8 +11,8 @@ If you are trying to make a new Pokémon legal, you likely can get away with onl
 You will need to build SysBot.NET. There isn't any getting around it. Refer to the [Building the .sln](https://github.com/kwsch/SysBot.NET/wiki/Building-the-.sln) page for how to get started.
 
 ### Updating PKHeX.Core only  
-1. If SysBot.NET builds without updating NuGet, you can simply build SysBot.NET, then download the [PKHeX Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) and move all required dlls (`PKHeX.Core.dll`, potentially `PKHeX.Drawing.PokeSprite.dll` and `PKHeX.Drawing.dll`) into the running directory.
-2. If SysBot.NET does not build on latest stable PKHeX, you will need to build development PKHeX and move the core dll into NuGet. This is covered on [Bleeding Edge PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins#building). After you have manually updated the NuGet files, you can then build SysBot.NET.
+* If SysBot.NET builds without updating NuGet, you can simply build SysBot.NET, then download the [PKHeX Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) and move all required dlls (`PKHeX.Core.dll`, potentially `PKHeX.Drawing.PokeSprite.dll` and `PKHeX.Drawing.dll`) into the running directory.
+* If SysBot.NET does not build on latest stable PKHeX, you will need to build development PKHeX and move the core dll into NuGet. This is covered on [Bleeding Edge PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins#building). After you have manually updated the NuGet files, you can then build SysBot.NET.
 
 ### Updating PKHeX-Plugins and PKHeX.Core  
 1. Follow the instructions for building [Bleeding Edge PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins#building). This should also have you update PKHeX and the NuGet folder.
