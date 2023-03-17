@@ -24,11 +24,13 @@ Due to the dependencies required to run the Z3 solver logic (used to determine R
     ![image](https://user-images.githubusercontent.com/30205550/225823013-27c953df-de21-49a6-bd50-768cf354807f.png)
 
 ### Building as a Single File  
-Optionally, you can build locally as a single file. This will not allow you to add extra DLLs in the same folder.  
+Optionally, you can build locally as a single file. This will not allow you to add extra DLLs in the same folder, so ensure you have added PKHeX Core to the NuGet folder and any dependencies in the solution prior to publishing.  
 1. Right click on "SysBot.Pokemon.Winforms" in the Solution Explorer and select "Publish."  
-    ![image](https://user-images.githubusercontent.com/30205550/226063171-04b0d7c2-c5e6-4161-ab86-616cfb62d4ad.png)
+    ![image](https://user-images.githubusercontent.com/30205550/226063171-04b0d7c2-c5e6-4161-ab86-616cfb62d4ad.png)  
+
 2. Click on "Show All Settings" and ensure that your configuration uses an x64 profile (Release or Debug are both fine). Select a target location, and check "Produce Single File". Your settings should look like this.  
-    ![image](https://user-images.githubusercontent.com/30205550/226063262-7343dd31-5f89-4e2d-a17b-bc41b83ccd94.png)
+    ![image](https://user-images.githubusercontent.com/30205550/226063262-7343dd31-5f89-4e2d-a17b-bc41b83ccd94.png)  
+
 3. Save your settings and click "Publish". This should build to the folder you selected.  
     ![image](https://user-images.githubusercontent.com/30205550/226063381-70a0538e-38e2-4b46-8759-290a5f0b39a6.png)
 
