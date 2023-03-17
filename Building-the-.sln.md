@@ -15,7 +15,7 @@ You can build this solution with Visual Studio 2022. Use `Git > Clone Repository
 1. Install an IDE. This example uses [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/).
 1. Select "Clone Repository" and provide the link `https://github.com/kwsch/SysBot.NET`.  
     ![image](https://user-images.githubusercontent.com/30205550/225780794-1c973c99-c27d-4279-b7d8-ef4ebacba3d9.png)
-1. Right-click on the solution and select "Rebuild Solution".  
+1. Open the solution under Solution Explorer. Right-click on the solution and select "Rebuild Solution".  
     ![image](https://user-images.githubusercontent.com/30205550/225781029-6bc76ed3-ea89-48b4-8f08-4b66ae8cbeb6.png)
 1. The location that the `exe` is located will be in the "Output" window at the bottom.
 
