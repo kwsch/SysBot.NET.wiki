@@ -17,6 +17,9 @@ Due to the dependencies required to run the Z3 solver logic (used to determine R
 1. In the top menu bar, select "x64." Then select "SysBot.Pokemon.WinForms" as the Startup project. You can choose either "Debug" or "Release".  
     ![image](https://user-images.githubusercontent.com/30205550/215206866-f7680356-f8e2-4656-8a73-87613a74e96a.png)
 
+1. If there have been new changes since you cloned the repository, you can get them by selecting `Git > Pull`. This assumes you haven't made any changes.  
+    ![image](https://user-images.githubusercontent.com/30205550/226114974-f8c44636-c957-414a-a12f-3da528d1c828.png)
+
 1. Open the solution under Solution Explorer. Right-click on the solution and select "Rebuild Solution", or use `Build > Rebuild Solution` from the top menu.  
     ![image](https://user-images.githubusercontent.com/30205550/225781029-6bc76ed3-ea89-48b4-8f08-4b66ae8cbeb6.png)  ![image](https://user-images.githubusercontent.com/30205550/225823398-da3f8ca8-6308-48f7-a207-1840748f9827.png)  
 
@@ -33,5 +36,3 @@ Optionally, you can build locally as a single file. This will not allow you to a
 
 3. Save your settings and click "Publish". This should build to the folder you selected.  
     ![image](https://user-images.githubusercontent.com/30205550/226063381-70a0538e-38e2-4b46-8759-290a5f0b39a6.png)
-
-
