@@ -18,29 +18,28 @@ You are out of luck unless you are able to hack your Switch and install CFW. The
 Many issues people have are already fixed on more recent builds. The most recent release is not the same as the most recent commit! You can build these yourself, or download the [latest build from Project Pokémon](https://projectpokemon.org/home/files/file/4207-sysbotnet-automatic-build/). Please do not report issues unless you are on the latest commit. If you are using a fork, direct questions to the owner of the fork.
 
 **Nothing happens when I try to open SysBot.exe.**  
-This is usually a problem with mismatched DLLs or a bad config.json.
-- Remove your extra `PKHeX.Core.dll` and `PKHeX.Core.Automod.dll` files; you should only be using these if you are willing to risk problems with development builds.
-- You may have to delete config.json and redo your settings if your problem is not with DLLs. You can open your original in a text editor and copy values into the Hub to set up a new bot.
+This is usually a problem with a bad `config.json`.
+- Move your `config.json` to a new folder, then open/close SysBot.exe to generate a new template. You can open your original in a text editor and copy values into the Hub to set up a new bot.
 
 **The game recently updated and now the program no longer works.**  
 Updates frequently require changes to the program. Wait for an update that fixes compatibility and then download the new version of the program from the usual place.
 
 **I am having an error about "Field not found" or "Method not found" every time I try to trade.**  
-Ensure that you have the latest commit. Remove any ``PKHeX.Core.dll`` or ``PKHeX.Core.AutoMod.dll`` files in the SysBot.exe directory; these should only be added if you want to risk unstable development builds. SysBot.exe already contains stable versions of these DLLs.
+This should not be happening on stable releases. If you are running an unstable development build, your PKHeX.Core and Auto-Legality Mod are probably mismatched. Support is not provided for unstable development builds; troubleshoot these errors yourself, revert to the previous stable release, or wait for the next stable release.
 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 **I do not know how to make new event Pokémon legal in SysBot.**  
 - Ensure that you are on the latest commit of SysBot.NET.
 - For new Mystery Gift Pokémon, follow the instructions for setting up ``MGDBPath`` on [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#other-settings).
-- For new Tera Raid Pokémon, you likely only need to [update your PKHeX Core to UNSTABLE development builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing. Remove these cores when a new stable PKHeX/SysBot.NET is released.
-- For new Pokémon GO Pokémon, you can build [PGET](https://github.com/projectpokemon/PoGoEncTool) and extract the pkl files to put in the same folder as SysBot.exe. Remove these pkl files when a new stable PKHeX is released.
+- For new Tera Raid Pokémon, you likely only need to [update your PKHeX Core to UNSTABLE development builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing.
+- For new Pokémon GO Pokémon, you can build [PGET](https://github.com/projectpokemon/PoGoEncTool) and extract the pkl files to put in the same folder as SysBot.exe after building it yourself to get a folder full of separate files. This will not work with stable single-file releases.
 
 **I am seeing empty, garbage, or incorrect trainer data and trainer ID when I connect to SysBot.NET.**  
 **I am seeing language "Hacked" when I connect to SysBot.NET.**  
 **I am getting the error "Trainer data is not valid" when I start my bots.**  
 **The program told me to come here to fix my invalid trainer data problem.**  
 When you first connect, the bot should display your trainer name and 6-digit trainer ID and then check your text speed and language. If you do not see this, this means your RAM is displaced, or you are running an old version of the program on a new update.  
-- RAM shifts are usually due to Edizon's cheat engine (even if no cheats are loaded), Tesla, CaptureSight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting up the game to see if these are the problem; this will not fix the problem if the bot reboots your game. If you still cannot fix the problem after removing the known offenders, you may need to remove everything in the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm if running SWSH). Once you have made those changes, reboot your Switch and try again.
+- RAM shifts are usually due to Edizon's cheat engine (even if no cheats are loaded), Tesla, CaptureSight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting up the game to see if these are the problem; this will not fix the problem if the bot reboots your game. If you still cannot fix the problem after removing the known offenders, remove everything in the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm if running SWSH). Once you have made those changes, reboot your Switch and try again.
 - If the problem is that your program is out-of-date, you either need to figure out how to update it yourself or wait for a new release.
 
 **I instantly get a crash every time I try to connect or start a bot.  
@@ -86,7 +85,7 @@ Certain games have PID/IV correlation that must be respected for legality. If yo
 This is intended behavior since formats that scale Pokémon to level 50 still allow Hyper-Training and moves learned after level 50. See [this page](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F#generating) for how Auto-Legality Mod generates Pokémon.
 
 **I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch.**  
-Your bot was slow to connect to Twitch when it tried to send an Echo. This can happen on spotty internet. This should be fine as long as your bot connects eventually and responds.
+Your bot was slow to connect to Twitch when it tried to send an Echo. This should be fine as long as your bot connects eventually and responds.
 
 **The bot quits working midway through a routine randomly, but works other times.**  
 **My connection keeps dropping even though I have very fast/strong internet!!**  
@@ -101,7 +100,7 @@ Go over the [Discord Integration Troubleshooting](https://github.com/kwsch/SysBo
 This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
 
 **Seed checking only returns an error about z3.**  
-Review the guide and ensure that you have installed z3 properly. Make sure you have the correct version and you have unblocked the dlls. You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed. In rare cases, you may need to take ownership of the dlls on a Windows PC (Google how to do this).
+You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
 **I am getting an error like ``The type initializer for 'SysBot.Base.RecordUtil`1' threw an exception.``**  
 Somehow, the bot is failing to log trades to the text file in `records`. You can bypass the issue by starting over in a new folder, but please provide more information so we can handle this for other users.
