@@ -30,7 +30,7 @@ This should not be happening on stable releases. If you are running an unstable 
 **I am unable to trade or generate a Pokémon that is newly released.**  
 **I do not know how to make new event Pokémon legal in SysBot.**  
 - Ensure that you are on the latest commit of SysBot.NET.
-- For new Mystery Gift Pokémon, follow the instructions for setting up ``MGDBPath`` on [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#other-settings).
+- For new Mystery Gift Pokémon, follow the instructions for setting up ``MGDBPath`` on [Legality Settings](https://github.com/kwsch/SysBot.NET/wiki/Legality#other-settings). If the Pokémon is from Scarlet/Violet, you will need to update PKHeX.Core as well for the date legality restrictions.
 - For new Tera Raid Pokémon, you likely only need to [update your PKHeX Core to UNSTABLE development builds](https://github.com/kwsch/SysBot.NET/wiki/Updating-PKHeX-Core-and-ALM), but do not do this unless you understand what you are doing.
 - For new Pokémon GO Pokémon, you can build [PGET](https://github.com/projectpokemon/PoGoEncTool) and extract the pkl files to put in the same folder as SysBot.exe after building it yourself to get a folder full of separate files. This will not work with stable single-file releases.
 
