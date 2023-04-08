@@ -11,11 +11,11 @@ The following commands are used by the bot if integration is enabled. The comman
 
 ### Info Module
 - `$info`: Lists out the bot information including the owner, uptime, runtime and the versions of `PKHeX.Core` and `Auto Legality Mod` used in the bot. 
-   * This information is very helpful to debug any issues with the bot. However, compiled single-file releases result in gibberish dates for any dependency checking for file timestamp. 
+   * This information is very helpful to debug any issues with the bot, such as errors about PKHeX and Auto-Legality Mod version mismatch.
    * Info also states other metadata information such as number of Guilds the bot is a part of, as well as the number of channels and active users who are in the server.
 
 ### Log Module
-- `$loghere`: A bot admin command which adds logging to the channel this command was used in. This prints all the logs to that channel in real-time.
+- `$loghere`: A bot admin command which adds logging to the channel this command was used in. This prints all the logs to that channel in real-time. Logging can get your bot throttled by Discord; this should only be used sparingly for debugging.
 - `$loginfo`: Shows the logging settings for the bot.
 - `$logclear`: Clears logging for the channel the command is used in.
 - `$logclearall`: Clears all logging settings.
