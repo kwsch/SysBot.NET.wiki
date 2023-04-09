@@ -54,7 +54,7 @@ SysBot.NET has filters for ads, which include periods and certain URL and stream
 Close the program and restart it.
 
 **I see trainer data when I connect and the bot produces messages, but the game is not moving at all.**  
-Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase or USB-Botbase and restart your Switch.
+Dock your joycons and disconnect any extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu. Check the Controller menu from Home screen and ensure that you see a [Pro Controller at the bottom](https://cdn.discordapp.com/attachments/681314564230610985/687475601510236178/unknown.png) when the bot is activated. If you see "No other controllers are connected" after starting the bot, re-install sys-botbase or usb-botbase and restart your Switch.
 
 **The bot does not finish entering the Link Code, enters all 1's in the Link Code, or the Link Code doesn't match.**  
 You may have a weak Wi-Fi connection. If your Wi-Fi network is unable to handle fast keypresses, increase the timing under ``Operation > Timings > KeypressTime``. This will only affect the Link Code, not other button presses.
@@ -89,7 +89,7 @@ Your bot was slow to connect to Twitch when it tried to send an Echo. This shoul
 
 **The bot quits working midway through a routine randomly, but works other times.**  
 **My connection keeps dropping even though I have very fast/strong internet!!**  
-Random changes in the routine are usually due to bad Wi-Fi connection to your router. This is not to be confused with your internet connection; you can have very fast internet but weak Wi-Fi locally in your home. Move the Switch closer to your router. Use USB-Botbase if you do not have a stable connection with sys-botbase over Wi-Fi.
+Random changes in the routine are usually due to bad Wi-Fi connection to your router. This is not to be confused with your internet connection; you can have very fast internet but weak Wi-Fi locally in your home. Move the Switch closer to your router. Use usb-botbase if you do not have a stable connection with sys-botbase over Wi-Fi.
 
 **I am having trouble getting my bot to respond on Discord.**  
 Go over the [Discord Integration Troubleshooting](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration#troubleshooting) section.
