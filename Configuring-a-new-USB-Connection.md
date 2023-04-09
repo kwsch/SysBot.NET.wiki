@@ -6,10 +6,10 @@ You must follow every step in **EXACTLY THE RIGHT ORDER**. Do not skip any steps
 ## Setup  
 To use USB-Botbase:
 
-1. Download [usb-botbase.7z](https://github.com/Koi-3088/USB-Botbase/releases/latest) from Koi-3088's fork.
+1. Download [sys-usb-botbase.7z](https://github.com/Koi-3088/sys-usb-botbase/releases/latest) from Koi-3088's fork.
 1. Download and use [Zadig](http://www.unitrunker.com/zadig.html) to install the libusbK driver for your Switch.
 1. Download and install [libusb filters](http://www.mediafire.com/file/wdx5lu4c37sm1cv/libusb-win32-devel-filter-1.2.6.0.exe/file).
-1. Copy the contents of the extracted `usb-botbase.7z` file to the root of your SD card. The `atmosphere` folder should be copied to where you see an existing `atmosphere` folder in root. Look in your SD card at the `atmosphere/contents/430000000000000B` directory to check that you did it correctly.  
+1. Copy the contents of the extracted `sys-usb-botbase.7z` file to the root of your SD card. The `atmosphere` folder should be copied to where you see an existing `atmosphere` folder in root. Look in your SD card at the `atmosphere/contents/430000000000000B` directory to check that you did it correctly.  
     ![image](https://user-images.githubusercontent.com/30205550/215216731-3876371f-e700-44ae-a1e3-424332d1b317.png)    
 1. Reboot to payload, boot back into Atmosphere.
 1. Connect your Switch via a USB cable to your computer. Wait until the right JoyCon flashes blue to indicate USB-Botbase has initialized. (If it does not blink blue, you haven't installed USB-Botbase correctly. Try step 4 again.)
