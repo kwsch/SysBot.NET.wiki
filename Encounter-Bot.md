@@ -1,5 +1,9 @@
 ## Configuration
-* Under the Hub tab, set the **EncounteringType** you want to run.
+* Under the Hub tab, set the **EncounteringType** you want to run for Line and Reset bots.
+* **ContinueAfterMatch**: Settings to tell the program what to do when a match is found.  
+    * `StopExit`: Stop upon finding a match.
+    * `PauseWaitAcknowledge`: Wait for the user to respond on Discord. Typing `$toss` will skip the match and continue searching.
+    * `Continue`: Continue searching even if a match is found.
 * Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Stop-Conditions) to tell the bot what kind of Pokémon to target.
 * These programs were intended for undocked Switches. If encounters are sluggish, run the program while undocked.
 
