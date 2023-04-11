@@ -1,3 +1,5 @@
+**This bot functions in Sword/Shield only.**
+
 ## Vertical Mode (Optimized for Glimwood Tangle)
 Back yourself up against a wall at the bottom of your screen. Starting in this mode will force your character to walk down until it hits the wall. Ensure that you do not drift left or right during this process.  
 - Set **EncounteringType** to VerticalLine.  
