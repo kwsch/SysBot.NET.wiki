@@ -3,7 +3,8 @@
 ## Configuration  
 There are additional settings under the `EncounterSWSH > Fossil` section of the Hub. 
 * **Species**: The fossil species that you want the bot to revive. It's best to only have the pieces for the one you want to reduce button clicks.
-* **InjectWhenEmpty**: Tells the bot to reset to your inventory to the state it was in when the bot was first started. This results in the bot always having access to fossils whenever it runs low. If this option is disabled, the bot will stop running once all fossil pieces are exhausted.
+* **InjectWhenEmpty**: Tells the bot to reset to your inventory to the state it was in when the bot was first started if you run out of fossil pieces. If this option is disabled, the bot will reboot the game instead. 
+    * If you want Fossil Bot to reset the game to restore fossil pieces, you will need ldn_mitm. See [Bot Startup](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details) for information about this sysmodule.
 
 ## In Game Setup
 1. The bot will receive fossils in the first slot of your first box. **HAVE A FULL PARTY.** If this slot is occupied, the bot will dump the Pokémon in the "saved" folder.
