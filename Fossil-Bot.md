@@ -6,7 +6,7 @@ There are additional settings under the `EncounterSWSH > Fossil` section of the 
 * **InjectWhenEmpty**: Tells the bot to reset to your inventory to the state it was in when the bot was first started. This results in the bot always having access to fossils whenever it runs low. If this option is disabled, the bot will stop running once all fossil pieces are exhausted.
 
 ## In Game Setup
-1. The bot will receive fossils in the first slot of your first box. **HAVE A FULL PARTY.** If this slot is occupied, the bot will dump the Pokémon in the "save" folder.
+1. The bot will receive fossils in the first slot of your first box. **HAVE A FULL PARTY.** If this slot is occupied, the bot will dump the Pokémon in the "saved" folder.
 1. "Send Pokemon to Box" setting should be enabled.
 1. Setting nicknames for Pokemon should be disabled.
 1. Text speed should be set to "Fast."
