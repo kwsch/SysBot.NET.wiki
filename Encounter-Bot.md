@@ -5,6 +5,7 @@
     * `PauseWaitAcknowledge`: Wait for the user to respond on Discord. Typing `$toss` will skip the match and continue searching.
     * `Continue`: Continue searching even if a match is found.
 * Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Stop-Conditions) to tell the bot what kind of Pokémon to target.
+* If added to Discord, the bot can be configured to send matches to echo channels.  See [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) for how to set this up.
 * These programs were intended for undocked Switches. If encounters are sluggish, run the program while undocked.
 
 ## In-Game Setup
