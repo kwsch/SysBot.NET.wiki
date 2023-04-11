@@ -1,4 +1,3 @@
-## LegendaryDogs  
 This walks up, starts a battle with Zacian, Zamazenta, or Calyrex, waits through the cutscene, and runs away if it does not match the Stop Conditions.  
 
 ### Setup
