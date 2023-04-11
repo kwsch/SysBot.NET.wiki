@@ -1,7 +1,7 @@
 **This bot functions in Sword/Shield only.**
 
 ## Configuration  
-This is under the `EncounterSWSH > Fossil` section of the Hub. 
+There are additional settings under the `EncounterSWSH > Fossil` section of the Hub. 
 * **Species**: The fossil species that you want the bot to revive. It's best to only have the pieces for the one you want to reduce button clicks.
 * **InjectWhenEmpty**: Tells the bot to reset to your inventory to the state it was in when the bot was first started. This results in the bot always having access to fossils whenever it runs low. If this option is disabled, the bot will stop running once all fossil pieces are exhausted.
 
