@@ -1,8 +1,5 @@
 **This bot functions in Sword/Shield only.**
 
-## Configuration  
-This uses the standard options for [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot#configuration).
-
 ## In-Game Setup  
 - Set ``Send to Boxes`` in the in-game options to Automatic.
 - The bot will receive eggs in the first slot of your first box. **HAVE A FULL PARTY.** If this slot is occupied, the bot will dump the Pokémon in the "save" folder.
