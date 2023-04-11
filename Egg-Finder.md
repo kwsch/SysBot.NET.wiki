@@ -1,8 +1,7 @@
 **This bot functions in Sword/Shield only.**
 
 ## Configuration  
-* Set up your [Stop Conditions](https://github.com/kwsch/SysBot.NET/wiki/Stop-Conditions) to tell the bot what kind of Pokémon to target.
-* If added to Discord, the bot can be configured to send matches to echo channels.  See [Discord Integration](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration) for how to set this up.
+This uses the standard options for [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot#configuration).
 
 ## In-Game Setup  
 - Set ``Send to Boxes`` in the in-game options to Automatic.
