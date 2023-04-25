@@ -22,7 +22,7 @@ This is usually a problem with a bad `config.json`.
 - Move your `config.json` to a new folder, then open/close SysBot.exe to generate a new template. You can open your original in a text editor and copy values into the Hub to set up a new bot.
 
 **The game recently updated and now the program no longer works.**  
-Updates frequently require changes to the program. Wait for an update that fixes compatibility and then download the new version of the program from the usual place.
+You should be getting an error in the logs about how the expected game version does not match. An older version of the program cannot know about a newer version of the game that came out after it. Wait for an update that fixes compatibility and then download the new version of the program from the usual place.
 
 **I am having an error about "Specified argument was out of the range of valid values (Parameter 'size')" when connecting.**  
 ![image](https://user-images.githubusercontent.com/30205550/234280709-c762bc17-50bf-4b12-a45a-43550787c506.png)  
