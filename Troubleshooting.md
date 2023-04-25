@@ -24,6 +24,10 @@ This is usually a problem with a bad `config.json`.
 **The game recently updated and now the program no longer works.**  
 Updates frequently require changes to the program. Wait for an update that fixes compatibility and then download the new version of the program from the usual place.
 
+**I am having an error about "Specified argument was out of the range of valid values (Parameter 'size')" when connecting.**  
+![image](https://user-images.githubusercontent.com/30205550/234280709-c762bc17-50bf-4b12-a45a-43550787c506.png)  
+This is happening because you are not on the latest version of sys-botbase or usb-botbase. Go to [Bot Startup](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#general-program-usage) and find the link to the latest version. Restart your Switch after installing.
+
 **I am having an error about "Field not found" or "Method not found" every time I try to trade.**  
 This should not be happening on stable releases. If you are running an unstable development build, your PKHeX.Core and Auto-Legality Mod are probably mismatched. Support is not provided for unstable development builds; troubleshoot these errors yourself, revert to the previous stable release, or wait for the next stable release.
 
