@@ -25,6 +25,12 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
    * **SetAllLegalRibbons**: attempts to add all legal ribbons according to PKHeX legality.
    * **SetMatchingBalls**: applies a legal Pokéball that matches the color of the Pokémon.
    * **ForceSpecifiedBall**: allows the user to attempt to specify a legal Pokéball by including it as a line in their set. This should be used as `Ball: Level Ball`.
+   * **PrioritizeEncounters**: sets the priority of encounter types to attempt. All 5 encounter types must be present; if any are missing, the program will add missing ones back in the following order. The program must be restarted after configuring this setting.
+       * Egg: hatched eggs
+       * Slot: encounter slots (e.g. tall grass), GO Pokémon
+       * Static: static encounters, fixed encounters (SV), and Raid encounters (SWSH/SV)
+       * Mystery: Mystery Gift, including HOME gifts
+       * Trade: in-game NPC trades
    * **UseXOROSHIRO**: generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper-Trained afterwards.
    * **SetBattleVersion**: If enabled, bot will set all past-generation Pokémon as Battle Ready for games that support it (currently only SWSH). This allows past-gen Pokémon to be used in competitive play, but limits moves that are available to SWSH only.
    * **EnableEasterEggs**: Tells the bot to replace illegal sets with Easter Egg joke Pokémon instead.
