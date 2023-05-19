@@ -19,6 +19,7 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
       * - A Wonder Card is NOT a pk8/pb8 file; putting pk8/pb8 files into this directory will not work. The file extension should be wc8/wb8.
       * Restart the program after configuring an MGDBPath.
    * **PrioritizeGame** / **PrioritizeGameVersion**:
+       * Note that targeting any game that is not the current game will result in invalid HOME data; recommended setting is for **PrioritizeGame** as `True` and **PrioritizeGameVersion** as `Any`.
        * If **PrioritizeGame** is set to `False`, ALM will ignore **PrioritizeGameVersion** and look for Pokémon encounters starting from the most recent game to the oldest game.
        * If **PrioritizeGame** is set to `True` and **PrioritizeGameVersion** is set to `Any`, ALM will try to generate a Pokémon from the current loaded save game version first before checking other games.
        * If **PrioritizeGame** is set to `True` and **PrioritizeGameVersion** is set to a specific game, ALM will try to generate a Pokémon from that game first.
@@ -37,4 +38,4 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
    * **AllowTrainerDataOverride**: Allows usage of the `OT:`, `TID:`, `SID:`, and `OTGender` fields.
    * **AllowBatchCommands**: Enables use of Batch Editor commands for further customization.
    * **Timeout**: Maximum time in seconds to spend generating from a Showdown set before canceling. This prevents difficult sets from freezing the bot. Default time is 15 seconds.
-   * **ResetHOMETracker**: zeroes out the [HOME tracker](https://projectpokemon.org/home/forums/topic/56296-read-home-tracker-value/) for traded and cloned Pokémon.
+   * **ResetHOMETracker**: zeroes out the [HOME tracker](https://projectpokemon.org/home/forums/topic/56296-read-home-tracker-value/) for traded and cloned Pokémon. It is recommended to leave this disabled; erasing HOME trackers for Pokémon originating from outside the current game will result in invalid HOME data.
