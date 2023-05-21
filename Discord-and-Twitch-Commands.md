@@ -33,12 +33,20 @@ The following commands are used by the bot if integration is enabled. The comman
 - `$startclear`: Clears trade start messages for the channel the command is used in.
 - `$startclearall`: Clears all trade start settings.
 
-### Sudo Module
+### Sudo Module  
+Allows managing different kinds of bans and blacklists.
+#### Bans by Discord user ID  
 - `$blacklist`: Disallows a `@user` by Discord account from accessing the bot.
+- `$blacklistComment <Discord ID> <comment>`: Adds a comment for a blacklisted Discord ID.
 - `$unblacklist`: Removes a blacklist on a specified Discord user.
 - `$blacklistid`: Disallows a user by Discord user ID from accessing the bot.
 - `$unblacklistid`: Removes a blacklist on a specified Discord user ID.
 - `$blacklistsummary`: Prints a list of blacklisted Discord users.
+#### Bans by Nintendo ID  
+- `$banID`: Disallows a user by Nintendo ID from using the bot (instantly quits when found).
+- `$bannedIDComment <Nintendo ID> <comment>`: Adds a comment for a banned NID.
+- `$unbanID`: Removes a ban on a specified online Nintendo ID.
+- `$bannedIDSummary`: Prints a list of banned Nintendo IDs.
 
 ### Owner Module
 - `$addsudo`: A bot admin command to grant admin powers to a `@user`. Use with caution.
