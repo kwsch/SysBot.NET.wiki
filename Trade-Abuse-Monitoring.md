@@ -4,6 +4,8 @@ This is fully implemented for SWSH trade bots. LA, BDSP, and SV trade bots are o
 
 Users will get an error about **SuspiciousActivity**. You will have to check the logs to find the exact reason to decide if any penalties are needed.
 
+Refer to the [Discord and Twitch Commands](https://github.com/kwsch/SysBot.NET/wiki/Discord-and-Twitch-Commands#trade-abuse-monitoring) page to learn how to remove users who have flagged this detection.
+
 ### Trade Cooldown  
 This is a limit on how often a user may trade with the bot.
 - **TradeCooldown**: Bot will alert if a user is detected in-game multiple times in less than this setting's value in minutes.
