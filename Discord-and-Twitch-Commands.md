@@ -47,6 +47,9 @@ Allows managing different kinds of bans and blacklists.
 - `$bannedIDComment <Nintendo ID> <comment>`: Adds a comment for a banned NID.
 - `$unbanID`: Removes a ban on a specified online Nintendo ID.
 - `$bannedIDSummary`: Prints a list of banned Nintendo IDs.
+#### Trade Abuse Monitoring  
+- `$forget`: Removes an online Nintendo ID from the lists of previously encountered users.
+- `$prevuser`: Prints a list of previously encountered users (may not work if list is very long).
 
 ### Owner Module
 - `$addsudo`: A bot admin command to grant admin powers to a `@user`. Use with caution.
