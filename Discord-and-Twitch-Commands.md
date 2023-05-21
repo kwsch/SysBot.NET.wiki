@@ -35,10 +35,10 @@ The following commands are used by the bot if integration is enabled. The comman
 
 ### Sudo Module
 - `$blacklist`: Disallows a `@user` by Discord account from accessing the bot.
-- `$unblacklist`: Removes a blacklist on a specified user.
+- `$unblacklist`: Removes a blacklist on a specified Discord user.
 - `$blacklistid`: Disallows a user by Discord user ID from accessing the bot.
 - `$unblacklistid`: Removes a blacklist on a specified Discord user ID.
-- `$blacklistsummary`: Prints a list of blacklisted users.
+- `$blacklistsummary`: Prints a list of blacklisted Discord users.
 
 ### Owner Module
 - `$addsudo`: A bot admin command to grant admin powers to a `@user`. Use with caution.
