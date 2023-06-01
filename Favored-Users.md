@@ -1,13 +1,13 @@
 Twitch and Discord integrations allow particular users to be favored and gain earlier positions in the queue. Twitch checks for subscribers, while Discord checks for particular roles.
 
-Minimum values for favoritism are enforced by the program to ensure that unfavored users are still processed. Favoritism activates when there are more than 15 users in the queue. It does not place new users immediately at the front, but in a better position in line.
+Minimum values for favoritism are enforced by the program to ensure that unfavored users are still processed. Favoritism activates when there are more than 2 users in the queue. It does not place new users immediately at the front, but in a better position in line.
 
 **It is recommended to use the default settings with Exponential mode selected. Modifying these values without modeling the formulas first may lead to undesirable results!**
 
 ## Settings  
 * **FavoredMode**: Determines how the insertion position of favored users is calculated. "None" will prevent any favoritism from being applied. See the following settings for details on Exponent" and "Multiply" modes.
-* **Exponent**: Favored users are inserted after (unfavored users)^(exponent) unfavored users.
-* **Multiply**: Favored users are inserted after (unfavored users)*(multiply) unfavored users.
+* **Exponent**: Favored users are inserted after (unfavored users)^(exponent) unfavored users. This mode skips favored users earlier in larger queues.
+* **Multiply**: Favored users are inserted after (unfavored users)*(multiply) unfavored users. For example, setting this to 0.1 allows inserting at the 10% position in line. This mode skips favored users earlier in shorter queues.
 * **MinimumFreeAhead**: Number of unfavored users to not skip over.
 * **Integration > Discord > RoleFavored**: List of Discord roles favored by the bot. This works just like the other Discord role settings. Roles are case-sensitive and must be entered exactly.
 
