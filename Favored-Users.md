@@ -6,8 +6,8 @@ Minimum values for favoritism are enforced by the program to ensure that unfavor
 
 ## Settings  
 * **FavoredMode**: Determines how the insertion position of favored users is calculated. "None" will prevent any favoritism from being applied. See the following settings for details on Exponent" and "Multiply" modes.
-* **Exponent**: Favored users are inserted after (unfavored users)^(exponent) unfavored users. This mode skips favored users earlier in larger queues.
-* **Multiply**: Favored users are inserted after (unfavored users)*(multiply) unfavored users. For example, setting this to 0.1 allows inserting at the 10% position in line. This mode skips favored users earlier in shorter queues.
+* **Exponent**: Favored users are inserted after (unfavored users)^(exponent) unfavored users. If there are 100 users and the exponent is 0.5, then favored users will be inserted at position 100^0.5 or at position 10.
+* **Multiply**: Favored users are inserted after (unfavored users)*(multiply) unfavored users. If there are 100 users and the multiplier is 0.5, then favored users will be inserted at position 100*0.5 or at position 50.
 * **MinimumFreeAhead**: Number of unfavored users to not skip over.
 * **Integration > Discord > RoleFavored**: List of Discord roles favored by the bot. This works just like the other Discord role settings. Roles are case-sensitive and must be entered exactly.
 
