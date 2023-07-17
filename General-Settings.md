@@ -16,7 +16,10 @@ Settings are saved when you hit Start, and are also saved when you close the pro
 
 ## Settings  
 These are settings that apply to multiple bots and may be scattered around the Hub.
-* **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings.
+* **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings. This does not work in Scarlet/Violet.
+* **LoggingEnabled**: If set to true, the program will keep text logs in the `logs` folder for troubleshooting. Restart to apply changes.
+* **MaxArchiveFiles**: This controls the number of old text logs to retain. Set this to 0 or a negative number to disable log cleanup entirely. Restart to apply changes.
+* **AntiIdle**: The bot will press ``B`` periodically to keep the Switch from going into sleep mode. You can also disable sleep through the Switch settings. This does not work in Scarlet/Violet.
 * **ScreenOff**: Every bot has this setting, which turns the screen off when the bot is started and turns the screen back on when the bot is stopped.
 * **EmitCountsOnStatusCheck**: When enabled, the bot's counts will be displayed in `$status`.
 
