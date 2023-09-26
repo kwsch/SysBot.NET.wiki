@@ -27,6 +27,7 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
    * **SetMatchingBalls**: applies a legal Pokéball that matches the color of the Pokémon.
    * **ForceSpecifiedBall**: allows the user to attempt to specify a legal Pokéball by including it as a line in their set. This should be used as `Ball: Level Ball`.
    * **ForceLevel100for50**: assumes level 50 sets are actually level 100 competitive sets. Disable this if you want level 50 sets to be treated as level 50 sets.
+   * **AllowHOMETransferGeneration**: allows creating Pokémon that must be imported from HOME and would require a HOME tracker. If this is enabled and a Pokémon requiring a HOME tracker is created, it will not be able to enter HOME.
    * **PrioritizeEncounters**: sets the priority of encounter types to attempt. All 5 encounter types must be present; if any are missing, the program will add missing ones back in the following order. The program must be restarted after configuring this setting.
        * Egg: hatched eggs
        * Slot: encounter slots (e.g. tall grass), GO Pokémon
