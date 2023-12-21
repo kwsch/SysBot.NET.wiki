@@ -4,8 +4,6 @@ This bot behaves similar to the Link Trade bot, scheduling a trading session wit
 
 * The bot will wait until the trade partner shows something, then will exit the trade.
 
-You may need the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) if you are still having problems with z3.
-
 Seed check results will be sent to the user in private DMs. The bot will show the seed and IV spreads for all 5 possible flawless IV counts. IV count = star level for promo dens, IV count = star count - 1 for regular dens (minimum 1 flawless IV).
 
 ## Settings
