@@ -1,9 +1,7 @@
 ## Building SysBot.Pokemon
 
-Due to the dependencies required to run the Z3 solver logic (used to determine Raid Seeds for the Seed Check bot), any project using the SysBot.Pokemon project must be built with the x64 build option. Do not use AnyCPU.
-
 ### Before Building
-* Ensure you have [.NET 7.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) installed.
+* Ensure you have [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) installed.
 * This need to be the Build App; Runtime is not sufficient.
 
 ### Building Instructions
@@ -24,7 +22,7 @@ Due to the dependencies required to run the Z3 solver logic (used to determine R
     ![image](https://user-images.githubusercontent.com/30205550/225781029-6bc76ed3-ea89-48b4-8f08-4b66ae8cbeb6.png)  ![image](https://user-images.githubusercontent.com/30205550/225823398-da3f8ca8-6308-48f7-a207-1840748f9827.png)  
 
 1. The program will build to the location in the "Output" window at the bottom. Navigate to this Winforms folder to find `SysBot.exe`.  
-    ![image](https://user-images.githubusercontent.com/30205550/225823013-27c953df-de21-49a6-bd50-768cf354807f.png)
+    ![image](https://github.com/kwsch/SysBot.NET/assets/30205550/6659aaad-0735-41ae-b419-9a8ba8439127)
 
 ### Building as a Single File  
 Optionally, you can build locally as a single file. This will not allow you to add extra DLLs in the same folder, so ensure you have added PKHeX Core to the NuGet folder and any dependencies in the solution prior to publishing.  
@@ -32,7 +30,6 @@ Optionally, you can build locally as a single file. This will not allow you to a
     ![image](https://user-images.githubusercontent.com/30205550/226063171-04b0d7c2-c5e6-4161-ab86-616cfb62d4ad.png)  
 
 2. Click on "Show All Settings" and ensure that your configuration uses an x64 profile (Release or Debug are both fine). Select a target location, and check "Produce Single File". Your settings should look like this.  
-    ![image](https://user-images.githubusercontent.com/30205550/226063262-7343dd31-5f89-4e2d-a17b-bc41b83ccd94.png)  
+    ![image](https://github.com/kwsch/SysBot.NET/assets/30205550/c4ea1cca-8b77-45fa-8127-5070ee30252d)
 
-3. Save your settings and click "Publish". This should build to the folder you selected.  
-    ![image](https://user-images.githubusercontent.com/30205550/226063381-70a0538e-38e2-4b46-8759-290a5f0b39a6.png)
+3. Save your settings and click "Publish". This should build to the folder you selected.
