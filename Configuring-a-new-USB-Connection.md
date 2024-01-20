@@ -7,7 +7,7 @@ You must follow every step in **EXACTLY THE RIGHT ORDER**. Do not skip any steps
 To use usb-botbase:
 
 1. Download the [usb-botbase .7z file](https://github.com/Koi-3088/usb-botbase/releases/latest) from Koi-3088's fork.
-1. Download and use [Zadig](http://www.unitrunker.com/zadig.html) to install the libusbK driver for your Switch.
+1. Download and use [Zadig](https://zadig.akeo.ie/) to install the libusbK driver for your Switch.
 1. Download and install [libusb filters](http://www.mediafire.com/file/wdx5lu4c37sm1cv/libusb-win32-devel-filter-1.2.6.0.exe/file).
 1. Copy the contents of the extracted `.7z` file to the root of your SD card. The `atmosphere` folder should be copied to where you see an existing `atmosphere` folder in root. Look in your SD card at the `atmosphere/contents/430000000000000B` directory to check that you did it correctly.  
     ![image](https://user-images.githubusercontent.com/30205550/215216731-3876371f-e700-44ae-a1e3-424332d1b317.png)    
