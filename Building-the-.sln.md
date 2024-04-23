@@ -12,8 +12,8 @@
     If you already had a folder at the Path, you can delete it to clone a fresh copy or select a new folder.  
     ![image](https://user-images.githubusercontent.com/30205550/225830596-7008a442-3b78-4a24-8e24-49590ebabab3.png)  
 
-1. In the top menu bar, select "x64." Then select "SysBot.Pokemon.WinForms" as the Startup project. You can choose either "Debug" or "Release".  
-    ![image](https://user-images.githubusercontent.com/30205550/215206866-f7680356-f8e2-4656-8a73-87613a74e96a.png)
+1. In the top menu bar, select "SysBot.Pokemon.WinForms" as the Startup project. You can choose either "Debug" or "Release".  
+    ![image](https://github.com/kwsch/SysBot.NET/assets/30205550/a6080615-6652-429e-980a-736033a75bfd)
 
 1. If there have been new changes since you cloned the repository, you can get them by selecting `Git > Pull`. This assumes you haven't made any changes.  
     ![image](https://user-images.githubusercontent.com/30205550/226114974-f8c44636-c957-414a-a12f-3da528d1c828.png)
