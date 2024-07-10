@@ -105,9 +105,6 @@ Go over the [Discord Integration Troubleshooting](https://github.com/kwsch/SysBo
 **RaidBot keeps crashing whenever it opens the raid.**  
 This is often a symptom of sideloading files via layeredfs. Read the [Raid Bot page](https://github.com/kwsch/SysBot.NET/wiki/Raid-Bot) carefully.
 
-**Seed checking only returns an error about z3.**  
-You may need to check that you have the most recent [Visual C++ Redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) installed.
-
 **I am getting an error like ``The type initializer for 'SysBot.Base.RecordUtil`1' threw an exception.``**  
 Somehow, the bot is failing to log trades to the text file in `records`. You can bypass the issue by starting over in a new folder, but please provide more information so we can handle this for other users.
 
@@ -120,11 +117,6 @@ You must have access to the Y menu first by beating the first gym and going down
 This is a mismatch between the program and game. Ensure that you are on the latest version of SysBot.NET (re-download it to be sure) and you have updated the game to the latest online version. You should be running BDSP mode for BDSP (see [Bot Startup](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode)).
 
 ## Scarlet/Violet Issues
-
-**My bot keeps ending up in Union Circle or Raids.**  
-**My bot keeps accidentally opening the News in the Poké Portal.**  
-**My bot is having trouble loading and orienting itself in the Poké Portal.**  
-Make sure you are on the latest release. Do not put your character in a town. Stand on the beach where you fight Nemona or out at sea where you do not have a lot of surrounding objects. If you do not want to move your character or continue to have the problem, you can increase `Timings > ExtraTimeLoadPortal`, which will make each trade loop slower but should give you more time to load the Poké Portal to avoid a desync.
 
 **People say they are receiving the wrong Pokémon from Ledy Distribution and everything else about my setup is correct.**  
 Your game may be taking longer than expected to load the box. You can increase `Timings > ExtraTimeOpenBox` to give it more time to load the box.
