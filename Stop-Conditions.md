@@ -4,6 +4,7 @@ These settings need be configured for Fossil Bot, Egg Bot, and Encounter Bot to 
 * **TargetNature**: Stop only on Pokémon with a specific nature. If set to "Random", it will allow any nature.
 * **TargetMinIVs** / **TargetMaxIVs**: Allows you to specify minimum and maximum IVs you want the bot to search for. When defining a spread, use "x" for unchecked IVs and "/" as a separator. By default, TargetIVs is empty and the bot will not check any IVs.
 * **ShinyTarget**: Allows you to specify the type of shiny to stop on. "DisableOption" ignores the shiny status.
+* **HeightTarget**: Allows you to specify a size filter, such as 0 Height or 255 Height. This does nothing in SWSH, but can affect mark eligibility in games from SV onward. "DisableOption" ignores the Height.
 * **MarkOnly**: Only stops on Pokémon with a [Mark](https://bulbapedia.bulbagarden.net/wiki/Mark) if set to "true".
 * **UnwantedMarks**: List of marks to ignore, separated by commas. This should be a case-sensitive list of Mark names separated by commas like `Fishing Mark, Uncommon Mark, Dawn Mark`. Restart the program after adding your settings.
 * **CaptureVideoClip** / **ExtraTimeWaitCaptureVideo**: If enabled, the bot will hold Capture to record a 30 second video clip when it finds a target. Adjust the time in milliseconds if you want it to wait longer after a match. Beware that many encounters are detected before the Pokémon is visible on screen.
