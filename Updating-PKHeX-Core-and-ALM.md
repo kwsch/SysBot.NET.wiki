@@ -16,7 +16,8 @@ You will need to build SysBot.NET. There isn't any getting around it. Refer to t
 * If updating PKHeX.Core alone causes problems with Auto-Legality Mod, you will have to update both (see the section below).
 
 ### Updating PKHeX-Plugins and PKHeX.Core  
-1. Follow the instructions for building [Bleeding Edge PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins#building). This should also have you update PKHeX and the NuGet folder.
+1. Follow the instructions for building [Bleeding Edge PKHeX-Plugins](https://github.com/santacrab2/PKHeX-Plugins?tab=readme-ov-file#building). This should also have you update PKHeX and the NuGet folder.
+1. SysBot.NET uses @santacrab2's fork of [PKHeX-Plugins](https://github.com/santacrab2/PKHeX-Plugins), `cherrytree` branch.
 1. If you updated your NuGet folder for PKHeX correctly, building SysBot.NET should automatically pull the latest PKHeX Core version.
    - If `PKHeX.Drawing.PokeSprite.dll` and `PKHeX.Drawing.dll` have been updated since last stable, you may need to add these to `SysBot.Pokemon\deps`.
 1. To update Auto-Legality Mod, place the `PKHeX.Core.AutoMod.dll` you built into `SysBot.Pokemon\deps` folder in the SysBot.NET repo.
