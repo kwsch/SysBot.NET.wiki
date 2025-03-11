@@ -1,7 +1,7 @@
 ## Building SysBot.Pokemon
 
 ### Before Building
-* Ensure you have [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) installed.
+* Ensure you have [.NET 9.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) installed.
 * This need to be the Build App; Runtime is not sufficient.
 
 ### Building Instructions
