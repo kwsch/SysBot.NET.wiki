@@ -22,7 +22,7 @@
     ![image](https://user-images.githubusercontent.com/30205550/225781029-6bc76ed3-ea89-48b4-8f08-4b66ae8cbeb6.png)  ![image](https://user-images.githubusercontent.com/30205550/225823398-da3f8ca8-6308-48f7-a207-1840748f9827.png)  
 
 1. The program will build to the location in the "Output" window at the bottom. Navigate to this Winforms folder to find `SysBot.exe`.  
-    ![image](https://github.com/kwsch/SysBot.NET/assets/30205550/6659aaad-0735-41ae-b419-9a8ba8439127)
+    ![image](https://github.com/user-attachments/assets/1ad1a86d-60e3-4b7b-9fe5-3b168be2affe)
 
 ### Building as a Single File  
 Optionally, you can build locally as a single file. This will not allow you to add extra DLLs in the same folder, so ensure you have added PKHeX Core to the NuGet folder and any dependencies in the solution prior to publishing.  
