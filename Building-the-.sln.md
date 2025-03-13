@@ -30,6 +30,6 @@ Optionally, you can build locally as a single file. This will not allow you to a
     ![image](https://user-images.githubusercontent.com/30205550/226063171-04b0d7c2-c5e6-4161-ab86-616cfb62d4ad.png)  
 
 2. Click on "Show All Settings" and ensure that your configuration uses an x64 profile (Release or Debug are both fine). Select a target location, and check "Produce Single File". Your settings should look like this.  
-    ![image](https://github.com/kwsch/SysBot.NET/assets/30205550/c4ea1cca-8b77-45fa-8127-5070ee30252d)
+    ![image](https://github.com/user-attachments/assets/bd55a0d6-36c5-4bc9-a35c-d570c23b49ec)
 
 3. Save your settings and click "Publish". This should build to the folder you selected.
