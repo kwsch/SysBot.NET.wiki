@@ -18,7 +18,12 @@ This page is specifically for troubleshooting connection problems with **sys-bot
 # Step-by-Step  
 The vast majority of connection issues are one of these problems. Please read through each step carefully and make sure you have set everything up correctly.
 
-### 1. **Ping your Switch's IP.**  
+### 1. **Check that your IP is correct.**  
+Open the Homebrew Menu and press the Y button.  
+    ![image](https://user-images.githubusercontent.com/30205550/125880017-b11a034f-657a-49cd-9030-87cc9a0935e6.png)  
+    The IP underlined in red is the one you should be using when you create a new bot or configure LiveHex. Ignore the port you see here.
+
+### 2. **Ping your Switch's IP.**  
 This is a quick way to check if your computer is able to communicate with your Switch.  
     Open Command Prompt. You can press `Ctrl + R` and then and enter "cmd", or right-click the Start Menu and select "Command Prompt."  
         ![image](https://user-images.githubusercontent.com/30205550/125878640-41b24665-911b-468a-8e82-aafa364be83e.png)  
@@ -26,18 +31,13 @@ This is a quick way to check if your computer is able to communicate with your S
     ![image](https://user-images.githubusercontent.com/30205550/125879141-7f9a68bf-8580-48fa-ade5-031f290cc9c4.png)  
     A failure can indicate any of the following problems is present, but generally means you are not on the same network or your IP is incorrect. If you succeed but still cannot connect, this may be a problem with a dual-band router or you are connecting to some other device on your network that is not your Switch.
 
-### 2. **Check that you have sys-botbase installed.**  
+### 3. **Check that you have sys-botbase installed.**  
 Look in your SD card at the `atmosphere/contents/430000000000000B` directory.  
      ![image](https://user-images.githubusercontent.com/30205550/215208909-7f1f4480-06b2-4d61-aba1-a71e4d8863ca.png)  
      The current release of sys-botbase should have an exefs.nsp that is 94 kb in size. If you do not see this, ensure that you have installed the latest [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) correctly. You should download the `zip` file and extract everything inside it to the root of your SD card (where you see `atmosphere`, `bootloader`, and `Nintendo` folders). **Make sure you restart your Switch afterwards.**  
 
-### 3. **Check that your HOME button on the left joycon blinks blue as Wi-Fi establishes.**  
+### 4. **Check that your HOME button on the left joycon blinks blue as Wi-Fi establishes.**  
 Dock your joycons and wait while the Switch is turning on. Wait until Wi-Fi connects, and watch for the button to turn blue. If it doesn't turn blue, go back to the previous step; you do not have sys-botbase installed correctly.
-
-### 4. **Check that your IP is correct.**  
-Open the Homebrew Menu and press the Y button.  
-    ![image](https://user-images.githubusercontent.com/30205550/125880017-b11a034f-657a-49cd-9030-87cc9a0935e6.png)  
-    The IP underlined in red is the one you should be using when you create a new bot or configure LiveHex. Ignore the port you see here.
 
 ### 5. **Check that your port is 6000.**  
 Both programs should have 6000 as a default. This should not be changed.
