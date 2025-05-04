@@ -30,7 +30,7 @@ These should be adjusted if your Switch takes more time than usual to click cert
 
 ## Miscellaneous Time Settings
 * **KeypressTime**: Sets the time in milliseconds per keypress in Switch Menus such as when entering Link Codes and navigating the Friends menu.
-* **AvoidSystemUpdate**: If enabled, this performs an extra UP and A after clicking on the game to decline system updates. This setting will also disable rescue methods if the game fails to restart for any reason since the goal is to avoid accidentally clicking on an update.
+* **AvoidSystemUpdate**: If enabled, this performs an extra UP and A after clicking on the game to decline system updates. This setting will also disable rescue methods if the game fails to restart for any reason since the goal is to avoid accidentally clicking on an update. If you turn this on to anticipate an update, you should increase relevant [timings](https://github.com/kwsch/SysBot.NET/wiki/Extra-Time-Settings) so your Switch does not accidentally press a wrong button if it is ever slower than normal on a pass.
 
 ## Reconnect Time Settings
 * **ReconnectAttempts**: Number of times to attempt reconnecting to a socket connection after a connection is lost. Set this to `-1` to have the program try indefinitely.
