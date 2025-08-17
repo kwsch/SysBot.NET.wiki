@@ -1,38 +1,45 @@
 Discord integration requires configuration in the Hub for it to be functional in a server.
 
-## Setup
-Create a new Discord Application and Bot for your server on Discord's [Developer Portal](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiIkvHx1NvpAhUNZc0KHZtrAtkQFjAAegQIBxAC&url=https%3A%2F%2Fdiscord.com%2Fdevelopers&usg=AOvVaw0LumgydjtyvdMHMjRiLkAM).  
+## Creating a Discord Bot
+1. Create a new Discord Application and Bot for your server on Discord's [Developer Portal](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiIkvHx1NvpAhUNZc0KHZtrAtkQFjAAegQIBxAC&url=https%3A%2F%2Fdiscord.com%2Fdevelopers&usg=AOvVaw0LumgydjtyvdMHMjRiLkAM).  
 
-Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
-- Under Privileged Gateway Intents, enable ``Presence Intent``, ``Server Members Intent``, and ``Message Content Intent`` under the same tab.
-- The Token can be obtained by clicking "Reset Token" on this page.
+2. Under the Installation tab, select only ``Guild Install`` and make sure the Install Link is ``None``.  
 
-![image](https://user-images.githubusercontent.com/30205550/211842050-3b3deb40-b835-45b0-892a-fef7c3e46884.png)
+    <img width="985" height="405" alt="image" src="https://github.com/user-attachments/assets/b9198ced-b0f0-4595-8591-12ac19ce921a" />
 
-To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions. You will need only these permissions:
-- Manage Messages (deletes a user's message to hide their trade code, for privacy)
-- Send Messages
-- Read Message History
-- Attach Files (if ``convert`` is used to create a PKM file)
-- Embed Links (for the neat embeds such as in ``$stats``)
+3. Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
+    - Under Privileged Gateway Intents, enable ``Presence Intent``, ``Server Members Intent``, and ``Message Content Intent`` under the same tab.
+    - The Token can be obtained by clicking "Reset Token" on this page.    
 
-![image](https://user-images.githubusercontent.com/30205550/211842870-2d5e7734-d9cc-49ca-8ec9-38bfa7c872c8.png)
+    <img width="998" height="673" alt="image" src="https://github.com/user-attachments/assets/7387b20e-0d10-4395-839a-141f81a828ff" />
 
-Use the generated URL at the bottom to invite your bot to a server. **Do not grant other permissions, especially admin; this is unsafe.**
 
-Again:  
-**DO NOT GIVE YOUR BOT ADMINISTRATOR. IT WILL NOT FIX THE PROBLEM AND CAUSES MORE PROBLEMS.**  
-**DO NOT GIVE YOUR BOT ADMINISTRATOR. IT WILL NOT FIX THE PROBLEM AND CAUSES MORE PROBLEMS.**  
-**DO NOT GIVE YOUR BOT ADMINISTRATOR. IT WILL NOT FIX THE PROBLEM AND CAUSES MORE PROBLEMS.**  
+4. To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions.  Click on the OAuth2 tab in the sidebar, click URL Generator, select ``bot`` under "Scopes," and grant your bot permissions. You will need only these permissions:
+    - Manage Messages (deletes a user's message to hide their trade code, for privacy)
+    - Send Messages
+    - Read Message History
+    - Attach Files (if ``convert`` is used to create a PKM file)
+    - Embed Links (for the neat embeds such as in ``$stats``)
 
-## Before Starting
-Once you have added your Discord bot to your server, paste your Bot Token into the program's Hub config. Do not share the token or other people will be able to access your Discord bot account.
+    <img width="998" height="947" alt="image" src="https://github.com/user-attachments/assets/6e66ced4-db41-43f0-b1c3-82380a448eeb" />
 
-**CLOSE THE PROGRAM AND OPEN IT AGAIN AFTER ADDING YOUR TOKEN TO THE CONFIG SETTINGS.**  
+5. Use the generated URL at the bottom to invite your bot to a server. **Do not grant other permissions, especially admin; this is unsafe.**
 
-When you Start your bots via the GUI, the Discord bot will be launched. 
+   <img width="847" height="154" alt="image" src="https://github.com/user-attachments/assets/a7582559-3964-4ef0-9baa-351d9ab84037" />
 
-Configure the bot's settings on your server. If you only want it in a few specific channels, remove all the permissions on the bot's role itself and add the role to specific channels only. Ensure that you do not have any other roles that are restricting the bot's permissions (including the "everyone" role), and you enter any extra codes needed if you have 2FA enabled.
+    Again:  
+    **DO NOT GIVE YOUR BOT ADMINISTRATOR. IT WILL NOT FIX THE PROBLEM AND CAUSES MORE PROBLEMS.**  
+    **DO NOT GIVE YOUR BOT ADMINISTRATOR. IT WILL NOT FIX THE PROBLEM AND CAUSES MORE PROBLEMS.**  
+    **DO NOT GIVE YOUR BOT ADMINISTRATOR. IT WILL NOT FIX THE PROBLEM AND CAUSES MORE PROBLEMS.**  
+
+## Adding Discord Integration to SysBot.NET
+1. Once you have added your Discord bot to your server, paste your Bot Token into the program's Hub config. Do not share the token or other people will be able to access your Discord bot account.
+
+2. **CLOSE THE PROGRAM AND OPEN IT AGAIN AFTER ADDING YOUR TOKEN TO THE CONFIG SETTINGS.**  
+
+3. When you Start your bots via the GUI, the Discord bot will be launched. 
+
+4. Configure the bot's settings on your server. If you only want it in a few specific channels, remove all the permissions on the bot's role itself and add the role to specific channels only. Ensure that you do not have any other roles that are restricting the bot's permissions (including the "everyone" role), and you enter any extra codes needed if you have 2FA enabled.
 
 **NOTE**: Restarting the program will not retain the users that have joined the queue.
 
@@ -57,7 +64,7 @@ Check the text logs in the `logs` folder where you have SysBot.exe.
     ![image](https://user-images.githubusercontent.com/30205550/209473797-c60d5bf6-387e-4381-aa0f-363b3d1a27bc.png)
 
 **My bot is not properly acknowledging users who have newly gained roles on Discord.**  
-You do not have your intents set up correctly. Go back to the Setup section on this page to learn how to set the intents on your token.
+You do not have your intents set up correctly. Go back to the [Creating a Discord Bot](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration/_edit#creating-a-discord-bot) section on this page to learn how to set the intents on your token.
 
 ## Settings
 ### Basic Settings 
