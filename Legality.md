@@ -18,11 +18,12 @@ These settings control how Auto-Legality Mod (ALM) generates Pokémon. Basic rul
       * New Wonder Cards can be obtained from [Project Pokémon](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Github repository](https://github.com/projectpokemon/EventsGallery) and should end in `.wc8`.
       * - A Wonder Card is NOT a pk8/pb8 file; putting pk8/pb8 files into this directory will not work. The file extension should be wc8/wb8.
       * Restart the program after configuring an MGDBPath.
-   * **NativeOnly**: If set to `True`, only selects encounters from the current game pair, avoiding invalid HOME data. **PrioritizeGame** / **PriorityOrder** will be ignored.
-   * **PrioritizeGame** / **PriorityOrder**: Only used if **NativeOnly** is set to `False`.
-       * Note that targeting any game that is not the current game will result in invalid HOME data.
-       * If **PrioritizeGame** is set to `False`, ALM will ignore **PriorityOrder** and look for Pokémon encounters starting from the most recent game to the oldest game.
-       * If **PrioritizeGame** is set to `True`, then ALM will search for encounters in the order designated in **PriorityOrder**.
+   * **GameVersionPriority**: Method of searching for encounters when generating Pokémon.
+      * `NativeOnly` searches current game pair only, e.g. Scarlet and Violet
+      * `NewestFirst` searches from most recent game to oldest game
+      * `PriorityOrder` uses the custom order designated in the **GameVersionPriority** setting.
+   * **PriorityOrder**: Sets the order of games for ALM to start searching for encounters. Any game versions that are removed will be automatically added to the end when the bot is started. This is only used if **GameVersionPriority** is set to `PriorityOrder`.
+       * Targeting any game that is not the current game will result in invalid HOME data. Disable **EnableHOMETrackerCheck** to allow these to pass the legality check.
    * **SetAllLegalRibbons**: attempts to add all legal ribbons according to PKHeX legality.
    * **SetMatchingBalls**: applies a legal Pokéball that matches the color of the Pokémon.
    * **ForceSpecifiedBall**: allows the user to attempt to specify a legal Pokéball by including it as a line in their set. This should be used as `Ball: Level Ball`.
