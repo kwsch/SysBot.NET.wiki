@@ -6,5 +6,4 @@
 - Deposit the parents at the Daycare on **Route 5**. The Wild Area daycare is not supported.
 - Position your player character directly to the left of the daycare lady, then walk up and right to get close.  
 
-
-![Shiny Egg Bot](https://cdn.discordapp.com/attachments/401014193211441161/676318413349584896/2020021014461700-3C66B776DB1AA06323037049FACD96D3.jpg)
+    <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/d4409103-1e6f-42b0-9bb2-38986bd6a9bc" />
