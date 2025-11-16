@@ -60,19 +60,19 @@ Ensure the game is set up correctly:
 * Disable casual controls from the in-game Settings for SWSH.
 
 ## GUI Usage
-1. Launch the executable (.exe). You will see a program pop up. The game should be in the header. This example has already had some SWSH bots added but not started:  
+1. Launch the executable (.exe). You will see a program pop up. The game should be in the header. This example has already had some LZA bots added but not started:  
 
-   ![Main Screen](https://user-images.githubusercontent.com/30205550/134948552-ed5c0512-adba-4aa0-bf07-efd65a4a0047.png)
+    <img width="535" height="389" alt="image" src="https://github.com/user-attachments/assets/f3795fee-2ee1-49e0-a240-4e04b7379234" />
 
 1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always change the settings to different folders from default.
 1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure. This example is configured for LA mode.  
 
-   ![Config](https://user-images.githubusercontent.com/30205550/176556605-65ff0021-5d8a-4573-aa1a-3e3e804d5fd7.png)
+    <img width="535" height="707" alt="image" src="https://github.com/user-attachments/assets/0a15ac18-1368-42cd-ba95-9ca9597a07c7" />
 
 1. Add the IP/Port of the console for each bot. The port should always be **6000** for sys-botbase and varies for USB-botbase.
-1. Click **Start** when ready. You should see trainer data appear and the lamp should turn green. If the lamp does not stay green, read the "Logs" at the top to see what errors occurred.  
+1. Click **Start** when ready. You can also start individual bots separately. You should see trainer data appear and the lamp should turn green. If the lamp does not stay green, read the "Logs" at the top to see what errors occurred.  
 
-   ![Running](https://user-images.githubusercontent.com/30205550/134948662-cf258f2b-2325-4fb4-a500-fdd7afc97ec8.png)
+    <img width="535" height="389" alt="image" src="https://github.com/user-attachments/assets/a771b289-87fe-4bd3-9ab5-86df132d9e56" />
 
 1. Bots will run until **Stop** is pressed. **Idle** can be used to tell a trade bot to complete the current trade and then do nothing.
 1. Close the program. The settings will be saved between sessions.
