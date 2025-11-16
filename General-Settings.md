@@ -7,12 +7,15 @@ If you cannot get a setting to "stick", restart the program or remove/readd the 
    * Changing when the queue automatically closes/opens
    * Folder of where to dump things
 * Some settings are only checked when the program first starts, generally for computationally intensive setup. Examples include:
-   * Fake trainer data used to generate new `PKM` files from a `ShowdownSet`. For fake TID/SID, we need the 16 bit values rather than the 6digit TID style of current games. Hover over the TID/SID in PKHeX to get the old-style representation (16bit).
+   * Fake trainer data used to generate new `PKM` files from a `ShowdownSet`. For fake TID/SID, we need the 16 bit values rather than the 6digit TID style of current games. Hover over the TID/SID in PKHeX to get the old-style representation (16bit).  
+      In this example, you would enter TID: 34101 and SID: 09035.  
+      <img width="232" height="94" alt="image" src="https://github.com/user-attachments/assets/fefcd6a2-0506-4109-9a90-693353cb9d55" />
    * Stop conditions (for loading in IVs).
 
 Settings are saved when you hit Start, and are also saved when you close the program. The values are saved in `config.json`.
 * Deleting the config will cause the program to regenerate the default settings the next time it opens.
 * In general, config files are compatible for future updates. However, some settings may be forgotten/reset, so if you notice things misbehaving, double check your settings for that feature.
+* Do not edit the config file in a text editor while the program is open. Closing the program will overwrite your changes. In general, you should be making changes in the program hub.
 
 ## Settings  
 These are settings that apply to multiple bots and may be scattered around the Hub.
