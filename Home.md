@@ -9,6 +9,7 @@ Current supported games are:
 - Brilliant Diamond and Shining Pearl
 - Legends: Arceus
 - Scarlet and Violet
+- Legends: Z-A
 
 If the game is not listed, it is not supported. You may be looking at a fork of our program if it supports other games or functions not listed in this wiki.
 
