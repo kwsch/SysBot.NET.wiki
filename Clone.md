@@ -6,4 +6,4 @@ This bot behaves similar to the Link Trade bot, scheduling a trading session wit
 
 Trade results will be posted in the Log tab as well as messaged to the user on Discord.
 
-Clone bot is not implemented for BDSP because PokeDupeChecker will automatically flag these Pokémon as invalid.
+Clone bot is not implemented for BDSP because [PokeDupeChecker](https://x.com/Kaphotics/status/1495965127031816192), a in-game check for clones and other invalid data, will automatically flag these Pokémon as invalid.
