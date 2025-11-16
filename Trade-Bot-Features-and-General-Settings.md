@@ -44,3 +44,6 @@ If a trade is disconnected at just the wrong time, a softban can be placed on bo
 - **TradeWaitTime**: Adjusts the number of seconds the bot waits for a trainer to meet it. Default is 30 seconds.
 - **MaxTradeConfirmTime**: Max amount of time in seconds to continue pressing A to lock into a trade before trying to exit to overworld. Increase this time if you or your users have a slow connection and it is taking a long time after confirmation to process.
 - **MinTradeCode** / **MaxTradeCode**: The range of Link Codes the bot uses. Set them to the same value if you want to use the same Link Code every time. If you enter a number shorter than 8 digits, the bot will add leading 0's.
+- **DisallowNonNatives**: If enabled, the bot will reject any Pokémon that had to have come from outside the current game or game pair.
+- **DisallowTracked**: If enabled, the bot will reject any Pokémon request that requires a HOME tracker to be valid.
+- **DisallowTradeEvolve**: If enabled, the bot will automatically leave a trade if the user offers a Pokémon that would evolve on trade. This checks for evolution items to be present, as well as if the user is swapping a Shelmet for a Karrablast or vice versa.
