@@ -5,3 +5,5 @@ This bot behaves similar to the Link Trade bot, scheduling a trading session wit
 * Once offered the second Pokémon, the bot will inject the first shown Pokémon and offer it for trade.
 
 Trade results will be posted in the Log tab as well as messaged to the user on Discord.
+
+Clone bot is not implemented for BDSP because PokeDupeChecker will automatically flag these Pokémon as invalid.
