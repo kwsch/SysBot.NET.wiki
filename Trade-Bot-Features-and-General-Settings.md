@@ -31,7 +31,7 @@ For all of these games, you will have to play until you can trade online. You sh
 * SV: Online trading is unlocked once you reach the first Pokémon Center. To minimize menu load times, pick somewhere that does not have a lot of objects.
    - It's best to avoid towns and Pokémon Centers. Your house or the beach where you first fight Nemona are good early options.
 * LZA: Link Play is unlocked after you receive Mabel's research.
-   - If your bot instancefrequently causes the program to reset to the overworld, you should position your character in an indoor location such as Hotel Z or the Pokémon Research Lab so time does not pass.
+   - If your bot instance frequently causes the program to reset to the overworld, you should position your character in an indoor location such as Hotel Z or the Pokémon Research Lab so time does not pass.
 * Ensure that you are able to trade online and have gone through the motions once to get rid of help prompts.
 
 ## Softban Recovery  
