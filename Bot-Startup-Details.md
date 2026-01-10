@@ -62,17 +62,17 @@ Ensure the game is set up correctly:
 ## GUI Usage
 1. Launch the executable (.exe). You will see a program pop up. The game should be in the header. This example has already had some LZA bots added but not started:  
 
-    <img width="535" height="389" alt="image" src="https://github.com/user-attachments/assets/f3795fee-2ee1-49e0-a240-4e04b7379234" />
+    <img width="506" height="358" alt="image" src="https://github.com/user-attachments/assets/f405ccd1-09dd-42e3-8ebe-361854e76d5d" />
 
 1. Add Pokémon to the Hub's configured folders. The distribution/dump folders will be automatically created. You can always change the settings to different folders from default.
-1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique! See the individual pages of this wiki for the bot you want to configure. This example is configured for LA mode.  
+1. Verify the Hub's settings. It is recommended that you change the default trade code settings to something unique if you are running a trade bot! See the individual pages of this wiki for the bot you want to configure. 
 
-    <img width="535" height="707" alt="image" src="https://github.com/user-attachments/assets/0a15ac18-1368-42cd-ba95-9ca9597a07c7" />
+    <img width="506" height="635" alt="image" src="https://github.com/user-attachments/assets/7e81714e-e645-43ba-8075-68cc3bd2f4ea" />
 
 1. Add the IP/Port of the console for each bot. The port should always be **6000** for sys-botbase and varies for USB-botbase.
 1. Click **Start** when ready. You can also start individual bots separately. You should see trainer data appear and the lamp should turn green. If the lamp does not stay green, read the "Logs" at the top to see what errors occurred.  
 
-    <img width="535" height="389" alt="image" src="https://github.com/user-attachments/assets/a771b289-87fe-4bd3-9ab5-86df132d9e56" />
+    <img width="506" height="280" alt="image" src="https://github.com/user-attachments/assets/68cf9a3f-6fa3-4f4a-a422-7d10045e7e80" />
 
 1. Bots will run until **Stop** is pressed. **Idle** can be used to tell a trade bot to complete the current trade and then do nothing.
 1. Close the program. The settings will be saved between sessions.
