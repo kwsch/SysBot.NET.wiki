@@ -61,7 +61,7 @@ Check the text logs in the `logs` folder where you have SysBot.exe.
 
 - If you do see your commands in the logs, then your bot does not have permission to respond in the channel. Again, see the above for how to add permissions to write in a channel.
 - Under **ChannelWhitelist**, either whitelist the channels where you want the bot to have permission, or toggle `AllowIfEmpty` to true. You can use `$addchannel` in the channel to be added to have the program do this automatically.  
-    ![image](https://user-images.githubusercontent.com/30205550/209473797-c60d5bf6-387e-4381-aa0f-363b3d1a27bc.png)
+    <img width="506" height="534" alt="image" src="https://github.com/user-attachments/assets/2513eb08-f9fb-4fcf-9f11-0bd909d0e452" />
 
 **My bot is not properly acknowledging users who have newly gained roles on Discord.**  
 You do not have your intents set up correctly. Go back to the [Creating a Discord Bot](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration/_edit#creating-a-discord-bot) section on this page to learn how to set the intents on your token.
@@ -80,13 +80,15 @@ You do not have your intents set up correctly. Go back to the [Creating a Discor
 - **AsyncCommands**: Toggle to handle commands asynchronously or synchronously. Can be left alone.
 
 ### Role Settings  
-![image](https://user-images.githubusercontent.com/30205550/135014897-ff67cb29-d3e1-4ab5-a87c-8dbbd9410ad5.png)  
+<img width="575" height="430" alt="image" src="https://github.com/user-attachments/assets/0fe59b73-137b-41ed-8c65-45c0ab93d784" />  
+
 These settings grant permissions to specific roles on Discord. Roles are case-sensitive and must be entered exactly. Comment and ID fields are unused.  
 - **RoleCanTrade** / **RoleCanSeedCheck** / **RoleCanClone** / **RoleCanDump** / **RoleRemoteControl**: Allow certain roles to use these bot commands. If **AllowIfEmpty** is set to `true`, then all users have that permission if no roles are specified.
 - **RoleSudo**: Gives a role admin powers over the bot. Should not be given out lightly as sudo users can cause damage by changing your bot configurations. Sudo users are treated like [Favored Users](https://github.com/kwsch/SysBot.NET/wiki/Favored-Users).
 
 ### User Settings  
-![image](https://user-images.githubusercontent.com/30205550/135013363-dd352760-fb52-4c0a-a6fb-4126a9f86fc3.png)  
+<img width="661" height="368" alt="image" src="https://github.com/user-attachments/assets/832c4d5b-9702-46bb-981e-f4b5399350f0" />  
+
 These settings grant permissions to specific users on Discord. To get a Discord user ID, you need to be in Developer Mode and right-click a user's name to "Copy ID". Comment and Name fields can be used for notes and do not affect function.  
 - **GlobalSudoList**: List of user IDs that have admin powers over the bot in all servers, all channels, everywhere. Turn on **AllowGlobalSudo** to enable this.
     - Users can be added with the ``$addsudo @user`` command or manually edited into the configuration.
@@ -99,7 +101,8 @@ These settings grant permissions to specific users on Discord. To get a Discord 
     - Refer to the [Trade Abuse](https://github.com/kwsch/SysBot.NET/wiki/Trade-Abuse-Monitoring) section for more details.
 
 ### Channel Settings  
-![image](https://user-images.githubusercontent.com/30205550/135015162-0ab09efc-06fd-4eb9-88e1-0a3ab9bcd621.png)  
+<img width="640" height="385" alt="image" src="https://github.com/user-attachments/assets/10ebee7e-a177-4aa7-b70f-1f17f32f5a7d" />  
+
 These settings whitelist specific Discord channels by ID for commands and logging. Channel IDs can be obtained in Developer Mode, or a channel can be added with the appropriate command. Comment and Name fields can be used for notes and do not affect function.  
 - **ChannelWhitelist**: list of channel IDs where the bot acknowledges commands.
     - Channels can be whitelisted with ``$addchannel`` and removed with ``$removechannel``.
