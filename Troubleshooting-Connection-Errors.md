@@ -42,9 +42,9 @@ Dock your joycons and wait while the Switch is turning on. Wait until Wi-Fi conn
 ### 5. **Check that your port is 6000.**  
 Both programs should have 6000 as a default. This should not be changed.
     This is what it should look like in LiveHex.  
-    ![image](https://user-images.githubusercontent.com/30205550/125881176-12c9306f-e362-44bb-b41e-f4565b33092f.png)  
+    <img width="194" height="135" alt="image" src="https://github.com/user-attachments/assets/5891052c-1040-4b82-bf4b-14fe15591199" />  
     This is what it should look like in SysBot.NET.  
-    ![image](https://user-images.githubusercontent.com/30205550/125880242-c34991ed-dc96-4463-8eb5-a19774df9d26.png)  
+    <img width="506" height="96" alt="image" src="https://github.com/user-attachments/assets/2728dc1f-5d7d-45ca-a0ac-443fcaf59427" />  
 
 ### 6. **Ensure that you have restarted your Switch and router.**
 This is a catch-all for fixing numerous issues, such as improper sys-botbase installation or occasional network hiccups after the programs have been working fine.
