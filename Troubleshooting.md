@@ -87,9 +87,6 @@ Read the logs for errors (scroll all the way to the top). Check that:
 **Pokémon are generating with different IVs than specified.**  
 Certain games have PID/IV correlation that must be respected for legality. If you want very specific IVs, you may need to alter your set to target different games, e.g. `=Gen7=True` for Stakataka so it generates from USUM rather than SWSH where Max Lair has Xoroshiro correlation. See [this page](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F#generating) for how Auto-Legality Mod generates Pokémon.
 
-**Pokémon I request as level 50 are generating at level 100.**  
-This is intended behavior since formats that scale Pokémon to level 50 still allow Hyper-Training and moves learned after level 50. See [this page](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F#generating) for how Auto-Legality Mod generates Pokémon.
-
 **I am getting the error "Echo: Exception: TwitchLib.Client.Exceptions.BadStateException: Must be connected to at least one channel." on Twitch.**  
 Your bot was slow to connect to Twitch when it tried to send an Echo. This should be fine as long as your bot connects eventually and responds.
 
