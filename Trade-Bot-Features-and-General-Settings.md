@@ -2,6 +2,7 @@ SWSH supports all bot types.
 BDSP supports Link Trade and Dump.  
 LA supports Link Trade, Clone, and Dump.  
 SV supports Link Trade, Clone, and Dump.  
+SV supports Link Trade, Clone, and Dump.  
 
 **Trade bots only operate online; local/LAN trading is not supported.**
 
