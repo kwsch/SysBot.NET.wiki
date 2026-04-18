@@ -21,6 +21,9 @@ A: No, this only works for SWSH, BDSP, LA, and SV. If a specific bot type does n
 Q: _How do I install this?_  
 A: Download the latest commit ([link to download page](https://projectpokemon.org/home/files/file/4207-sysbot-automatic-build/)), then extract and run the executable. Currently, only 64-bit platforms are supported.
 
+Q: _Can I get banned for using this?_
+A: SysBot.NET is a third‑party automation tool and using it may result in activity patterns that appear unnatural to game servers. Users should be aware that any form of automated interaction carries a risk of account penalties, including bans. Use SysBot.NET at your own discretion and understand that you assume all responsibility for any consequences. These enforcement actions are entirely at the discretion of the game’s developer and may occur without prior warning. Historically, ban waves have targeted users with impossible activity patterns [1](https://projectpokemon.org/home/index/news/online-ban-wave-%E2%80%93-almost-6000-people-affected-r24/),[2](https://projectpokemon.org/home/index/news/online-ban-wave-strikes-again-%E2%80%93-almost-8000-people-affected-r29/), and similar actions may happen again. Many of us have used SysBot.NET online and have not incurred bans for normal use of the program. However, be aware that abnormal behavior can be detected, tracked, and penalized at any time. Use at your own risk.
+
 ***
 
 ## General Program Usage
