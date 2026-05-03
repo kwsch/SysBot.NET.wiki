@@ -1,6 +1,5 @@
 **This bot functions in Sword/Shield only.**
 
-## Fossil Bot
 This program revives fossils at Cara Liss using the 2 component fossils. It is able to track inventory and reset once exhausted. It can continue to revive fossils or stop once a match is found.
 
 ## Configuration  
