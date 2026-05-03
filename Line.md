@@ -1,5 +1,8 @@
 **This bot functions in Sword/Shield only.**
 
+## Encounter Bot (Line)
+This program walks in straight line vertically or horizontally to look for wild encounters. Positioning is important to keep your character from wandering away over time.
+
 ## Vertical Mode (Optimized for Glimwood Tangle)
 Back yourself up against a wall at the bottom of your screen. Starting in this mode will force your character to walk down until it hits the wall. Ensure that you do not drift left or right during this process.  
 - Set **EncounteringType** to VerticalLine.  
