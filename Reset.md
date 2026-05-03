@@ -1,6 +1,5 @@
 **This bot functions in Sword/Shield only.**
 
-# Reset Bot
 These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need ldn_mitm. See [Bot Startup](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details) for information about this sysmodule.  
 
 ## Routines  
