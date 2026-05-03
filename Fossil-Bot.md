@@ -1,5 +1,8 @@
 **This bot functions in Sword/Shield only.**
 
+## Fossil Bot
+This program revives fossils at Cara Liss using the 2 component fossils. It is able to track inventory and reset once exhausted. It can continue to revive fossils or stop once a match is found.
+
 ## Configuration  
 There are additional settings under the `EncounterSWSH > Fossil` section of the Hub. 
 * **Species**: The fossil species that you want the bot to revive. It's best to only have the pieces for the one you want to reduce button clicks.
