@@ -1,6 +1,6 @@
 **This bot functions in Sword/Shield only.**
 
-# Egg Bot
+## Egg Bot
 This program stands next to the Route 5 Daycare lady and picks up eggs to Box 1 Slot 1. It can continue to pick up eggs or stop on a match.
 
 ## Note  
