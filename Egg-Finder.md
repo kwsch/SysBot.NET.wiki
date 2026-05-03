@@ -1,6 +1,7 @@
 **This bot functions in Sword/Shield only.**
 
-Note that this program edits the character's steps so an egg can be instantly attempted. This is not possible through normal gameplay, which would require all of the steps be taken. Please only use this program if you are okay with the legality of eggs being generated this way.
+## Note  
+This program edits the character's steps so an egg can be instantly attempted. This is NOT possible through normal gameplay, which would require all of the steps be taken. Please only use this program if you are okay with the legality of eggs being generated this way.
 
 ## In-Game Setup  
 - Set ``Send to Boxes`` in the in-game options to Automatic.
