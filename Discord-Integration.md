@@ -64,7 +64,7 @@ Check the text logs in the `logs` folder where you have SysBot.exe.
     <img width="506" height="534" alt="image" src="https://github.com/user-attachments/assets/2513eb08-f9fb-4fcf-9f11-0bd909d0e452" />
 
 **My bot is not properly acknowledging users who have newly gained roles on Discord.**  
-You do not have your intents set up correctly. Go back to the [Creating a Discord Bot](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration/_edit#creating-a-discord-bot) section on this page to learn how to set the intents on your token.
+You do not have your intents set up correctly. Go back to the [Creating a Discord Bot](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration#creating-a-discord-bot) section on this page to learn how to set the intents on your token.
 
 ## Settings
 ### Basic Settings 
